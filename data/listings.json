@@ -1,5 +1,45 @@
 [
  {
+  "id": "4536b5230b77",
+  "company": "Accenture",
+  "title": "Linux Administrator Internship Program (She/He/They)",
+  "url": "https://justjoin.it/job-offer/accenture-linux-administrator-internship-program-she-he-they--warszawa-admin-12b559c5",
+  "locations": [
+   "Warszawa, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "ops",
+  "ua": false,
+  "salary": null,
+  "posted": 1796205609,
+  "source": "justjoin.it",
+  "origin": "justjoin.it",
+  "first_seen": 1796205728,
+  "last_seen": 1796205728,
+  "active": true
+ },
+ {
+  "id": "942ca1c18911",
+  "company": "Graphcore",
+  "title": "Cloud Software Engineering Intern",
+  "url": "https://justjoin.it/job-offer/graphcore-cloud-software-engineering-intern-gdansk-go",
+  "locations": [
+   "Gdańsk, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "ops",
+  "ua": false,
+  "salary": "9 500–9 500 PLN",
+  "posted": 1796205548,
+  "source": "justjoin.it",
+  "origin": "justjoin.it",
+  "first_seen": 1796205728,
+  "last_seen": 1796205728,
+  "active": true
+ },
+ {
   "id": "4f37702e307a",
   "company": "Simplicity",
   "title": "Junior IT Specialist - Internship",
@@ -16,7 +56,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -36,7 +76,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -56,7 +96,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -76,7 +116,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204768,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -96,7 +136,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -117,7 +157,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -137,7 +177,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -158,7 +198,27 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
+  "active": true
+ },
+ {
+  "id": "17d83974864a",
+  "company": "Motorola Solutions",
+  "title": "Intern Software Developer (Salesforce)",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887",
+  "locations": [
+   "Krakow, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "ua": null,
+  "salary": null,
+  "posted": 1796119329,
+  "source": "workday",
+  "origin": "workday:motorolasolutions",
+  "first_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -178,27 +238,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
-  "active": true
- },
- {
-  "id": "17d83974864a",
-  "company": "Motorola Solutions",
-  "title": "Intern Software Developer (Salesforce)",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887",
-  "locations": [
-   "Krakow, Poland"
-  ],
-  "scope": "pl",
-  "mode": "office",
-  "category": "swe",
-  "ua": null,
-  "salary": null,
-  "posted": 1796118936,
-  "source": "workday",
-  "origin": "workday:motorolasolutions",
-  "first_seen": 1796205334,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -223,7 +263,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -245,7 +285,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -265,7 +305,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -285,7 +325,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -305,7 +345,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -325,7 +365,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -345,7 +385,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -365,7 +405,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -385,7 +425,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -426,7 +466,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -446,7 +486,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -466,7 +506,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -488,7 +528,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -511,7 +551,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -531,7 +571,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -552,7 +592,8 @@
   "origin": "justjoin.it",
   "first_seen": 1796204322,
   "last_seen": 1796205334,
-  "active": true
+  "active": false,
+  "date_closed": 1796205728
  },
  {
   "id": "fb2624f9fa38",
@@ -573,7 +614,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -593,7 +634,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -615,7 +656,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -637,7 +678,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -657,7 +698,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -701,7 +742,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -721,7 +762,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -741,7 +782,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -761,7 +802,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -782,7 +823,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -802,7 +843,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -822,7 +863,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -842,7 +883,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -862,7 +903,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -905,7 +946,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -925,7 +966,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -945,7 +986,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -973,7 +1014,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -993,7 +1034,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1013,7 +1054,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1033,7 +1074,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1053,7 +1094,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1073,7 +1114,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1089,11 +1130,11 @@
   "category": "swe",
   "ua": null,
   "salary": null,
-  "posted": 1795427861,
+  "posted": 1795428179,
   "source": "workday",
   "origin": "workday:intel",
   "first_seen": 1796205334,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1134,7 +1175,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1150,11 +1191,11 @@
   "category": "ai",
   "ua": null,
   "salary": null,
-  "posted": 1795168664,
+  "posted": 1795168985,
   "source": "workday",
   "origin": "workday:intel",
   "first_seen": 1796205334,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1174,7 +1215,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1194,7 +1235,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1214,7 +1255,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1234,7 +1275,7 @@
   "source": "smartrecruiters",
   "origin": "smartrecruiters:BoschGroup",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1254,7 +1295,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1274,7 +1315,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1315,7 +1356,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1335,7 +1376,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1356,7 +1397,7 @@
   "source": "ashby",
   "origin": "ashby:snowflake",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1377,7 +1418,7 @@
   "source": "ashby",
   "origin": "ashby:snowflake",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1397,7 +1438,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1417,7 +1458,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1454,11 +1495,11 @@
   "category": "swe",
   "ua": null,
   "salary": null,
-  "posted": 1794304544,
+  "posted": 1794304932,
   "source": "workday",
   "origin": "workday:motorolasolutions",
   "first_seen": 1796205334,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1481,7 +1522,7 @@
   "source": "github:SimplifyJobs",
   "origin": "github",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1501,7 +1542,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1521,7 +1562,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1541,7 +1582,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1561,7 +1602,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1577,11 +1618,11 @@
   "category": "swe",
   "ua": null,
   "salary": null,
-  "posted": 1793613461,
+  "posted": 1793613779,
   "source": "workday",
   "origin": "workday:intel",
   "first_seen": 1796205334,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1597,11 +1638,11 @@
   "category": "swe",
   "ua": null,
   "salary": null,
-  "posted": 1793613461,
+  "posted": 1793613779,
   "source": "workday",
   "origin": "workday:intel",
   "first_seen": 1796205334,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1617,11 +1658,11 @@
   "category": "swe",
   "ua": null,
   "salary": null,
-  "posted": 1793613460,
+  "posted": 1793613777,
   "source": "workday",
   "origin": "workday:intel",
   "first_seen": 1796205334,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1661,7 +1702,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1681,7 +1722,7 @@
   "source": "smartrecruiters",
   "origin": "smartrecruiters:BoschGroup",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1702,7 +1743,7 @@
   "source": "ashby",
   "origin": "ashby:snowflake",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1728,7 +1769,7 @@
   "source": "github:SimplifyJobs",
   "origin": "github",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  },
  {
@@ -1752,7 +1793,7 @@
   "source": "ashby",
   "origin": "ashby:cohere",
   "first_seen": 1796204322,
-  "last_seen": 1796205334,
+  "last_seen": 1796205728,
   "active": true
  }
 ]
