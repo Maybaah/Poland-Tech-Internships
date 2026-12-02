@@ -304,6 +304,27 @@ def github_lists():
                 continue
             yield job(f"github:{name}", j["company_name"], j["title"], j["url"], j.get("locations") or [],
                       posted=j.get("date_posted"), hint=j.get("category") or "", level="intern")
+    yield from emjumaev()
+    yield from jordan_belfort()
+
+
+def emjumaev():
+    d = http_json("https://raw.githubusercontent.com/Emjumaev/FAANG-2027-Internships-Tracker-Europe/main/data/jobs.json")
+    for j in d["jobs"].values():
+        if j.get("active"):
+            yield job("github:Emjumaev", j["company"], j["title"], j["url"], j.get("locations") or [],
+                      posted=iso_ts(j.get("posted")), hint=j.get("category") or "", level="intern")
+
+
+def jordan_belfort():
+    d = http_json("https://raw.githubusercontent.com/jordan-belfort-ai/European-Tech-Internships-2027/main/jobs.json")
+    for key, level in (("intern", "intern"), ("newgrad", "junior")):
+        for region in d.get(key, {}).values():
+            for j in region:
+                locs = j.get("_locs") or [j.get("location") or ""]
+                yield job("github:jordan-belfort-ai", j["company"], j["title"], j["url"], locs,
+                          workplace="remote" if j.get("remote") else None, posted=iso_ts(j.get("publishedAt")),
+                          level=level)
 
 
 ATS = {

@@ -17,6 +17,7 @@ DATA = ROOT / "data" / "listings.json"
 MANUAL = ROOT / "data" / "manual.json"
 KEEP_CLOSED_DAYS = 60
 WORKDAY_BUDGET = 15 * 60
+ROLLING_FEEDS = {"github:jordan-belfort-ai"}
 
 
 def listing_id(j):
@@ -139,6 +140,9 @@ def main():
         if id_ in merged:
             continue
         if prev.get("origin") not in ok_sources and prev.get("origin") != "manual":
+            merged[id_] = prev
+            continue
+        if prev.get("source") in ROLLING_FEEDS and prev.get("active") and now - prev["last_seen"] < 21 * 86400:
             merged[id_] = prev
             continue
         if prev.get("active"):
