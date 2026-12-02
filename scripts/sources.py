@@ -139,14 +139,37 @@ def workday_posted(text):
     return now - int(m.group(1)) * 86400 if m else None
 
 
+def workday_poland_facets(facets):
+    found = {}
+
+    def walk(items, param=None):
+        for f in items:
+            p = f.get("facetParameter") or param
+            for v in f.get("values") or []:
+                if "values" in v:
+                    walk([v], p)
+                elif filters.PL.search(v.get("descriptor") or "") and v.get("id"):
+                    found.setdefault(p, []).append(v["id"])
+
+    walk(facets)
+    if "locationCountry" in found:
+        return {"locationCountry": found["locationCountry"]}
+    return found
+
+
 def workday(c):
     base = f"https://{c['host']}/wday/cxs/{c['slug']}/{c['site']}"
     seen = set()
-    for term in ("intern", "trainee", "praktyki"):
+    for term in ("intern", "trainee"):
+        first = http_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": term}, retries=3)
+        facets = workday_poland_facets(first.get("facets") or [])
+        time.sleep(3)
+        if not facets:
+            continue
         offset = 0
         while offset < 200:
-            d = http_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
-                          retries=4)
+            d = http_json(f"{base}/jobs", {"appliedFacets": facets, "limit": 20, "offset": offset, "searchText": term},
+                          retries=3)
             posts = d.get("jobPostings") or []
             for p in posts:
                 path = p.get("externalPath")
@@ -154,21 +177,15 @@ def workday(c):
                     continue
                 seen.add(path)
                 locs = [p.get("locationsText", "")]
-                if re.search(r"\d+ locations", locs[0], re.I) and filters.is_internship(p["title"]):
-                    try:
-                        info = http_json(f"{base}{path}", retries=1)["jobPostingInfo"]
-                        locs = [info.get("location", "")] + list(info.get("additionalLocations") or [])
-                        time.sleep(2)
-                    except Exception:
-                        pass
+                if not filters.PL.search(locs[0]):
+                    locs.append("Poland")
                 yield job("workday", c["name"], p["title"], f"https://{c['host']}/{c['site']}{path}", locs,
-                          workplace="remote" if re.search(r"remote|offsite", " ".join(locs), re.I) else None,
+                          workplace="remote" if re.search(r"remote|offsite", locs[0], re.I) else None,
                           posted=workday_posted(p.get("postedOn")))
             offset += 20
+            time.sleep(3)
             if len(posts) < 20 or offset >= (d.get("total") or 0):
                 break
-            time.sleep(2)
-        time.sleep(2)
 
 
 def justjoin():

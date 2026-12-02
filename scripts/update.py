@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "listings.json"
 MANUAL = ROOT / "data" / "manual.json"
 KEEP_CLOSED_DAYS = 60
+WORKDAY_BUDGET = 15 * 60
 
 
 def listing_id(j):
@@ -70,9 +71,15 @@ def collect():
 
     def workday_serial():
         out = []
-        for t in workday:
+        deadline = time.time() + WORKDAY_BUDGET
+        start = int(time.time() // 43200) % max(1, len(workday))
+        for t in workday[start:] + workday[:start]:
+            if time.time() > deadline:
+                print(f"  {t[0]}: skipped, Workday time budget used up", flush=True)
+                out.append((t[0], [], "skipped"))
+                continue
             out.append(run_source(*t))
-            time.sleep(3)
+            time.sleep(5)
         return out
 
     results = {}
