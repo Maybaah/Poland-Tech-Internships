@@ -45,7 +45,7 @@ def iso_ts(value):
 
 
 def job(source, company, title, url, locations, *, workplace=None, posted=None, ua=None, salary=None, hint="",
-        intern_hint=False):
+        level=None):
     return {
         "source": source,
         "company": company.strip(),
@@ -57,7 +57,7 @@ def job(source, company, title, url, locations, *, workplace=None, posted=None, 
         "ua": ua,
         "salary": salary,
         "hint": hint,
-        "intern_hint": intern_hint,
+        "level": level,
     }
 
 
@@ -76,7 +76,7 @@ def lever(c, host="api.lever.co"):
         wp = {"remote": "remote", "hybrid": "hybrid", "on-site": "office"}.get(j.get("workplaceType"))
         yield job("lever", c["name"], j["text"], j["hostedUrl"], locs, workplace=wp,
                   posted=(j.get("createdAt") or 0) // 1000 or None, hint=cats.get("team", ""),
-                  intern_hint="intern" in (cats.get("commitment") or "").lower())
+                  level="intern" if "intern" in (cats.get("commitment") or "").lower() else None)
 
 
 def lever_eu(c):
@@ -94,7 +94,7 @@ def ashby(c):
             locs.append(country)
         wp = {"Remote": "remote", "Hybrid": "hybrid", "OnSite": "office"}.get(j.get("workplaceType"))
         yield job("ashby", c["name"], j["title"], j["jobUrl"], locs, workplace=wp, posted=iso_ts(j.get("publishedAt")),
-                  hint=j.get("department") or "", intern_hint=j.get("employmentType") == "Intern")
+                  hint=j.get("department") or "", level="intern" if j.get("employmentType") == "Intern" else None)
 
 
 def smartrecruiters(c):
@@ -104,12 +104,13 @@ def smartrecruiters(c):
         for j in d["content"]:
             loc = j.get("location") or {}
             wp = "remote" if loc.get("remote") else "hybrid" if loc.get("hybrid") else "office"
-            intern = (j.get("typeOfEmployment") or {}).get("id") == "intern" or \
-                (j.get("experienceLevel") or {}).get("id") == "internship"
+            exp = (j.get("experienceLevel") or {}).get("id")
+            level = "intern" if (j.get("typeOfEmployment") or {}).get("id") == "intern" or exp == "internship" else \
+                "junior" if exp == "entry_level" else None
             yield job("smartrecruiters", c["name"], j["name"], f"https://jobs.smartrecruiters.com/{c['slug']}/{j['id']}",
                       [loc.get("fullLocation") or f"{loc.get('city', '')}, Poland"], workplace=wp,
                       posted=iso_ts(j.get("releasedDate")), hint=(j.get("function") or {}).get("label", ""),
-                      intern_hint=intern)
+                      level=level)
         offset += 100
         if offset >= d.get("totalFound", 0) or offset >= 2000:
             break
@@ -200,7 +201,7 @@ def justjoin():
                 yield job("justjoin.it", j["companyName"], j["title"], f"https://justjoin.it/job-offer/{j['slug']}",
                           [f"{c}, Poland" for c in cities], workplace=wp, posted=iso_ts(j.get("publishedAt")),
                           ua=bool(j.get("isOpenToHireUkrainians")), salary=jj_salary(j),
-                          hint=(j.get("category") or {}).get("key", ""), intern_hint=level == "intern")
+                          hint=(j.get("category") or {}).get("key", ""), level=level)
             meta = d.get("meta") or {}
             cursor = (meta.get("next") or {}).get("cursor")
             if not d["data"] or cursor is None or cursor >= meta.get("totalItems", 0):
@@ -218,10 +219,16 @@ def jj_salary(j):
 
 def nofluffjobs():
     url = "https://nofluffjobs.com/api/search/posting?salaryCurrency=PLN&salaryPeriod=month&region=pl&language=en-GB"
-    page = 1
     seen = set()
-    while page <= 20:
-        d = http_json(url, {"rawSearch": "seniority=trainee", "page": page},
+    for seniority in ("trainee", "junior"):
+        yield from nfj_pages(url, seniority, seen)
+
+
+def nfj_pages(url, seniority, seen):
+    level = "intern" if seniority == "trainee" else "junior"
+    page = 1
+    while page <= 30:
+        d = http_json(url, {"rawSearch": f"seniority={seniority}", "page": page},
                       headers={"Content-Type": "application/infiniteSearch+json"})
         new = [j for j in d.get("postings", []) if j["id"] not in seen]
         if not new:
@@ -239,7 +246,7 @@ def nofluffjobs():
             yield job("nofluffjobs", j["name"], j["title"], f"https://nofluffjobs.com/pl/job/{j['url']}",
                       [f"{c}, Poland" for c in cities] or ["Poland"], workplace=wp,
                       posted=(j.get("renewed") or j.get("posted") or 0) // 1000 or None,
-                      ua=bool(j.get("help4Ua")), salary=salary, hint=j.get("category", ""), intern_hint=True)
+                      ua=bool(j.get("help4Ua")), salary=salary, hint=j.get("category", ""), level=level)
         if page >= (d.get("totalPages") or 1):
             break
         page += 1
@@ -251,8 +258,13 @@ PRACUJ_MODES = {"Praca zdalna": "remote", "Praca hybrydowa": "hybrid", "Praca st
 
 
 def pracuj():
-    for page in range(1, 11):
-        req = urllib.request.Request(f"https://it.pracuj.pl/praca?et=1&pn={page}", headers={"User-Agent": BROWSER_UA})
+    for et, level in ((1, "intern"), (17, "junior")):
+        yield from pracuj_pages(et, level)
+
+
+def pracuj_pages(et, level):
+    for page in range(1, 21):
+        req = urllib.request.Request(f"https://it.pracuj.pl/praca?et={et}&pn={page}", headers={"User-Agent": BROWSER_UA})
         with urllib.request.urlopen(req, timeout=40) as r:
             html = r.read().decode("utf8")
         data = json.loads(NEXT_DATA.search(html).group(1))
@@ -273,7 +285,7 @@ def pracuj():
             locs = ["Poland" if o.get("isWholePoland") else f"{o.get('displayWorkplace', '')}, Poland" for o in subs]
             yield job("pracuj.pl", g["companyName"], g["jobTitle"], subs[0]["offerAbsoluteUri"], locs, workplace=wp,
                       posted=iso_ts(g.get("initialPublicated")), salary=g.get("salaryDisplayText") or None,
-                      hint=" ".join(g.get("technologies") or []), intern_hint=True)
+                      hint=" ".join(g.get("technologies") or []), level=level)
         if len(offers) < 50:
             break
         time.sleep(1)
@@ -291,7 +303,7 @@ def github_lists():
             if not j.get("active") or not j.get("is_visible", True):
                 continue
             yield job(f"github:{name}", j["company_name"], j["title"], j["url"], j.get("locations") or [],
-                      posted=j.get("date_posted"), hint=j.get("category") or "", intern_hint=True)
+                      posted=j.get("date_posted"), hint=j.get("category") or "", level="intern")
 
 
 ATS = {
