@@ -6,7 +6,7 @@ Tech internships, traineeships and student jobs (software, AI/ML, data, DevOps, 
 Built for students living in Poland, including Ukrainians, who need roles they can take legally without relocating.
 The list is collected automatically every day from company career pages and Polish job boards.
 
-**83 open roles** · 82 in Poland · 10 remote · 1 marked open to Ukrainians · updated 2026-12-02 10:36 UTC
+**83 open roles** · 82 in Poland · 10 remote · 1 marked open to Ukrainians · updated 2026-12-02 10:45 UTC
 
 🙏 Know a role that is missing? [Open an issue](../../issues/new/choose) or see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
@@ -92,7 +92,7 @@ This is not legal advice.
 | **Payback** | Staż w dziale Analityki | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/payback-staz-w-dziale-analityki-warszawa-analytics) |
 | **Simplicity** | Staż Analityk/czka Biznesowy/a | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/simplicity-sp-z-o-o--staz-analityk-czka-biznesowy-a-warszawa-analytics) |
 | **Simplicity** | Business Analyst Intern | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/simplicity-sp-z-o-o--business-analyst-intern-warszawa-analytics) |
-| **Arla** | IT Graduate Programme 2027 - Gdansk | Gdańsk | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/arla-it-graduate-programme-2027---gdansk-gdansk-ai) |
+| **Arla** | IT Graduate Programme 2027 - Gdansk | Gdańsk | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/arla-it-graduate-programme-2027---gdansk-gdansk-ai) |
 | **Nordea** | Student in Technology Resource Management | Gdynia, Gdańsk | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/nordea-student-in-technology-resource-management-gdynia-analytics) |
 | **Polpharma** | Intern (Young Talents program AI NextGen) | Warsaw | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/polpharma-intern-young-talents-program-ai-nextgen--warszawa-ai) |
 | **KMD Poland** | Student Worker - AI Tools Administration & Governance Support | Warsaw | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/kmd-poland-student-worker---ai-tools-administration-governance-support-warszawa-admin) |
@@ -103,7 +103,7 @@ This is not legal advice.
 | **Asseco Business Solutions** | Płatny Staż w Wydziale Utrzymania Image Recognition | Lublin | 🏢 Office | — | 4d | [Apply](https://justjoin.it/job-offer/asseco-business-solutions-platny-staz-w-wydziale-utrzymania-image-recognition-lublin-ai) |
 | **Vertex Recruitments** | Trainee Data Engineer | Warsaw, Gdańsk, Kraków | 🏠 Remote | — | 5d | [Apply](https://justjoin.it/job-offer/vertex-recruitments-trainee-data-engineer-warszawa-data-d2c83743) |
 | **Robert Bosch** | Paid Internship in AI Application Team (f/m) | Warsaw | 🏢 Office | — | 6d | [Apply](https://www.pracuj.pl/praca/paid-internship-in-ai-application-team-f-m-warszawa-jutrzenki-105,oferta,1005242434) |
-| **Nvidia** | Image and Data Processing Libraries Intern | Warsaw | 🏢 Office | — | 6d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517) |
+| **Nvidia** | Image and Data Processing Libraries Intern | Warsaw | 🏢 Office | — | 7d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517) |
 | **Innowise** | Trainee Data Engineer (with German) | Warsaw | 🔀 Hybrid | — | 7d | [Apply](https://nofluffjobs.com/pl/job/trainee-data-engineer-with-german-innowise-warsaw) |
 | **Allianz** | Allianz CE Graduate Programme: Insurance Pricing, Data Science & AI Analyst (f/m/d) | Warsaw | 🔀 Hybrid | 7 300 PLN/mo | 7d | [Apply](https://www.pracuj.pl/praca/allianz-ce-graduate-programme-insurance-pricing-data-science-ai-analyst-f-m-d-warszawa-inflancka-4b,oferta,1005238819) |
 | **Biuro Informacji Kredytowej** | Stażystka / Stażysta - Młodszy Specjalista / Młodsza Specjalistka ds. Automatyzacji Jakości i AI | Warsaw | 🔀 Hybrid | 5 500 PLN/mo | 8d | [Apply](https://www.pracuj.pl/praca/stazystka-stazysta-mlodszy-specjalista-mlodsza-specjalistka-ds-automatyzacji-jak-warszawa-zygmunta-modzelewskiego-77a,oferta,1005236652) |
@@ -133,7 +133,7 @@ This is not legal advice.
 | **EPAM Systems** | Cloud and DevOps Trainee | Gdańsk | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-cloud-and-devops-trainee-gdansk-devops-fb3c60b8) |
 | **Skywise** | Intern Site Reliability Engineer | Gdańsk | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/skywise-intern-site-reliability-engineer-gdansk-devops) |
 | **BSH Sprzęt Gospodarstwa Domowego** | Paid Internship in RPA Development (f/m) 🇺🇦 | Łódź | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/bsh-sprzet-gospodarstwa-domowego-paid-internship-in-rpa-development-f-m--lodz-devops) |
-| **AXA IT Solutions** | DevOps Trainee (F/M) | Warsaw | 🏠 Remote | 35 PLN/h | 1d | [Apply](https://www.pracuj.pl/praca/devops-trainee-f-m-warszawa-chlodna-51,oferta,1005248113) |
+| **AXA IT Solutions** | DevOps Trainee (F/M) | Warsaw | 🏠 Remote | 35 PLN/h | 2d | [Apply](https://www.pracuj.pl/praca/devops-trainee-f-m-warszawa-chlodna-51,oferta,1005248113) |
 | **Silky Coders** | Staż w dziale HelpDesk Local Support | Kraków | 🏢 Office | — | 2d | [Apply](https://justjoin.it/job-offer/silky-coders-staz-w-dziale-helpdesk-local-support-krakow-support) |
 | **Capgemini** | Intern Applications Consultant (with Dutch, Microsoft Business Apps) | Gdańsk, Wrocław, Poznań | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/capgemini-intern-applications-consultant-with-dutch-microsoft-business-apps--gdansk-support) |
 | **Silky Coders** | Staż w dziale HelpDesk Stores | Gdańsk | 🏢 Office | — | 3d | [Apply](https://justjoin.it/job-offer/silky-coders-staz-w-dziale-helpdesk-stores-gdansk-support) |
