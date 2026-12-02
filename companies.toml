@@ -1,0 +1,379 @@
+# Companies scanned through their public job-board APIs.
+# ats: greenhouse | lever | lever_eu | ashby | smartrecruiters | workable | workday
+# workday entries also need host and site (from the careers URL:
+# https://<host>/<site>/...).
+
+[[company]]
+name = "Snowflake"
+ats = "ashby"
+slug = "snowflake"
+
+[[company]]
+name = "ElevenLabs"
+ats = "ashby"
+slug = "elevenlabs"
+
+[[company]]
+name = "Docplanner"
+ats = "ashby"
+slug = "docplanner"
+
+[[company]]
+name = "Brainly"
+ats = "ashby"
+slug = "brainly"
+
+[[company]]
+name = "n8n"
+ats = "ashby"
+slug = "n8n"
+
+[[company]]
+name = "Docker"
+ats = "ashby"
+slug = "docker"
+
+[[company]]
+name = "Doctolib"
+ats = "ashby"
+slug = "doctolib"
+
+[[company]]
+name = "Pleo"
+ats = "ashby"
+slug = "pleo"
+
+[[company]]
+name = "OpenAI"
+ats = "ashby"
+slug = "openai"
+
+[[company]]
+name = "Cohere"
+ats = "ashby"
+slug = "cohere"
+
+[[company]]
+name = "DeepL"
+ats = "ashby"
+slug = "deepl"
+
+[[company]]
+name = "Synthesia"
+ats = "ashby"
+slug = "synthesia"
+
+[[company]]
+name = "Photoroom"
+ats = "ashby"
+slug = "photoroom"
+
+[[company]]
+name = "GetYourGuide"
+ats = "ashby"
+slug = "getyourguide"
+
+[[company]]
+name = "Canonical"
+ats = "greenhouse"
+slug = "canonical"
+
+[[company]]
+name = "Grafana Labs"
+ats = "greenhouse"
+slug = "grafanalabs"
+
+[[company]]
+name = "GitLab"
+ats = "greenhouse"
+slug = "gitlab"
+
+[[company]]
+name = "Elastic"
+ats = "greenhouse"
+slug = "elastic"
+
+[[company]]
+name = "MongoDB"
+ats = "greenhouse"
+slug = "mongodb"
+
+[[company]]
+name = "Datadog"
+ats = "greenhouse"
+slug = "datadog"
+
+[[company]]
+name = "Cloudflare"
+ats = "greenhouse"
+slug = "cloudflare"
+
+[[company]]
+name = "Sumo Logic"
+ats = "greenhouse"
+slug = "sumologic"
+
+[[company]]
+name = "Relativity"
+ats = "greenhouse"
+slug = "relativity"
+
+[[company]]
+name = "Ocado Group"
+ats = "greenhouse"
+slug = "ocadogroup"
+
+[[company]]
+name = "Wise"
+ats = "greenhouse"
+slug = "wise"
+
+[[company]]
+name = "Intercom"
+ats = "greenhouse"
+slug = "intercom"
+
+[[company]]
+name = "Stripe"
+ats = "greenhouse"
+slug = "stripe"
+
+[[company]]
+name = "Dataiku"
+ats = "greenhouse"
+slug = "dataiku"
+
+[[company]]
+name = "Reddit"
+ats = "greenhouse"
+slug = "reddit"
+
+[[company]]
+name = "Databricks"
+ats = "greenhouse"
+slug = "databricks"
+
+[[company]]
+name = "Anthropic"
+ats = "greenhouse"
+slug = "anthropic"
+
+[[company]]
+name = "Scale AI"
+ats = "greenhouse"
+slug = "scaleai"
+
+[[company]]
+name = "Celonis"
+ats = "greenhouse"
+slug = "celonis"
+
+[[company]]
+name = "Contentful"
+ats = "greenhouse"
+slug = "contentful"
+
+[[company]]
+name = "N26"
+ats = "greenhouse"
+slug = "n26"
+
+[[company]]
+name = "Helsing"
+ats = "greenhouse"
+slug = "helsing"
+
+[[company]]
+name = "IMC Trading"
+ats = "greenhouse"
+slug = "imc"
+
+[[company]]
+name = "Jump Trading"
+ats = "greenhouse"
+slug = "jumptrading"
+
+[[company]]
+name = "Flow Traders"
+ats = "greenhouse"
+slug = "flowtraders"
+
+[[company]]
+name = "N-iX"
+ats = "greenhouse"
+slug = "nix"
+
+[[company]]
+name = "JetBrains"
+ats = "greenhouse"
+slug = "jetbrains"
+
+[[company]]
+name = "Palantir"
+ats = "lever"
+slug = "palantir"
+
+[[company]]
+name = "Text (LiveChat)"
+ats = "lever"
+slug = "text"
+
+[[company]]
+name = "Toptal"
+ats = "lever"
+slug = "toptal"
+
+[[company]]
+name = "Spotify"
+ats = "lever"
+slug = "spotify"
+
+[[company]]
+name = "XTB"
+ats = "lever_eu"
+slug = "xtb"
+
+[[company]]
+name = "CD PROJEKT RED"
+ats = "smartrecruiters"
+slug = "CDPROJEKTRED"
+
+[[company]]
+name = "Wise"
+ats = "smartrecruiters"
+slug = "wise"
+
+[[company]]
+name = "Bosch"
+ats = "smartrecruiters"
+slug = "BoschGroup"
+
+[[company]]
+name = "Software Mind"
+ats = "smartrecruiters"
+slug = "softwaremind"
+
+[[company]]
+name = "Allegro"
+ats = "smartrecruiters"
+slug = "Allegro"
+
+[[company]]
+name = "Lingaro"
+ats = "smartrecruiters"
+slug = "lingaro"
+
+[[company]]
+name = "Visa"
+ats = "smartrecruiters"
+slug = "Visa"
+
+[[company]]
+name = "Netguru"
+ats = "workable"
+slug = "netguru"
+
+[[company]]
+name = "Motorola Solutions"
+ats = "workday"
+host = "motorolasolutions.wd5.myworkdayjobs.com"
+slug = "motorolasolutions"
+site = "Careers"
+
+[[company]]
+name = "HPE"
+ats = "workday"
+host = "hpe.wd5.myworkdayjobs.com"
+slug = "hpe"
+site = "Jobsathpe"
+
+[[company]]
+name = "ING Hubs Poland"
+ats = "workday"
+host = "ing.wd3.myworkdayjobs.com"
+slug = "ing"
+site = "ICSGBLCOR"
+
+[[company]]
+name = "Samsung"
+ats = "workday"
+host = "sec.wd3.myworkdayjobs.com"
+slug = "sec"
+site = "Samsung_Careers"
+
+[[company]]
+name = "NVIDIA"
+ats = "workday"
+host = "nvidia.wd5.myworkdayjobs.com"
+slug = "nvidia"
+site = "NVIDIAExternalCareerSite"
+
+[[company]]
+name = "Intel"
+ats = "workday"
+host = "intel.wd1.myworkdayjobs.com"
+slug = "intel"
+site = "External"
+
+[[company]]
+name = "Salesforce"
+ats = "workday"
+host = "salesforce.wd12.myworkdayjobs.com"
+slug = "salesforce"
+site = "External_Career_Site"
+
+[[company]]
+name = "Aptiv"
+ats = "workday"
+host = "aptiv.wd5.myworkdayjobs.com"
+slug = "aptiv"
+site = "APTIV_CAREERS"
+
+[[company]]
+name = "Mastercard"
+ats = "workday"
+host = "mastercard.wd1.myworkdayjobs.com"
+slug = "mastercard"
+site = "CorporateCareers"
+
+[[company]]
+name = "Akamai"
+ats = "workday"
+host = "akamai.wd1.myworkdayjobs.com"
+slug = "akamai"
+site = "akamai_careers"
+
+[[company]]
+name = "State Street"
+ats = "workday"
+host = "statestreet.wd1.myworkdayjobs.com"
+slug = "statestreet"
+site = "Global"
+
+[[company]]
+name = "Citi"
+ats = "workday"
+host = "citi.wd5.myworkdayjobs.com"
+slug = "citi"
+site = "2"
+
+[[company]]
+name = "Sabre"
+ats = "workday"
+host = "sabre.wd1.myworkdayjobs.com"
+slug = "sabre"
+site = "SabreJobs"
+
+[[company]]
+name = "CrowdStrike"
+ats = "workday"
+host = "crowdstrike.wd5.myworkdayjobs.com"
+slug = "crowdstrike"
+site = "crowdstrikecareers"
+
+[[company]]
+name = "Adobe"
+ats = "workday"
+host = "adobe.wd5.myworkdayjobs.com"
+slug = "adobe"
+site = "external_experienced"

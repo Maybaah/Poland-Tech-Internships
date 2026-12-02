@@ -1,0 +1,252 @@
+import json
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+
+UA = "Mozilla/5.0 (compatible; poland-tech-internships/1.0; +https://github.com)"
+
+
+def http_json(url, data=None, headers=None, retries=4):
+    hdrs = {"User-Agent": UA, "Accept": "application/json"}
+    hdrs.update(headers or {})
+    body = None
+    if data is not None:
+        body = json.dumps(data).encode()
+        hdrs.setdefault("Content-Type", "application/json")
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, data=body, headers=hdrs)
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
+                time.sleep(5 * (attempt + 1) ** 2)
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt < retries - 1:
+                time.sleep(5)
+                continue
+            raise
+
+
+def iso_ts(value):
+    if not value:
+        return None
+    try:
+        return int(datetime.fromisoformat(value.replace("Z", "+00:00")).timestamp())
+    except ValueError:
+        return None
+
+
+def job(source, company, title, url, locations, *, workplace=None, posted=None, ua=None, salary=None, hint="",
+        intern_hint=False):
+    return {
+        "source": source,
+        "company": company.strip(),
+        "title": " ".join(title.split()),
+        "url": url,
+        "locations": [l for l in (x.strip() for x in locations if x) if l],
+        "workplace": workplace,
+        "posted": posted,
+        "ua": ua,
+        "salary": salary,
+        "hint": hint,
+        "intern_hint": intern_hint,
+    }
+
+
+def greenhouse(c):
+    d = http_json(f"https://boards-api.greenhouse.io/v1/boards/{c['slug']}/jobs")
+    for j in d["jobs"]:
+        yield job("greenhouse", c["name"], j["title"], j["absolute_url"], [j.get("location", {}).get("name", "")],
+                  posted=iso_ts(j.get("first_published") or j.get("updated_at")))
+
+
+def lever(c, host="api.lever.co"):
+    d = http_json(f"https://{host}/v0/postings/{c['slug']}?mode=json")
+    for j in d:
+        cats = j.get("categories", {})
+        locs = cats.get("allLocations") or [cats.get("location", "")]
+        wp = {"remote": "remote", "hybrid": "hybrid", "on-site": "office"}.get(j.get("workplaceType"))
+        yield job("lever", c["name"], j["text"], j["hostedUrl"], locs, workplace=wp,
+                  posted=(j.get("createdAt") or 0) // 1000 or None, hint=cats.get("team", ""),
+                  intern_hint="intern" in (cats.get("commitment") or "").lower())
+
+
+def lever_eu(c):
+    return lever(c, "api.eu.lever.co")
+
+
+def ashby(c):
+    d = http_json(f"https://api.ashbyhq.com/posting-api/job-board/{c['slug']}")
+    for j in d["jobs"]:
+        if not j.get("isListed", True):
+            continue
+        locs = [j.get("location", "")] + [s.get("location", "") for s in j.get("secondaryLocations") or []]
+        country = (j.get("address") or {}).get("postalAddress", {}).get("addressCountry")
+        if country:
+            locs.append(country)
+        wp = {"Remote": "remote", "Hybrid": "hybrid", "OnSite": "office"}.get(j.get("workplaceType"))
+        yield job("ashby", c["name"], j["title"], j["jobUrl"], locs, workplace=wp, posted=iso_ts(j.get("publishedAt")),
+                  hint=j.get("department") or "", intern_hint=j.get("employmentType") == "Intern")
+
+
+def smartrecruiters(c):
+    offset = 0
+    while True:
+        d = http_json(f"https://api.smartrecruiters.com/v1/companies/{c['slug']}/postings?country=pl&limit=100&offset={offset}")
+        for j in d["content"]:
+            loc = j.get("location") or {}
+            wp = "remote" if loc.get("remote") else "hybrid" if loc.get("hybrid") else "office"
+            intern = (j.get("typeOfEmployment") or {}).get("id") == "intern" or \
+                (j.get("experienceLevel") or {}).get("id") == "internship"
+            yield job("smartrecruiters", c["name"], j["name"], f"https://jobs.smartrecruiters.com/{c['slug']}/{j['id']}",
+                      [loc.get("fullLocation") or f"{loc.get('city', '')}, Poland"], workplace=wp,
+                      posted=iso_ts(j.get("releasedDate")), hint=(j.get("function") or {}).get("label", ""),
+                      intern_hint=intern)
+        offset += 100
+        if offset >= d.get("totalFound", 0) or offset >= 2000:
+            break
+
+
+def workable(c):
+    d = http_json(f"https://apply.workable.com/api/v1/widget/accounts/{c['slug']}")
+    for j in d.get("jobs", []):
+        locs = [", ".join(x for x in (l.get("city"), l.get("country")) if x) for l in j.get("locations") or []]
+        locs.append(", ".join(x for x in (j.get("city"), j.get("country")) if x))
+        yield job("workable", c["name"], j["title"], j.get("url") or j.get("application_url"), locs,
+                  workplace="remote" if j.get("telecommuting") else None, posted=iso_ts(j.get("published_on")),
+                  hint=j.get("department") or "")
+
+
+WD_AGE = re.compile(r"(\d+)\+? days? ago", re.I)
+
+
+def workday_posted(text):
+    text = (text or "").lower()
+    now = int(time.time())
+    if "today" in text:
+        return now
+    if "yesterday" in text:
+        return now - 86400
+    m = WD_AGE.search(text)
+    return now - int(m.group(1)) * 86400 if m else None
+
+
+def workday(c):
+    base = f"https://{c['host']}/wday/cxs/{c['slug']}/{c['site']}"
+    seen = set()
+    for term in ("intern", "internship", "trainee", "praktyki", "staż"):
+        offset = 0
+        while offset < 200:
+            d = http_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
+                          retries=2)
+            posts = d.get("jobPostings") or []
+            for p in posts:
+                path = p.get("externalPath")
+                if not path or path in seen:
+                    continue
+                seen.add(path)
+                locs = [p.get("locationsText", "")]
+                if re.search(r"\d+ locations", locs[0], re.I):
+                    try:
+                        info = http_json(f"{base}{path}", retries=1)["jobPostingInfo"]
+                        locs = [info.get("location", "")] + list(info.get("additionalLocations") or [])
+                        time.sleep(0.5)
+                    except Exception:
+                        pass
+                yield job("workday", c["name"], p["title"], f"https://{c['host']}/{c['site']}{path}", locs,
+                          workplace="remote" if re.search(r"remote|offsite", " ".join(locs), re.I) else None,
+                          posted=workday_posted(p.get("postedOn")))
+            offset += 20
+            if len(posts) < 20 or offset >= (d.get("total") or 0):
+                break
+            time.sleep(1)
+        time.sleep(1)
+
+
+def justjoin():
+    for level in ("intern", "junior"):
+        cursor = 0
+        while cursor is not None and cursor < 2000:
+            q = urllib.parse.urlencode({"experienceLevels": level, "perPage": 100, "from": cursor})
+            d = http_json(f"https://justjoin.it/api/candidate-api/offers?{q}")
+            for j in d["data"]:
+                cities = [l["city"] for l in j.get("locations") or []] or [j.get("city", "")]
+                wp = {"remote": "remote", "hybrid": "hybrid", "office": "office"}.get(j.get("workplaceType"))
+                yield job("justjoin.it", j["companyName"], j["title"], f"https://justjoin.it/job-offer/{j['slug']}",
+                          [f"{c}, Poland" for c in cities], workplace=wp, posted=iso_ts(j.get("publishedAt")),
+                          ua=bool(j.get("isOpenToHireUkrainians")), salary=jj_salary(j),
+                          hint=(j.get("category") or {}).get("key", ""), intern_hint=level == "intern")
+            meta = d.get("meta") or {}
+            cursor = (meta.get("next") or {}).get("cursor")
+            if not d["data"] or cursor is None or cursor >= meta.get("totalItems", 0):
+                break
+            time.sleep(0.3)
+
+
+def jj_salary(j):
+    for e in j.get("employmentTypes") or []:
+        if e.get("currency") == "PLN" and e.get("from"):
+            to = f"–{int(e['to']):,}" if e.get("to") else ""
+            return f"{int(e['from']):,}{to} PLN".replace(",", " ")
+    return None
+
+
+def nofluffjobs():
+    url = "https://nofluffjobs.com/api/search/posting?salaryCurrency=PLN&salaryPeriod=month&region=pl&language=en-GB"
+    page = 1
+    seen = set()
+    while page <= 20:
+        d = http_json(url, {"rawSearch": "seniority=trainee", "page": page},
+                      headers={"Content-Type": "application/infiniteSearch+json"})
+        new = [j for j in d.get("postings", []) if j["id"] not in seen]
+        if not new:
+            break
+        for j in new:
+            seen.add(j["id"])
+            loc = j.get("location") or {}
+            cities = [p.get("city", "") for p in loc.get("places") or [] if p.get("city")]
+            wp = "remote" if j.get("fullyRemote") or loc.get("fullyRemote") else \
+                {"hybrid": "hybrid", "onsite": "office", "remote": "remote"}.get(loc.get("type"))
+            s = j.get("salary") or {}
+            salary = None
+            if s.get("from") and s.get("currency") == "PLN":
+                salary = f"{int(s['from']):,}–{int(s.get('to') or s['from']):,} PLN".replace(",", " ")
+            yield job("nofluffjobs", j["name"], j["title"], f"https://nofluffjobs.com/pl/job/{j['url']}",
+                      [f"{c}, Poland" for c in cities] or ["Poland"], workplace=wp,
+                      posted=(j.get("renewed") or j.get("posted") or 0) // 1000 or None,
+                      ua=bool(j.get("help4Ua")), salary=salary, hint=j.get("category", ""), intern_hint=True)
+        if page >= (d.get("totalPages") or 1):
+            break
+        page += 1
+
+
+GITHUB_LISTS = [
+    ("SimplifyJobs", "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"),
+    ("vanshb03", "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json"),
+]
+
+
+def github_lists():
+    for name, url in GITHUB_LISTS:
+        for j in http_json(url):
+            if not j.get("active") or not j.get("is_visible", True):
+                continue
+            yield job(f"github:{name}", j["company_name"], j["title"], j["url"], j.get("locations") or [],
+                      posted=j.get("date_posted"), hint=j.get("category") or "", intern_hint=True)
+
+
+ATS = {
+    "greenhouse": greenhouse,
+    "lever": lever,
+    "lever_eu": lever_eu,
+    "ashby": ashby,
+    "smartrecruiters": smartrecruiters,
+    "workable": workable,
+    "workday": workday,
+}
