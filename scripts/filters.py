@@ -9,6 +9,9 @@ INTERN = re.compile(
 )
 JUNIOR = re.compile(
     r"\bjunior\b|\bjr\.?(?=\s)|\bentry[- ]level\b|\bnew grad|\bgraduate\b|\bm[lł]odsz[ya]\b|\babsolwent", re.I)
+SENIOR = re.compile(
+    r"\bsenior\b|\bsr\.?(?=\s)|\blead\b|\bprincipal\b|\bstaff\b|\bhead of\b|\bdirector\b|\barchitect\b|\bexpert\b"
+    r"|\bmanager\b|\bstarszy\b|\bkierownik|\bvp\b|\bchief\b|\bcto\b|\bekspert", re.I)
 NOT_INTERN = re.compile(r"\binternal\b|international|\bsenior\b|\blead\b|\bprincipal\b|\bmanager\b|\bstaff\b|\bhead of\b|\bdirector\b", re.I)
 
 TECH = re.compile(
@@ -18,6 +21,7 @@ TECH = re.compile(
     r"|kotlin|swift|sql|embedded|firmware|hardware|electronic|fpga|robotic|\bit\b|\bict\b|data|analytics|\bbi\b|machine learning"
     r"|\bml\b|\bai\b|\bgenai\b|artificial intelligence|\bllm|\bnlp\b|computer vision|deep learning|research (?:scientist|engineer)"
     r"|scientist|quant|algorithm|game|gameplay|unity|unreal|network|linux|sap\b|salesforce|servicenow|erp|crm|ux|ui\b|database"
+    r"|product (?:manager|owner|designer|analyst)|scrum master|business analyst|analityk biznes|system analyst"
     r"|informatyk|inżynier|tech|helpdesk|help desk|service desk|application consultant|applications consultant|administrator|computing|systems|kubernetes|aws|azure|gcp|blockchain|computer",
     re.I,
 )
@@ -53,13 +57,13 @@ def is_junior(title):
 
 
 def level_of(title, hint=None):
-    if NOT_INTERN.search(title):
-        return None
-    if hint == "intern" or INTERN.search(title):
+    if SENIOR.search(title):
+        return "senior"
+    if INTERN.search(title):
         return "intern"
-    if hint == "junior" or JUNIOR.search(title):
+    if JUNIOR.search(title):
         return "junior"
-    return None
+    return hint or "mid"
 
 
 def is_tech(title, hint=""):
@@ -99,12 +103,18 @@ CATEGORIES = [
         r"|system administrator|sysadmin|\bit support|helpdesk|service desk", re.I)),
     ("qa", re.compile(r"\bqa\b|quality assurance|\btest|tester", re.I)),
     ("hw", re.compile(r"embedded|firmware|hardware|electronic|fpga|robotic|mechatronic|automotive|pcb|rf\b", re.I)),
+    ("it", re.compile(
+        r"\bsap\b|\berp\b|\bcrm\b|salesforce|servicenow|dynamics 365|business analyst|analityk biznes|system analyst"
+        r"|analityk system|product (?:manager|owner|designer|analyst)|scrum master|\bux\b|ui designer|ui/ux|designer"
+        r"|project manager|\bpm\b|delivery manager|agile coach|consultant|konsultant", re.I)),
 ]
 
 CATEGORY_HINTS = {
     "data": "ai", "analytics": "ai", "ai": "ai", "ml": "ai", "artificialIntelligence": "ai", "businessIntelligence": "ai",
     "bigData": "ai", "devops": "ops", "security": "ops", "admin": "ops", "sysAdministrator": "ops", "support": "ops",
     "itAdministrator": "ops", "testing": "qa", "embedded": "hw", "hardware": "hw",
+    "pm": "it", "ux": "it", "erp": "it", "businessAnalysis": "it", "productManagement": "it", "projectManager": "it",
+    "businessAnalyst": "it", "uxUi": "it", "sap": "it", "Product": "it", "Design": "it",
 }
 
 
