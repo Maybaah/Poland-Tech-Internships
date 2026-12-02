@@ -6,6 +6,8 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
+import filters
+
 UA = "Mozilla/5.0 (compatible; poland-tech-internships/1.0; +https://github.com)"
 
 
@@ -140,7 +142,7 @@ def workday_posted(text):
 def workday(c):
     base = f"https://{c['host']}/wday/cxs/{c['slug']}/{c['site']}"
     seen = set()
-    for term in ("intern", "internship", "trainee", "praktyki", "staż"):
+    for term in ("intern", "trainee", "praktyki"):
         offset = 0
         while offset < 200:
             d = http_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
@@ -152,11 +154,11 @@ def workday(c):
                     continue
                 seen.add(path)
                 locs = [p.get("locationsText", "")]
-                if re.search(r"\d+ locations", locs[0], re.I):
+                if re.search(r"\d+ locations", locs[0], re.I) and filters.is_internship(p["title"]):
                     try:
                         info = http_json(f"{base}{path}", retries=1)["jobPostingInfo"]
                         locs = [info.get("location", "")] + list(info.get("additionalLocations") or [])
-                        time.sleep(0.5)
+                        time.sleep(2)
                     except Exception:
                         pass
                 yield job("workday", c["name"], p["title"], f"https://{c['host']}/{c['site']}{path}", locs,
@@ -165,8 +167,8 @@ def workday(c):
             offset += 20
             if len(posts) < 20 or offset >= (d.get("total") or 0):
                 break
-            time.sleep(1)
-        time.sleep(1)
+            time.sleep(2)
+        time.sleep(2)
 
 
 def justjoin():

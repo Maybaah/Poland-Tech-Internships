@@ -377,3 +377,213 @@ ats = "workday"
 host = "adobe.wd5.myworkdayjobs.com"
 slug = "adobe"
 site = "external_experienced"
+
+[[company]]
+name = "Vercel"
+ats = "greenhouse"
+slug = "vercel"
+
+[[company]]
+name = "Supabase"
+ats = "ashby"
+slug = "supabase"
+
+[[company]]
+name = "PostHog"
+ats = "ashby"
+slug = "posthog"
+
+[[company]]
+name = "Sentry"
+ats = "ashby"
+slug = "sentry"
+
+[[company]]
+name = "Okta"
+ats = "greenhouse"
+slug = "okta"
+
+[[company]]
+name = "Twilio"
+ats = "greenhouse"
+slug = "twilio"
+
+[[company]]
+name = "Miro"
+ats = "ashby"
+slug = "miro"
+
+[[company]]
+name = "Bitpanda"
+ats = "greenhouse"
+slug = "bitpanda"
+
+[[company]]
+name = "Adyen"
+ats = "greenhouse"
+slug = "adyen"
+
+[[company]]
+name = "Kraken"
+ats = "ashby"
+slug = "kraken.com"
+
+[[company]]
+name = "Ramp"
+ats = "ashby"
+slug = "ramp"
+
+[[company]]
+name = "Delivery Hero"
+ats = "smartrecruiters"
+slug = "deliveryhero"
+
+[[company]]
+name = "SumUp"
+ats = "greenhouse"
+slug = "sumup"
+
+[[company]]
+name = "Zowie"
+ats = "ashby"
+slug = "zowie"
+
+[[company]]
+name = "People Can Fly"
+ats = "smartrecruiters"
+slug = "peoplecanfly"
+
+[[company]]
+name = "Consensys"
+ats = "greenhouse"
+slug = "consensys"
+
+[[company]]
+name = "Samsara"
+ats = "greenhouse"
+slug = "samsara"
+
+[[company]]
+name = "Mixpanel"
+ats = "greenhouse"
+slug = "mixpanel"
+
+[[company]]
+name = "Fivetran"
+ats = "greenhouse"
+slug = "fivetran"
+
+[[company]]
+name = "ClickHouse"
+ats = "ashby"
+slug = "clickhouse"
+
+[[company]]
+name = "Proton"
+ats = "greenhouse"
+slug = "proton"
+
+[[company]]
+name = "Brave"
+ats = "greenhouse"
+slug = "brave"
+
+[[company]]
+name = "Mozilla"
+ats = "greenhouse"
+slug = "mozilla"
+
+[[company]]
+name = "Wikimedia Foundation"
+ats = "greenhouse"
+slug = "wikimedia"
+
+[[company]]
+name = "Zapier"
+ats = "ashby"
+slug = "zapier"
+
+[[company]]
+name = "PagerDuty"
+ats = "greenhouse"
+slug = "pagerduty"
+
+[[company]]
+name = "New Relic"
+ats = "greenhouse"
+slug = "newrelic"
+
+[[company]]
+name = "Surfshark"
+ats = "ashby"
+slug = "surfshark"
+
+[[company]]
+name = "Kiwi.com"
+ats = "ashby"
+slug = "kiwi"
+
+[[company]]
+name = "Wolt"
+ats = "greenhouse"
+slug = "wolt"
+
+[[company]]
+name = "Flix"
+ats = "greenhouse"
+slug = "flix"
+
+[[company]]
+name = "MoonPay"
+ats = "lever"
+slug = "moonpay"
+
+[[company]]
+name = "Ledger"
+ats = "ashby"
+slug = "ledger"
+
+[[company]]
+name = "Alan"
+ats = "ashby"
+slug = "alan"
+
+[[company]]
+name = "Qonto"
+ats = "ashby"
+slug = "qonto"
+
+[[company]]
+name = "Swile"
+ats = "lever"
+slug = "swile"
+
+[[company]]
+name = "Back Market"
+ats = "ashby"
+slug = "backmarket"
+
+[[company]]
+name = "Contentsquare"
+ats = "lever"
+slug = "contentsquare"
+
+[[company]]
+name = "Algolia"
+ats = "greenhouse"
+slug = "algolia"
+
+[[company]]
+name = "Mirakl"
+ats = "greenhouse"
+slug = "mirakl"
+
+[[company]]
+name = "trivago"
+ats = "greenhouse"
+slug = "trivago"
+
+[[company]]
+name = "Solaris"
+ats = "greenhouse"
+slug = "solarisbank"

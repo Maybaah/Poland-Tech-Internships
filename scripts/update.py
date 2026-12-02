@@ -50,13 +50,15 @@ def accept(j):
 
 def run_source(name, fn):
     t = time.time()
+    jobs = []
     try:
-        jobs = list(fn())
+        for j in fn():
+            jobs.append(j)
         print(f"  {name}: {len(jobs)} jobs ({time.time() - t:.0f}s)", flush=True)
         return name, jobs, None
     except Exception as e:
-        print(f"  {name}: FAILED {e!r}", flush=True)
-        return name, [], traceback.format_exc(limit=1)
+        print(f"  {name}: FAILED after {len(jobs)} jobs {e!r}", flush=True)
+        return name, jobs, traceback.format_exc(limit=1)
 
 
 def collect():
