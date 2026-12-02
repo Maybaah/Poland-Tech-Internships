@@ -25,7 +25,8 @@ def listing_id(j):
 
 
 def accept(j):
-    if not (j["intern_hint"] and not filters.NOT_INTERN.search(j["title"])) and not filters.is_internship(j["title"]):
+    level = filters.level_of(j["title"], j["level"])
+    if not level:
         return None
     if not filters.is_tech(j["title"], j["hint"]):
         return None
@@ -42,6 +43,7 @@ def accept(j):
         "scope": scope,
         "mode": mode,
         "category": filters.categorize(j["title"], j["hint"]),
+        "level": level,
         "ua": j["ua"],
         "salary": j["salary"],
         "posted": j["posted"],
@@ -117,7 +119,7 @@ def main():
             fresh[item["id"]] = item
 
     for m in json.loads(MANUAL.read_text(encoding="utf8")) if MANUAL.exists() else []:
-        m = {"scope": "pl", "mode": "office", "category": "swe", "ua": None, "salary": None, "posted": None,
+        m = {"scope": "pl", "mode": "office", "category": "swe", "level": "intern", "ua": None, "salary": None, "posted": None,
              "source": "community", **m}
         m["id"] = m.get("id") or listing_id(m)
         m["origin"] = "manual"

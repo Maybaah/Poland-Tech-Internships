@@ -7,6 +7,8 @@ INTERN = re.compile(
     r"|student (?:job|position|developer|engineer|worker)|\bacademy\b|bootcamp",
     re.I,
 )
+JUNIOR = re.compile(
+    r"\bjunior\b|\bjr\.?(?=\s)|\bentry[- ]level\b|\bnew grad|\bgraduate\b|\bm[lł]odsz[ya]\b|\babsolwent", re.I)
 NOT_INTERN = re.compile(r"\binternal\b|international|\bsenior\b|\blead\b|\bprincipal\b|\bmanager\b|\bstaff\b|\bhead of\b|\bdirector\b", re.I)
 
 TECH = re.compile(
@@ -44,6 +46,20 @@ EU_WIDE = re.compile(r"europe|\bemea\b|\beu\b|\bcet\b|worldwide|anywhere|global|
 
 def is_internship(title):
     return bool(INTERN.search(title)) and not NOT_INTERN.search(title)
+
+
+def is_junior(title):
+    return bool(JUNIOR.search(title)) and not NOT_INTERN.search(title)
+
+
+def level_of(title, hint=None):
+    if NOT_INTERN.search(title):
+        return None
+    if hint == "intern" or INTERN.search(title):
+        return "intern"
+    if hint == "junior" or JUNIOR.search(title):
+        return "junior"
+    return None
 
 
 def is_tech(title, hint=""):
