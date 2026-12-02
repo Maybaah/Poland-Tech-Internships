@@ -1,23 +1,48 @@
 [
  {
-  "id": "e3b81a65aab1",
-  "company": "Intel",
-  "title": "Linux Kernel Engineering Intern",
-  "url": "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698",
+  "id": "b14c5307fa7d",
+  "company": "Toyota Motor Manufacturing Poland",
+  "title": "Specjalista/Specjalistka IT Helpdesk",
+  "url": "https://www.pracuj.pl/praca/specjalista-specjalistka-it-helpdesk-walbrzych-uczniowska-26,oferta,1005254838",
   "locations": [
-   "Poland, Gdansk"
+   "Wałbrzych, Poland"
   ],
   "scope": "pl",
   "mode": "office",
   "category": "ops",
-  "level": "intern",
+  "level": "junior",
   "ua": null,
-  "salary": null,
-  "posted": 1796221633,
-  "source": "workday",
-  "origin": "workday:intel",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "salary": "7 570–11 350 zł brutto / mies.",
+  "posted": 1796221646,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "169722e1388e",
+  "company": "Centrum e-Zdrowia",
+  "title": "Młodszy specjalista (k/m) w Sektorowym Zespole Reagowania Na Incydenty Bezpieczeństwa Komputerowego",
+  "url": "https://justjoin.it/job-offer/centrum-e-zdrowia-mlodszy-specjalista-k-m-w-sektorowym-zespole-reagowania-na-incydenty-bezpieczenstwa-komputerowego-warszawa-security-eb975ad2",
+  "locations": [
+   "Warszawa, Poland",
+   "Gdańsk, Poland",
+   "Poznań, Poland",
+   "Kraków, Poland",
+   "Wrocław, Poland"
+  ],
+  "scope": "pl",
+  "mode": "remote",
+  "category": "ops",
+  "level": "junior",
+  "ua": false,
+  "salary": "6 000–10 000 PLN",
+  "posted": 1796221573,
+  "source": "justjoin.it",
+  "origin": "justjoin.it",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -37,8 +62,8 @@
   "posted": 1796221161,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -58,8 +83,8 @@
   "posted": 1796221034,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -79,8 +104,8 @@
   "posted": 1796220912,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -100,8 +125,8 @@
   "posted": 1796220833,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -122,7 +147,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -143,7 +168,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -163,8 +188,8 @@
   "posted": 1796219477,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -184,8 +209,8 @@
   "posted": 1796218626,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -205,8 +230,8 @@
   "posted": 1796218182,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -229,7 +254,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -251,8 +276,8 @@
   "posted": 1796217603,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -272,8 +297,8 @@
   "posted": 1796217602,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -295,8 +320,8 @@
   "posted": 1796216702,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -316,8 +341,8 @@
   "posted": 1796216185,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -337,8 +362,8 @@
   "posted": 1796215514,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -361,8 +386,8 @@
   "posted": 1796215214,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -382,8 +407,8 @@
   "posted": 1796214914,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -403,8 +428,8 @@
   "posted": 1796214613,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -425,8 +450,8 @@
   "posted": 1796214312,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -447,8 +472,8 @@
   "posted": 1796214312,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -468,8 +493,8 @@
   "posted": 1796213704,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -489,8 +514,8 @@
   "posted": 1796213703,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -510,8 +535,8 @@
   "posted": 1796213421,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -531,8 +556,8 @@
   "posted": 1796213063,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -553,7 +578,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -573,8 +598,8 @@
   "posted": 1796212811,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -594,8 +619,8 @@
   "posted": 1796212231,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -616,8 +641,8 @@
   "posted": 1796210908,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -637,8 +662,8 @@
   "posted": 1796210706,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -659,7 +684,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -679,8 +704,8 @@
   "posted": 1796210008,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -700,8 +725,8 @@
   "posted": 1796209961,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -723,8 +748,8 @@
   "posted": 1796209504,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -744,8 +769,8 @@
   "posted": 1796209214,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -766,7 +791,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -787,7 +812,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -811,8 +836,8 @@
   "posted": 1796206811,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -832,8 +857,8 @@
   "posted": 1796206036,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -854,7 +879,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796206115,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -876,7 +901,7 @@
   "first_seen": 1796205728,
   "last_seen": 1796208338,
   "active": false,
-  "date_closed": 1796221427
+  "date_closed": 1796221890
  },
  {
   "id": "942ca1c18911",
@@ -896,7 +921,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796205728,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -917,7 +942,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -938,7 +963,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -959,7 +984,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -981,7 +1006,7 @@
   "first_seen": 1796204768,
   "last_seen": 1796208338,
   "active": false,
-  "date_closed": 1796221427
+  "date_closed": 1796221890
  },
  {
   "id": "c53bf23b0826",
@@ -1000,8 +1025,8 @@
   "posted": 1796204526,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1021,8 +1046,8 @@
   "posted": 1796204407,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1042,8 +1067,8 @@
   "posted": 1796204393,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1063,8 +1088,8 @@
   "posted": 1796204107,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1085,7 +1110,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1105,8 +1130,8 @@
   "posted": 1796202608,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1126,8 +1151,8 @@
   "posted": 1796202436,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1147,8 +1172,8 @@
   "posted": 1796201706,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1168,8 +1193,8 @@
   "posted": 1796201516,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1189,8 +1214,8 @@
   "posted": 1796201105,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1210,8 +1235,8 @@
   "posted": 1796200989,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1231,8 +1256,8 @@
   "posted": 1796200805,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1252,8 +1277,8 @@
   "posted": 1796200536,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1273,8 +1298,8 @@
   "posted": 1796199550,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1294,8 +1319,8 @@
   "posted": 1796198703,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1320,8 +1345,8 @@
   "posted": 1796197500,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1341,8 +1366,8 @@
   "posted": 1796195712,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1362,8 +1387,8 @@
   "posted": 1796195112,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1387,8 +1412,8 @@
   "posted": 1796193909,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1408,8 +1433,8 @@
   "posted": 1796163307,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1429,8 +1454,8 @@
   "posted": 1796162001,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1450,8 +1475,8 @@
   "posted": 1796151305,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1471,8 +1496,8 @@
   "posted": 1796145424,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1492,8 +1517,8 @@
   "posted": 1796145311,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1513,8 +1538,8 @@
   "posted": 1796145027,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1534,8 +1559,8 @@
   "posted": 1796145010,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1555,8 +1580,8 @@
   "posted": 1796143808,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1577,8 +1602,8 @@
   "posted": 1796140812,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1598,8 +1623,8 @@
   "posted": 1796140804,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1619,8 +1644,8 @@
   "posted": 1796138701,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1640,8 +1665,8 @@
   "posted": 1796138400,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1661,8 +1686,8 @@
   "posted": 1796137905,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1682,8 +1707,8 @@
   "posted": 1796136011,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1703,8 +1728,8 @@
   "posted": 1796136011,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1724,8 +1749,8 @@
   "posted": 1796135710,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1745,29 +1770,8 @@
   "posted": 1796135650,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
-  "active": true
- },
- {
-  "id": "17d83974864a",
-  "company": "Motorola Solutions",
-  "title": "Intern Software Developer (Salesforce)",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887",
-  "locations": [
-   "Krakow, Poland"
-  ],
-  "scope": "pl",
-  "mode": "office",
-  "category": "swe",
-  "level": "intern",
-  "ua": null,
-  "salary": null,
-  "posted": 1796135050,
-  "source": "workday",
-  "origin": "workday:motorolasolutions",
-  "first_seen": 1796205334,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1791,8 +1795,8 @@
   "posted": 1796134508,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1812,8 +1816,8 @@
   "posted": 1796134302,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1833,8 +1837,8 @@
   "posted": 1796134208,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1854,8 +1858,8 @@
   "posted": 1796134161,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1875,8 +1879,8 @@
   "posted": 1796133984,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1897,8 +1901,8 @@
   "posted": 1796133072,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1918,8 +1922,8 @@
   "posted": 1796131202,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1939,8 +1943,8 @@
   "posted": 1796129673,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1960,8 +1964,8 @@
   "posted": 1796129416,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -1981,8 +1985,8 @@
   "posted": 1796127913,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2002,8 +2006,8 @@
   "posted": 1796127845,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2025,7 +2029,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2045,8 +2049,8 @@
   "posted": 1796127308,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2066,8 +2070,8 @@
   "posted": 1796127308,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2087,8 +2091,8 @@
   "posted": 1796127113,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2108,8 +2112,8 @@
   "posted": 1796127020,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2129,8 +2133,8 @@
   "posted": 1796127006,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2150,8 +2154,8 @@
   "posted": 1796125810,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2171,8 +2175,8 @@
   "posted": 1796125261,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2193,8 +2197,8 @@
   "posted": 1796125222,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2214,8 +2218,8 @@
   "posted": 1796124878,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2235,8 +2239,8 @@
   "posted": 1796124007,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2256,8 +2260,8 @@
   "posted": 1796123707,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2277,8 +2281,8 @@
   "posted": 1796123406,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2302,8 +2306,8 @@
   "posted": 1796123108,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2323,8 +2327,8 @@
   "posted": 1796122805,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2344,8 +2348,8 @@
   "posted": 1796122504,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2365,8 +2369,8 @@
   "posted": 1796122203,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2387,7 +2391,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2411,8 +2415,8 @@
   "posted": 1796121903,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2432,8 +2436,8 @@
   "posted": 1796121302,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2453,8 +2457,8 @@
   "posted": 1796120440,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2478,8 +2482,8 @@
   "posted": 1796120401,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2500,8 +2504,8 @@
   "posted": 1796119503,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2523,7 +2527,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2544,7 +2548,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2567,8 +2571,8 @@
   "posted": 1796119201,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2595,8 +2599,8 @@
   "posted": 1796119201,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2622,7 +2626,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2642,8 +2646,8 @@
   "posted": 1796118460,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2663,8 +2667,8 @@
   "posted": 1796116647,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2684,8 +2688,8 @@
   "posted": 1796116301,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2705,8 +2709,8 @@
   "posted": 1796116261,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2726,8 +2730,8 @@
   "posted": 1796116197,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2747,8 +2751,8 @@
   "posted": 1796115912,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2768,8 +2772,8 @@
   "posted": 1796115610,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2789,8 +2793,8 @@
   "posted": 1796115596,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2810,8 +2814,8 @@
   "posted": 1796114707,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2831,8 +2835,8 @@
   "posted": 1796113585,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2856,8 +2860,8 @@
   "posted": 1796113084,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2883,8 +2887,8 @@
   "posted": 1796112303,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2906,8 +2910,8 @@
   "posted": 1796112019,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2928,8 +2932,8 @@
   "posted": 1796111702,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2951,8 +2955,8 @@
   "posted": 1796111351,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2974,8 +2978,8 @@
   "posted": 1796110800,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -2995,8 +2999,8 @@
   "posted": 1796109613,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3016,8 +3020,8 @@
   "posted": 1796108627,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3039,8 +3043,8 @@
   "posted": 1796108111,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3060,8 +3064,8 @@
   "posted": 1796108111,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3081,8 +3085,8 @@
   "posted": 1796102702,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3117,8 +3121,8 @@
   "posted": 1796079600,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3141,7 +3145,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3162,8 +3166,8 @@
   "posted": 1796065505,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3184,7 +3188,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3205,8 +3209,8 @@
   "posted": 1796061902,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3230,8 +3234,8 @@
   "posted": 1796060414,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3251,8 +3255,8 @@
   "posted": 1796058311,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3276,8 +3280,8 @@
   "posted": 1796057109,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3301,8 +3305,8 @@
   "posted": 1796051102,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3323,7 +3327,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3345,8 +3349,8 @@
   "posted": 1796049900,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3368,8 +3372,8 @@
   "posted": 1796049603,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3389,8 +3393,8 @@
   "posted": 1796049579,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3410,8 +3414,8 @@
   "posted": 1796049002,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3431,8 +3435,8 @@
   "posted": 1796048798,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3452,8 +3456,8 @@
   "posted": 1796048494,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3476,8 +3480,8 @@
   "posted": 1796048401,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3512,8 +3516,8 @@
   "posted": 1796048259,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3533,8 +3537,8 @@
   "posted": 1796047861,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3554,8 +3558,8 @@
   "posted": 1796047814,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3579,8 +3583,8 @@
   "posted": 1796047514,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3601,7 +3605,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3621,8 +3625,8 @@
   "posted": 1796047514,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3642,8 +3646,8 @@
   "posted": 1796047513,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3663,8 +3667,8 @@
   "posted": 1796047214,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3685,7 +3689,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3705,8 +3709,8 @@
   "posted": 1796047207,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3726,8 +3730,8 @@
   "posted": 1796046612,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3747,8 +3751,8 @@
   "posted": 1796046612,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3768,8 +3772,8 @@
   "posted": 1796046312,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3789,8 +3793,8 @@
   "posted": 1796046011,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3811,7 +3815,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3831,8 +3835,8 @@
   "posted": 1796042521,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3852,8 +3856,8 @@
   "posted": 1796041675,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3874,7 +3878,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3894,8 +3898,8 @@
   "posted": 1796041204,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3915,8 +3919,8 @@
   "posted": 1796040904,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3936,8 +3940,8 @@
   "posted": 1796040682,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3957,8 +3961,8 @@
   "posted": 1796040655,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3979,7 +3983,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -3999,8 +4003,8 @@
   "posted": 1796040350,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4020,8 +4024,8 @@
   "posted": 1796040172,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4041,8 +4045,8 @@
   "posted": 1796040168,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4062,8 +4066,8 @@
   "posted": 1796039702,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4083,8 +4087,8 @@
   "posted": 1796038869,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4104,8 +4108,8 @@
   "posted": 1796037901,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4126,7 +4130,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4147,7 +4151,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4171,8 +4175,8 @@
   "posted": 1796037314,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4192,8 +4196,8 @@
   "posted": 1796037242,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4213,8 +4217,8 @@
   "posted": 1796036412,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4234,8 +4238,8 @@
   "posted": 1796036412,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4258,8 +4262,8 @@
   "posted": 1796036111,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4279,8 +4283,8 @@
   "posted": 1796035209,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4301,7 +4305,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4321,8 +4325,8 @@
   "posted": 1796033107,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4342,8 +4346,8 @@
   "posted": 1796033105,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4363,8 +4367,8 @@
   "posted": 1796032805,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4385,8 +4389,8 @@
   "posted": 1796032203,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4406,8 +4410,8 @@
   "posted": 1796030701,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4427,8 +4431,8 @@
   "posted": 1796030701,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4448,8 +4452,8 @@
   "posted": 1796030701,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4469,8 +4473,8 @@
   "posted": 1796029587,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4490,8 +4494,8 @@
   "posted": 1796029506,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4514,7 +4518,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4534,8 +4538,8 @@
   "posted": 1796029206,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4555,8 +4559,8 @@
   "posted": 1796029206,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4576,8 +4580,8 @@
   "posted": 1796029206,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4597,8 +4601,8 @@
   "posted": 1796026704,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4618,8 +4622,8 @@
   "posted": 1796025616,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4639,8 +4643,8 @@
   "posted": 1796025462,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4660,8 +4664,8 @@
   "posted": 1796025314,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4681,8 +4685,8 @@
   "posted": 1796024571,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4702,8 +4706,8 @@
   "posted": 1796023511,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4727,8 +4731,8 @@
   "posted": 1796022833,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4752,8 +4756,8 @@
   "posted": 1796022454,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4773,8 +4777,8 @@
   "posted": 1796022452,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4798,8 +4802,8 @@
   "posted": 1796022382,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4819,8 +4823,8 @@
   "posted": 1796022310,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4842,8 +4846,8 @@
   "posted": 1796021908,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4867,8 +4871,8 @@
   "posted": 1796021905,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4892,8 +4896,8 @@
   "posted": 1796021851,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4913,8 +4917,8 @@
   "posted": 1796021108,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4934,8 +4938,8 @@
   "posted": 1796020508,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4955,8 +4959,8 @@
   "posted": 1796020457,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -4979,8 +4983,8 @@
   "posted": 1795975213,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5004,8 +5008,8 @@
   "posted": 1795973111,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5025,8 +5029,8 @@
   "posted": 1795972511,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5046,8 +5050,8 @@
   "posted": 1795966503,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5071,7 +5075,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5091,8 +5095,8 @@
   "posted": 1795965301,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5112,8 +5116,8 @@
   "posted": 1795963803,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5133,8 +5137,8 @@
   "posted": 1795963803,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5154,8 +5158,8 @@
   "posted": 1795963202,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5179,8 +5183,8 @@
   "posted": 1795962901,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5200,8 +5204,8 @@
   "posted": 1795962001,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5221,8 +5225,8 @@
   "posted": 1795961113,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5244,8 +5248,8 @@
   "posted": 1795960814,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5270,8 +5274,8 @@
   "posted": 1795960574,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5291,8 +5295,8 @@
   "posted": 1795960512,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5312,8 +5316,8 @@
   "posted": 1795960212,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5333,8 +5337,8 @@
   "posted": 1795958711,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5354,8 +5358,8 @@
   "posted": 1795956307,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5376,7 +5380,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5396,8 +5400,8 @@
   "posted": 1795955406,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5417,8 +5421,8 @@
   "posted": 1795954507,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5438,8 +5442,8 @@
   "posted": 1795954505,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5459,8 +5463,8 @@
   "posted": 1795954505,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5480,8 +5484,8 @@
   "posted": 1795954505,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5502,8 +5506,8 @@
   "posted": 1795953376,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5523,8 +5527,8 @@
   "posted": 1795953304,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5544,8 +5548,8 @@
   "posted": 1795952703,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5565,8 +5569,8 @@
   "posted": 1795951201,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5589,7 +5593,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5612,7 +5616,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5632,8 +5636,8 @@
   "posted": 1795950014,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5655,8 +5659,8 @@
   "posted": 1795948811,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5676,8 +5680,8 @@
   "posted": 1795947909,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5701,8 +5705,8 @@
   "posted": 1795947609,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5722,8 +5726,8 @@
   "posted": 1795947609,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5745,8 +5749,8 @@
   "posted": 1795946105,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5772,8 +5776,8 @@
   "posted": 1795944603,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5793,8 +5797,8 @@
   "posted": 1795944603,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5818,8 +5822,8 @@
   "posted": 1795944603,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5839,8 +5843,8 @@
   "posted": 1795944001,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5862,8 +5866,8 @@
   "posted": 1795943701,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5889,8 +5893,8 @@
   "posted": 1795943400,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5910,8 +5914,8 @@
   "posted": 1795943110,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5931,8 +5935,8 @@
   "posted": 1795943109,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5952,8 +5956,8 @@
   "posted": 1795941607,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5973,8 +5977,8 @@
   "posted": 1795940105,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -5994,8 +5998,8 @@
   "posted": 1795938002,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6015,8 +6019,8 @@
   "posted": 1795937403,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6036,8 +6040,8 @@
   "posted": 1795937402,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6057,8 +6061,8 @@
   "posted": 1795906800,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6078,8 +6082,8 @@
   "posted": 1795899613,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6099,8 +6103,8 @@
   "posted": 1795896010,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6120,8 +6124,8 @@
   "posted": 1795896010,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6141,8 +6145,8 @@
   "posted": 1795896010,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6163,7 +6167,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6183,8 +6187,8 @@
   "posted": 1795889103,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6204,8 +6208,8 @@
   "posted": 1795886113,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6225,8 +6229,8 @@
   "posted": 1795881906,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6246,8 +6250,8 @@
   "posted": 1795879012,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6268,8 +6272,8 @@
   "posted": 1795878901,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6289,8 +6293,8 @@
   "posted": 1795878600,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6310,8 +6314,8 @@
   "posted": 1795878001,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6331,8 +6335,8 @@
   "posted": 1795878001,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6352,8 +6356,8 @@
   "posted": 1795876513,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6373,8 +6377,8 @@
   "posted": 1795874712,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6395,8 +6399,8 @@
   "posted": 1795874711,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6417,8 +6421,8 @@
   "posted": 1795873550,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6439,8 +6443,8 @@
   "posted": 1795871706,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6486,8 +6490,8 @@
   "posted": 1795869302,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6508,8 +6512,8 @@
   "posted": 1795869302,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6529,8 +6533,8 @@
   "posted": 1795868701,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6551,7 +6555,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6572,7 +6576,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6593,7 +6597,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6613,8 +6617,8 @@
   "posted": 1795866012,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6634,8 +6638,8 @@
   "posted": 1795864811,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6655,8 +6659,8 @@
   "posted": 1795863909,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6676,8 +6680,8 @@
   "posted": 1795861505,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6697,8 +6701,8 @@
   "posted": 1795860604,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6718,8 +6722,8 @@
   "posted": 1795860304,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6739,8 +6743,8 @@
   "posted": 1795860003,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6762,7 +6766,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6783,8 +6787,8 @@
   "posted": 1795858200,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6804,8 +6808,8 @@
   "posted": 1795857738,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6825,8 +6829,8 @@
   "posted": 1795856862,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6849,8 +6853,8 @@
   "posted": 1795856702,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6873,8 +6877,8 @@
   "posted": 1795856702,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6894,8 +6898,8 @@
   "posted": 1795854311,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6915,8 +6919,8 @@
   "posted": 1795853710,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6940,8 +6944,8 @@
   "posted": 1795853111,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6961,8 +6965,8 @@
   "posted": 1795851907,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -6982,8 +6986,8 @@
   "posted": 1795850108,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7003,8 +7007,8 @@
   "posted": 1795850105,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7024,8 +7028,8 @@
   "posted": 1795849504,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7045,8 +7049,8 @@
   "posted": 1795843811,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7066,8 +7070,8 @@
   "posted": 1795827301,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7087,8 +7091,8 @@
   "posted": 1795820448,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7108,8 +7112,8 @@
   "posted": 1795801176,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7129,8 +7133,8 @@
   "posted": 1795799711,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7150,8 +7154,8 @@
   "posted": 1795798615,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7171,8 +7175,8 @@
   "posted": 1795796405,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7192,8 +7196,8 @@
   "posted": 1795795866,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7213,8 +7217,8 @@
   "posted": 1795795504,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7234,8 +7238,8 @@
   "posted": 1795792529,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7255,8 +7259,8 @@
   "posted": 1795792212,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7276,8 +7280,8 @@
   "posted": 1795791913,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7297,8 +7301,8 @@
   "posted": 1795790878,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7318,8 +7322,8 @@
   "posted": 1795790697,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7339,8 +7343,8 @@
   "posted": 1795789984,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7360,8 +7364,8 @@
   "posted": 1795789857,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7381,8 +7385,8 @@
   "posted": 1795788906,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7402,8 +7406,8 @@
   "posted": 1795787694,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7423,8 +7427,8 @@
   "posted": 1795785649,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7445,7 +7449,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7465,8 +7469,8 @@
   "posted": 1795776622,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7490,8 +7494,8 @@
   "posted": 1795772699,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7511,8 +7515,8 @@
   "posted": 1795772636,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7533,7 +7537,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7553,8 +7557,8 @@
   "posted": 1795766714,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7574,8 +7578,8 @@
   "posted": 1795765512,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7627,8 +7631,8 @@
   "posted": 1795734000,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7648,8 +7652,8 @@
   "posted": 1795724397,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7669,8 +7673,8 @@
   "posted": 1795711832,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7693,7 +7697,7 @@
   "source": "justjoin.it",
   "origin": "justjoin.it",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7713,8 +7717,8 @@
   "posted": 1795704577,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7735,8 +7739,8 @@
   "posted": 1795699324,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7756,8 +7760,8 @@
   "posted": 1795696884,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7778,7 +7782,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7798,8 +7802,8 @@
   "posted": 1795689600,
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7819,8 +7823,8 @@
   "posted": 1795689364,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7841,7 +7845,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7861,8 +7865,8 @@
   "posted": 1795685146,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7882,8 +7886,8 @@
   "posted": 1795683478,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7903,8 +7907,8 @@
   "posted": 1795681047,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7924,8 +7928,8 @@
   "posted": 1795622249,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -7945,50 +7949,8 @@
   "posted": 1795621013,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
-  "active": true
- },
- {
-  "id": "92a688cc165d",
-  "company": "Intel",
-  "title": "Linux Graphics Virtualization (SR-IOV) Intern",
-  "url": "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479",
-  "locations": [
-   "Poland, Gdansk"
-  ],
-  "scope": "pl",
-  "mode": "office",
-  "category": "ops",
-  "level": "intern",
-  "ua": null,
-  "salary": null,
-  "posted": 1795616833,
-  "source": "workday",
-  "origin": "workday:intel",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
-  "active": true
- },
- {
-  "id": "abe08ac19e2a",
-  "company": "Nvidia",
-  "title": "Image and Data Processing Libraries Intern",
-  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517",
-  "locations": [
-   "Poland, Warsaw"
-  ],
-  "scope": "pl",
-  "mode": "office",
-  "category": "ai",
-  "level": "intern",
-  "ua": null,
-  "salary": null,
-  "posted": 1795616782,
-  "source": "workday",
-  "origin": "workday:nvidia",
-  "first_seen": 1796207800,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8008,8 +7970,8 @@
   "posted": 1795616757,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8038,7 +8000,175 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d4e7699637f9",
+  "company": "It Connect",
+  "title": "Network and Firewall Operations Engineer",
+  "url": "https://www.pracuj.pl/praca/network-and-firewall-operations-engineer-warszawa-chlodna-51,oferta,1005240940",
+  "locations": [
+   "Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": "9 500–11 000 zł brutto / mies.",
+  "posted": 1795613028,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "0b9d5d19ced1",
+  "company": "Częstobud",
+  "title": "Informatyk / Młodszy specjalista ds. wsparcia IT (K/M)",
+  "url": "https://www.pracuj.pl/praca/informatyk-mlodszy-specjalista-ds-wsparcia-it-k-m-czestochowa,oferta,1005240859",
+  "locations": [
+   "Częstochowa, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795612430,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d0869e0b284b",
+  "company": "It Connect",
+  "title": "Windows/Linux Operations Engineer",
+  "url": "https://www.pracuj.pl/praca/windows-linux-operations-engineer-warszawa,oferta,1005240739",
+  "locations": [
+   "Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": "9 500–11 000 zł brutto / mies.",
+  "posted": 1795611339,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "08e72e7371bc",
+  "company": "Fundacja Szkoła w Chmurze",
+  "title": "Python Backend Developer",
+  "url": "https://www.pracuj.pl/praca/python-backend-developer-warszawa-powazkowska-44c,oferta,1005240711",
+  "locations": [
+   "Warszawa, Żoliborz, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": "5 500–8 500 zł / mies. (zal. od umowy)",
+  "posted": 1795611015,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "75865f76618a",
+  "company": "Polskie Centrum Akredytacji",
+  "title": "Młodszy Specjalista / Młodsza Specjalistka ds. Wsparcia IT (Junior Help Desk)",
+  "url": "https://www.pracuj.pl/praca/mlodszy-specjalista-mlodsza-specjalistka-ds-wsparcia-it-junior-help-desk-warszawa-szczotkarska-42,oferta,1005240684",
+  "locations": [
+   "Warszawa, Bemowo, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795610641,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "69d7fc491cf3",
+  "company": "Kontomatik",
+  "title": "Technical Support Engineer (L1/L2)",
+  "url": "https://justjoin.it/job-offer/kontomatik-sp-z-o-o--technical-support-engineer-l1-l2--warszawa-support-e33e8277",
+  "locations": [
+   "Warszawa, Poland"
+  ],
+  "scope": "pl",
+  "mode": "remote",
+  "category": "ops",
+  "level": "junior",
+  "ua": false,
+  "salary": "7 000–10 000 PLN",
+  "posted": 1795608306,
+  "source": "justjoin.it",
+  "origin": "justjoin.it",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "33feb6efc80f",
+  "company": "E80 Group",
+  "title": "Junior LGV Projects Programmer",
+  "url": "https://www.pracuj.pl/praca/junior-lgv-projects-programmer-krakow-profesora-michala-zyczkowskiego-19,oferta,1005240450",
+  "locations": [
+   "Kraków, Czyżyny, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795607721,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "bd2470b37461",
+  "company": "Jobiren",
+  "title": "Młodszy Specjalista ds. Wsparcia IT i Administracji Aplikacji",
+  "url": "https://www.pracuj.pl/praca/mlodszy-specjalista-ds-wsparcia-it-i-administracji-aplikacji-rzeszow,oferta,1005240302",
+  "locations": [
+   "Rzeszów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": "4 806–5 000 zł / mies. (zal. od umowy)",
+  "posted": 1795605878,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8273,6 +8403,69 @@
   "active": true
  },
  {
+  "id": "0451e57071a1",
+  "company": "Macrobond Financial Polska",
+  "title": "Junior System Administrator",
+  "url": "https://www.pracuj.pl/praca/junior-system-administrator-szczecin-jacka-malczewskiego-26,oferta,1005239828",
+  "locations": [
+   "Szczecin, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795600037,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d2b12b60339b",
+  "company": "Transfer Multisort Elektronik",
+  "title": "Junior Computer Vision Engineer (K/M)",
+  "url": "https://www.pracuj.pl/praca/junior-computer-vision-engineer-k-m-rzgow-elektroniczna-2,oferta,1005239803",
+  "locations": [
+   "Rzgów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795599790,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "edd219c79e10",
+  "company": "PKO Leasing",
+  "title": "Młodszy specjalista ds. hurtowni danych",
+  "url": "https://www.pracuj.pl/praca/mlodszy-specjalista-ds-hurtowni-danych-warszawa,oferta,1005239586",
+  "locations": [
+   "Warszawa, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795596427,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
   "id": "67c988cf46a5",
   "company": "Innowise",
   "title": "Trainee Data Engineer (with German)",
@@ -8290,7 +8483,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8311,7 +8504,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8332,7 +8525,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8352,8 +8545,8 @@
   "posted": 1795529182,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8373,8 +8566,8 @@
   "posted": 1795528720,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8394,8 +8587,8 @@
   "posted": 1795527998,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8415,8 +8608,8 @@
   "posted": 1795526951,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8436,8 +8629,8 @@
   "posted": 1795520007,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8458,7 +8651,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8479,7 +8672,70 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "8566ef8436cb",
+  "company": "T2S",
+  "title": "Młodszy programista C# .NET (m/k)",
+  "url": "https://www.pracuj.pl/praca/mlodszy-programista-c%23-net-m-k-warszawa-krakowiakow-80-98,oferta,1005236360",
+  "locations": [
+   "Warszawa, Włochy, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": "7 000–12 000 zł / mies. (zal. od umowy)",
+  "posted": 1795443054,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "9632c3237d24",
+  "company": "Develsoft",
+  "title": "Konsultant / Konsultantka ERP - Księgowość / Kadry i Płace",
+  "url": "https://www.pracuj.pl/praca/konsultant-konsultantka-erp-ksiegowosc-kadry-i-place-rzeszow,oferta,1005236347",
+  "locations": [
+   "Rzeszów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795442812,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "2de85a462e57",
+  "company": "Orange Polska",
+  "title": "Service Infrastructure Engineer",
+  "url": "https://www.pracuj.pl/praca/service-infrastructure-engineer-warszawa,oferta,1005236096",
+  "locations": [
+   "Warszawa, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795440137,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8605,8 +8861,8 @@
   "posted": 1795426255,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8626,8 +8882,8 @@
   "posted": 1795425175,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8647,8 +8903,8 @@
   "posted": 1795424995,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8668,8 +8924,8 @@
   "posted": 1795423890,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8689,8 +8945,8 @@
   "posted": 1795420414,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8710,8 +8966,8 @@
   "posted": 1795388400,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8731,8 +8987,8 @@
   "posted": 1795388400,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8753,7 +9009,7 @@
   "source": "nofluffjobs",
   "origin": "nofluffjobs",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8773,8 +9029,8 @@
   "posted": 1795190255,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8794,8 +9050,8 @@
   "posted": 1795189942,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8815,8 +9071,147 @@
   "posted": 1795185944,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "0e0397ae01a9",
+  "company": "IGE-XAO Polska",
+  "title": "Automatic Tests Developer Junior",
+  "url": "https://www.pracuj.pl/praca/automatic-tests-developer-junior-krakow-generala-bohdana-zielinskiego-22,oferta,1005232957",
+  "locations": [
+   "Kraków, Dębniki, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "qa",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795184110,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "a325e44f98ca",
+  "company": "Sagitum",
+  "title": "Młodszy Inżynier Systemowy / Junior System Engineer (k/m)",
+  "url": "https://www.pracuj.pl/praca/mlodszy-inzynier-systemowy-junior-system-engineer-k-m-rzeszow-jana-twardowskiego-9,oferta,1005232954",
+  "locations": [
+   "Rzeszów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": "6 000–9 000 zł brutto / mies.",
+  "posted": 1795184097,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "fa8a05e19aca",
+  "company": "Wrosystem",
+  "title": "Młodszy Specjalista / Młodsza Specjalistka ds. Informatyki",
+  "url": "https://www.pracuj.pl/praca/mlodszy-specjalista-mlodsza-specjalistka-ds-informatyki-pruszcz-gdanski-feliksa-nowowiejskiego-31,oferta,1005232572",
+  "locations": [
+   "Pruszcz Gdański, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795179730,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "3d7a74ca2f3a",
+  "company": "Sii",
+  "title": "IT Service Desk Specialist with German/French/Spanish (f/m/x)",
+  "url": "https://www.pracuj.pl/praca/it-service-desk-specialist-with-german-french-spanish-f-m-x-bialystok-jozefa-marjanskiego-3,oferta,1005232281",
+  "locations": [
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland",
+   "Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795175970,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d0c22693df11",
+  "company": "Wazdan Services Limited",
+  "title": "Junior Linux Administrator",
+  "url": "https://www.pracuj.pl/praca/junior-linux-administrator-opole-technologiczna-4,oferta,1005232162",
+  "locations": [
+   "Opole, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795174506,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "bf4b5abf121c",
+  "company": "Sii",
+  "title": "Junior Endpoint Management Engineer (f/m/x)",
+  "url": "https://www.pracuj.pl/praca/junior-endpoint-management-engineer-f-m-x-warszawa-aleja-niepodleglosci-69,oferta,1005231736",
+  "locations": [
+   "Warszawa, Mokotów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1795169935,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -8997,7 +9392,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9017,8 +9412,8 @@
   "posted": 1795160678,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9038,8 +9433,8 @@
   "posted": 1795157495,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9060,7 +9455,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9082,7 +9477,7 @@
   "first_seen": 1796204322,
   "last_seen": 1796208338,
   "active": false,
-  "date_closed": 1796221427
+  "date_closed": 1796221890
  },
  {
   "id": "a458389b30fb",
@@ -9101,8 +9496,8 @@
   "posted": 1795099702,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9122,8 +9517,8 @@
   "posted": 1795099279,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9143,8 +9538,8 @@
   "posted": 1795097003,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9164,8 +9559,8 @@
   "posted": 1795086369,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9185,8 +9580,8 @@
   "posted": 1795083848,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9206,8 +9601,8 @@
   "posted": 1795082393,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9227,8 +9622,8 @@
   "posted": 1795081678,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9248,8 +9643,8 @@
   "posted": 1795073181,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9269,8 +9664,8 @@
   "posted": 1795073015,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9290,8 +9685,8 @@
   "posted": 1795042800,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9311,8 +9706,8 @@
   "posted": 1795013315,
   "source": "greenhouse",
   "origin": "greenhouse:ocadogroup",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9332,8 +9727,8 @@
   "posted": 1795012429,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9353,8 +9748,8 @@
   "posted": 1795011193,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9374,8 +9769,8 @@
   "posted": 1795008213,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9395,8 +9790,8 @@
   "posted": 1795006740,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9416,8 +9811,8 @@
   "posted": 1795003095,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9437,8 +9832,8 @@
   "posted": 1795002802,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9459,7 +9854,7 @@
   "source": "smartrecruiters",
   "origin": "smartrecruiters:BoschGroup",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9479,8 +9874,8 @@
   "posted": 1794995975,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9500,8 +9895,8 @@
   "posted": 1794993247,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9521,8 +9916,8 @@
   "posted": 1794992287,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9543,7 +9938,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9563,8 +9958,8 @@
   "posted": 1794989414,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9584,8 +9979,8 @@
   "posted": 1794946776,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9605,8 +10000,8 @@
   "posted": 1794932453,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9626,8 +10021,8 @@
   "posted": 1794931912,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9647,29 +10042,8 @@
   "posted": 1794929364,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
-  "active": true
- },
- {
-  "id": "23e7a5e60e64",
-  "company": "Intel",
-  "title": "Automation Developer - Graphics Software Internship",
-  "url": "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Automation-Developer---Graphics-Software-Internship_JR0289264",
-  "locations": [
-   "Poland, Gdansk"
-  ],
-  "scope": "pl",
-  "mode": "office",
-  "category": "swe",
-  "level": "intern",
-  "ua": null,
-  "salary": null,
-  "posted": 1794925633,
-  "source": "workday",
-  "origin": "workday:intel",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9689,8 +10063,8 @@
   "posted": 1794924407,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9710,8 +10084,8 @@
   "posted": 1794923910,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9731,8 +10105,8 @@
   "posted": 1794923678,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9752,8 +10126,8 @@
   "posted": 1794923328,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9773,8 +10147,8 @@
   "posted": 1794915327,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9794,8 +10168,8 @@
   "posted": 1794911091,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9815,8 +10189,8 @@
   "posted": 1794908390,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9837,7 +10211,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9857,8 +10231,29 @@
   "posted": 1794899394,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d415b6027450",
+  "company": "Visa",
+  "title": "Software Engineer Intern",
+  "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2",
+  "locations": [
+   "PL - Warsaw, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1794873600,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9878,8 +10273,8 @@
   "posted": 1794840734,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9899,8 +10294,8 @@
   "posted": 1794839808,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9920,8 +10315,8 @@
   "posted": 1794838108,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9941,8 +10336,8 @@
   "posted": 1794836376,
   "source": "greenhouse",
   "origin": "greenhouse:canonical",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9962,8 +10357,8 @@
   "posted": 1794830506,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -9983,8 +10378,8 @@
   "posted": 1794827832,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10004,8 +10399,8 @@
   "posted": 1794825265,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10025,8 +10420,8 @@
   "posted": 1794823937,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10046,8 +10441,8 @@
   "posted": 1794823691,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10067,8 +10462,8 @@
   "posted": 1794822581,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10088,8 +10483,8 @@
   "posted": 1794821025,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10109,8 +10504,8 @@
   "posted": 1794816322,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10130,8 +10525,8 @@
   "posted": 1794813976,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10151,8 +10546,8 @@
   "posted": 1794783600,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10193,8 +10588,8 @@
   "posted": 1794579612,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10214,8 +10609,8 @@
   "posted": 1794576466,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10235,8 +10630,8 @@
   "posted": 1794575172,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10256,8 +10651,8 @@
   "posted": 1794572500,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10277,8 +10672,8 @@
   "posted": 1794557927,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10299,7 +10694,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10320,7 +10715,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10340,8 +10735,8 @@
   "posted": 1794554900,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10361,8 +10756,8 @@
   "posted": 1794553928,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10382,8 +10777,8 @@
   "posted": 1794498249,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10403,8 +10798,8 @@
   "posted": 1794495710,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10424,8 +10819,8 @@
   "posted": 1794491152,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10445,8 +10840,8 @@
   "posted": 1794490271,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10466,8 +10861,8 @@
   "posted": 1794489298,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10487,8 +10882,29 @@
   "posted": 1794489200,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "5f7056dffbde",
+  "company": "Jamf",
+  "title": "B2B Software Engineer I (Java/Kotlin, Angular/Vue)",
+  "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6256067004&gh_jid=6256067004",
+  "locations": [
+   "Katowice, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1794485266,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10508,8 +10924,8 @@
   "posted": 1794484576,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10529,8 +10945,8 @@
   "posted": 1794484483,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10550,8 +10966,8 @@
   "posted": 1794477267,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10571,8 +10987,8 @@
   "posted": 1794471839,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10592,8 +11008,71 @@
   "posted": 1794471289,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "e68ae9005481",
+  "company": "ABB",
+  "title": "Jr. Mobile App. Subject Mater Expert",
+  "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Krakow-Lesser-Poland-Poland/Jr-Mobile-App-Subject-Mater-Expert_JR00053131",
+  "locations": [
+   "Krakow, Lesser Poland, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1794441600,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "c677e99296bc",
+  "company": "Citi",
+  "title": "Technology - Cyber Security, Full Time Analyst, Warsaw 2027",
+  "url": "https://jobs.citi.com/job/warsaw/technology-cyber-security-full-time-analyst-warsaw-2027/287/102767853424",
+  "locations": [
+   "Warsaw, 78, PL"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1794441600,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "3dd30d9563ce",
+  "company": "Motorola",
+  "title": "Intern Software Developer",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--C-C---_R70024",
+  "locations": [
+   "Krakow, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1794441600,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10615,7 +11094,7 @@
   "source": "ashby",
   "origin": "ashby:snowflake",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10637,7 +11116,7 @@
   "source": "ashby",
   "origin": "ashby:snowflake",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10658,7 +11137,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10678,8 +11157,8 @@
   "posted": 1794336363,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10699,8 +11178,8 @@
   "posted": 1794322782,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10720,8 +11199,8 @@
   "posted": 1794321624,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10741,29 +11220,8 @@
   "posted": 1794321158,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
-  "active": true
- },
- {
-  "id": "fd7d7025b16e",
-  "company": "Motorola Solutions",
-  "title": "Intern Software Developer (JavaScript & React)",
-  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--JavaScript---React-_R70490",
-  "locations": [
-   "Krakow, Poland"
-  ],
-  "scope": "pl",
-  "mode": "office",
-  "category": "swe",
-  "level": "intern",
-  "ua": null,
-  "salary": null,
-  "posted": 1794320650,
-  "source": "workday",
-  "origin": "workday:motorolasolutions",
-  "first_seen": 1796205334,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10784,7 +11242,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10804,8 +11262,8 @@
   "posted": 1794319505,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10825,8 +11283,29 @@
   "posted": 1794319373,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "cceb172711d5",
+  "company": "Poland and Central-Eastern Europe",
+  "title": "Junior IT HelpDesk",
+  "url": "https://job-boards.greenhouse.io/xebiacee/jobs/6254066004",
+  "locations": [
+   "Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1794318582,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10851,10 +11330,115 @@
   "date_closed": 1796204533
  },
  {
+  "id": "ccd4440a83fc",
+  "company": "Opera",
+  "title": "Frontend Developer Intern",
+  "url": "https://jobs.opera.com/jobs/8697601-frontend-developer-intern",
+  "locations": [
+   "Wrocław, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1794312347,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
   "id": "30ab9a582e4f",
   "company": "E80 Group",
   "title": "Junior SQL C# .NET Automation Software Programmer",
   "url": "https://www.pracuj.pl/praca/junior-sql-c%23-net-automation-software-programmer-krakow-profesora-michala-zyczkowskiego-19,oferta,1005212345",
+  "locations": [
+   "Kraków, Czyżyny, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1794307616,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "45bdd9a553b9",
+  "company": "Zepter IT",
+  "title": "Młodszy administrator IT",
+  "url": "https://www.pracuj.pl/praca/mlodszy-administrator-it-warszawa,oferta,1005212166",
+  "locations": [
+   "Warszawa, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": "10 000 zł / mies. (zal. od umowy)",
+  "posted": 1794305130,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "bf54cc947120",
+  "company": "Sp Tech Solutions",
+  "title": "Junior .NET MAUI Developer",
+  "url": "https://www.pracuj.pl/praca/junior-net-maui-developer-torun,oferta,1005212096",
+  "locations": [
+   "Toruń, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": "7 000–10 000 zł netto (+ VAT) / mies.",
+  "posted": 1794304556,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "c8bd860932c0",
+  "company": "Upvanta",
+  "title": "Master Data Specialist (SAP)",
+  "url": "https://www.pracuj.pl/praca/master-data-specialist-sap-wroclaw-legnicka-70,oferta,1005212031",
+  "locations": [
+   "Wrocław, Fabryczna, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1794304176,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "fd7d7025b16e",
+  "company": "Motorola",
+  "title": "Intern Software Developer (JavaScript & React)",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--JavaScript---React-_R70490",
   "locations": [
    "Kraków, Czyżyny, Poland"
   ],
@@ -10966,14 +11550,56 @@
   "scope": "pl",
   "mode": "office",
   "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1794268800,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796205334,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "bb2516f7fa10",
+  "company": "MultiTechnology Group",
+  "title": "Fullstack .NET Developer (F/M)",
+  "url": "https://www.pracuj.pl/praca/fullstack-net-developer-f-m-warszawa-poleczki-32,oferta,1005210731",
+  "locations": [
+   "Warszawa, Ursynów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1794234604,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d90e31ee3670",
+  "company": "Wirtualna Polska Media",
+  "title": "iOS Developer",
+  "url": "https://www.pracuj.pl/praca/ios-developer-warszawa-zwirki-i-wigury-16,oferta,1005210204",
+  "locations": [
+   "Warszawa, Włochy, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
   "level": "junior",
   "ua": null,
   "salary": null,
   "posted": 1794229289,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -10993,8 +11619,8 @@
   "posted": 1794229151,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11014,8 +11640,8 @@
   "posted": 1794228732,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11035,8 +11661,8 @@
   "posted": 1794227883,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11056,8 +11682,8 @@
   "posted": 1794227073,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11077,8 +11703,8 @@
   "posted": 1794220713,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11098,8 +11724,8 @@
   "posted": 1794217352,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11119,8 +11745,29 @@
   "posted": 1794209619,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "17d83974864a",
+  "company": "Motorola",
+  "title": "Intern Software Developer (Salesforce)",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887",
+  "locations": [
+   "Krakow, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1794182400,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796205334,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11140,8 +11787,29 @@
   "posted": 1794141675,
   "source": "justjoin.it",
   "origin": "justjoin.it",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "029b442959f1",
+  "company": "Netcompany",
+  "title": "Junior IT Support Specialist - endpoint management (f/m)",
+  "url": "https://jobs.smartrecruiters.com/Netcompany1/744000160239289",
+  "locations": [
+   "Warsaw, Masovian Voivodeship, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793979146,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11161,8 +11829,8 @@
   "posted": 1793976607,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11182,8 +11850,8 @@
   "posted": 1793976192,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11203,8 +11871,8 @@
   "posted": 1793974774,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11224,8 +11892,8 @@
   "posted": 1793974198,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11245,8 +11913,8 @@
   "posted": 1793973965,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11266,8 +11934,8 @@
   "posted": 1793969368,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11287,8 +11955,8 @@
   "posted": 1793967532,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11308,8 +11976,8 @@
   "posted": 1793967288,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11329,8 +11997,50 @@
   "posted": 1793953080,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "b84758892af2",
+  "company": "Dev.Pro",
+  "title": "Junior Software Engineer (Angular, Node.js) - OP02304",
+  "url": "https://apply.workable.com/j/7745313D29",
+  "locations": [
+   "Wrocław, Lower Silesian Voivodeship, Poland"
+  ],
+  "scope": "pl",
+  "mode": "remote",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793923200,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "80d726226f39",
+  "company": "GE HealthCare",
+  "title": "Software Engineer Intern",
+  "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Krakow/Software-Engineer-Intern_R4040613",
+  "locations": [
+   "Krakow, Lesser Poland, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1793923200,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11354,7 +12064,28 @@
   "source": "github:SimplifyJobs",
   "origin": "github",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "bcd6012535d9",
+  "company": "Motorola",
+  "title": "Intern Software Developer C/C++",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer-C-C--_R70432",
+  "locations": [
+   "Krakow, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1793923200,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11374,8 +12105,8 @@
   "posted": 1793890807,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11395,8 +12126,8 @@
   "posted": 1793889112,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11416,8 +12147,8 @@
   "posted": 1793887179,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11438,7 +12169,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11458,8 +12189,8 @@
   "posted": 1793881715,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11479,8 +12210,8 @@
   "posted": 1793880499,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11501,7 +12232,28 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "75742f52331c",
+  "company": "MasterBorn",
+  "title": "Junior Backend Developer (Node.js)",
+  "url": "https://jobs.lever.co/masterborn-2/449dab93-d089-4094-ab7e-1cea3e2ad4d1",
+  "locations": [
+   "Wrocław"
+  ],
+  "scope": "pl",
+  "mode": "remote",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793878752,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11521,8 +12273,8 @@
   "posted": 1793878241,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11543,7 +12295,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -11564,7 +12316,805 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d2073754213e",
+  "company": "Grupa Kapitałowa Inter Cars",
+  "title": "Informatyk regionalny",
+  "url": "https://www.pracuj.pl/praca/informatyk-regionalny-steszew,oferta,1005202943",
+  "locations": [
+   "Stęszew, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793874861,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "82303d1138a0",
+  "company": "\"Flytronic\"",
+  "title": "Analityk - UAV Python Data Analyst [K/M]",
+  "url": "https://www.pracuj.pl/praca/analityk-uav-python-data-analyst-k-m-macierzysz-pow-warszawski-zachodni,oferta,1005202883",
+  "locations": [
+   "Macierzysz (pow. warszawski zachodni), Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793874447,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "4a4a4301ff63",
+  "company": "ITDS Polska",
+  "title": "Junior Securities Settlement IT Analyst – SWIFT",
+  "url": "https://www.pracuj.pl/praca/junior-securities-settlement-it-analyst-swift-warszawa,oferta,1005202787",
+  "locations": [
+   "Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": "8 000–12 600 zł / mies. (zal. od umowy)",
+  "posted": 1793873367,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "79896fd3cd5b",
+  "company": "Holding1",
+  "title": "Młodszy Specjalista / Młodsza Specjalistka ds. Helpdesk",
+  "url": "https://www.pracuj.pl/praca/mlodszy-specjalista-mlodsza-specjalistka-ds-helpdesk-krakow-puszkarska-7f,oferta,1005202526",
+  "locations": [
+   "Kraków, Podgórze Duchackie, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793869419,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "58950ed5883c",
+  "company": "Saint-Gobain",
+  "title": "Business Intelligence & Data Governance Specialist",
+  "url": "https://www.pracuj.pl/praca/business-intelligence-data-governance-specialist-dabrowa-gornicza-szklanych-domow-1,oferta,1005202051",
+  "locations": [
+   "Dąbrowa Górnicza, Poland"
+  ],
+  "scope": "pl",
+  "mode": "remote",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793862060,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "825836d05f50",
+  "company": "Cisco",
+  "title": "Junior Software Engineer, Metadata Catalog - Splunk",
+  "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Junior-Software-Engineer--Metadata-Catalog---Splunk_2027777",
+  "locations": [
+   "Krakow, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793836800,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "38b8849d48e9",
+  "company": "State Street",
+  "title": "Junior Software Engineer - SA",
+  "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Gdansk-Poland/Junior-Software-Engineer---SA_R-799312-1",
+  "locations": [
+   "Gdansk, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793836800,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "e36b0069ca1e",
+  "company": "Telemedi",
+  "title": "QA Engineer (Junior)",
+  "url": "https://apply.workable.com/j/3134FFBB82",
+  "locations": [
+   "Warszawa, Mazowieckie, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "qa",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793836800,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "6a179c93fff1",
+  "company": "Bank Polskiej Spółdzielczości",
+  "title": "Specjalista / Specjalistka Operator SOC – L1/L2",
+  "url": "https://www.pracuj.pl/praca/specjalista-specjalistka-operator-soc-l1-l2-warszawa-grzybowska-81,oferta,1005201549",
+  "locations": [
+   "Warszawa, Wola, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793803863,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "08f20776ba06",
+  "company": "W.Kruk",
+  "title": "Młodszy Inżynier Systemowy / DevOps",
+  "url": "https://www.pracuj.pl/praca/mlodszy-inzynier-systemowy-devops-krakow-pilotow-10,oferta,1005201422",
+  "locations": [
+   "Kraków, Prądnik Czerwony, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793801929,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "f3246273009b",
+  "company": "FCA",
+  "title": "Młodszy Inżynier Systemów Sieciowych",
+  "url": "https://www.pracuj.pl/praca/mlodszy-inzynier-systemow-sieciowych-niepolomice,oferta,1005200998",
+  "locations": [
+   "Niepołomice, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": "6 000–9 000 zł / mies. (zal. od umowy)",
+  "posted": 1793796097,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "e6cc86fb715a",
+  "company": "Antal IT",
+  "title": "Python Developer (SQL, Data/ ETL) - F/M",
+  "url": "https://www.pracuj.pl/praca/python-developer-sql-data-etl-f-m-warszawa,oferta,1005200871",
+  "locations": [
+   "Warszawa, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793794588,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "000adffcdf36",
+  "company": "Interia.Pl",
+  "title": "Junior Frontend Developer/ka (Zespół PocztaWeb)",
+  "url": "https://www.pracuj.pl/praca/junior-frontend-developer-ka-zespol-pocztaweb-krakow-kotlarska-11,oferta,1005200615",
+  "locations": [
+   "Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793791855,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d0e69db7bca0",
+  "company": "Balticon",
+  "title": "Junior System Administrator (M/K)",
+  "url": "https://www.pracuj.pl/praca/junior-system-administrator-m-k-gdynia-tadeusza-wendy-15,oferta,1005199459",
+  "locations": [
+   "Gdynia, Śródmieście, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793779909,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "c63803ee8a96",
+  "company": "Brandbq",
+  "title": "IT Help Desk Specialist (m/k)",
+  "url": "https://www.pracuj.pl/praca/it-help-desk-specialist-m-k-krakow-aleja-pokoju-18,oferta,1005199227",
+  "locations": [
+   "Kraków, Grzegórzki, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793772748,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "23e81852f171",
+  "company": "Centra Medyczne Medyceusz",
+  "title": "Technik IT",
+  "url": "https://www.pracuj.pl/praca/technik-it-lodz-bazarowa-9,oferta,1005199223",
+  "locations": [
+   "Łódź, Bałuty, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793764456,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "3bb06b2fd5b4",
+  "company": "Procter & Gamble",
+  "title": "DevOps Engineer Trainee",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/WARSAW-PLANT--GO/DevOps-Engineer-Trainee_R000161777",
+  "locations": [
+   "WARSAW PLANT & GO"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1793750400,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "ab2a51f9adcf",
+  "company": "MasterBorn",
+  "title": "Junior Backend Developer (Python)",
+  "url": "https://jobs.lever.co/masterborn-2/d283927e-859f-438d-a75b-04fa1e1b78be",
+  "locations": [
+   "Wrocław"
+  ],
+  "scope": "pl",
+  "mode": "remote",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793741499,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "613308a546f9",
+  "company": "Nanovo",
+  "title": "Junior IT Support Specialist",
+  "url": "https://www.pracuj.pl/praca/junior-it-support-specialist-warszawa-aleja-ksiecia-jozefa-poniatowskiego-1,oferta,1005199013",
+  "locations": [
+   "Warszawa, Praga-Południe, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": "5 385–6 120 zł brutto / mies.",
+  "posted": 1793719644,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "7f85db5dafe7",
+  "company": "Axians IT Poland",
+  "title": "Mobilny Inżynier / Mobilna Inżynierka ds. Wsparcia Technicznego",
+  "url": "https://www.pracuj.pl/praca/mobilny-inzynier-mobilna-inzynierka-ds-wsparcia-technicznego-poznan,oferta,1005199004",
+  "locations": [
+   "Poznań, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793719519,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "889f410f68db",
+  "company": "Aplitt",
+  "title": "Młodsza analityczka / Młodszy analityk systemów informatycznych",
+  "url": "https://www.pracuj.pl/praca/mlodsza-analityczka-mlodszy-analityk-systemow-informatycznych-gdansk-arkonska-11,oferta,1005198923",
+  "locations": [
+   "Gdańsk, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": "7 500–9 000 zł brutto / mies.",
+  "posted": 1793718804,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "91f37fe9d975",
+  "company": "Axians IT Poland",
+  "title": "Inżynierka / Inżynier Wsparcia Technicznego",
+  "url": "https://www.pracuj.pl/praca/inzynierka-inzynier-wsparcia-technicznego-wroclaw,oferta,1005198393",
+  "locations": [
+   "Wrocław, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793713413,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "2f33a1607719",
+  "company": "Columbus Pro",
+  "title": "SAP Junior Specialist",
+  "url": "https://www.pracuj.pl/praca/sap-junior-specialist-oswiecim,oferta,1005198193",
+  "locations": [
+   "Oświęcim, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793711567,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "4b974d0aef8f",
+  "company": "N-iX",
+  "title": "Junior Data Engineer (Databricks)",
+  "url": "https://careers.n-ix.com/jobs/5024831101?gh_jid=5024831101",
+  "locations": [
+   "Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793705619,
+  "source": "greenhouse",
+  "origin": "greenhouse:nix",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "221c24fccd51",
+  "company": "Linktis",
+  "title": "Młodszy Programista / Młodsza Programistka (Python / TypeScript)",
+  "url": "https://www.pracuj.pl/praca/mlodszy-programista-mlodsza-programistka-python-typescript-warszawa-czerniakowska-87a,oferta,1005197640",
+  "locations": [
+   "Warszawa, Mokotów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793704951,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "9a6aeefbcdf7",
+  "company": "Lionbridge Games",
+  "title": "Game Playtester (Entry Level)",
+  "url": "https://www.pracuj.pl/praca/game-playtester-entry-level-warszawa-konstruktorska-13,oferta,1005243899",
+  "locations": [
+   "Warszawa, Mokotów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "qa",
+  "level": "junior",
+  "ua": null,
+  "salary": "od 31,40 zł brutto / godz.",
+  "posted": 1793703804,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "0e38816e74eb",
+  "company": "Medlan",
+  "title": "IT Support / Helpdesk",
+  "url": "https://www.pracuj.pl/praca/it-support-helpdesk-bialystok-handlowa-6g,oferta,1005197295",
+  "locations": [
+   "Białystok, Nowe Miasto, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": "7 000–9 000 zł brutto / mies.",
+  "posted": 1793700593,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "57e0d9baaf9f",
+  "company": "Centrum Informatyki \"ZETO\"",
+  "title": "Projektant / Projektantka Systemów Biznesowych (k/m)",
+  "url": "https://www.pracuj.pl/praca/projektant-projektantka-systemow-biznesowych-k-m-bialystok-skorupska-9,oferta,1005196793",
+  "locations": [
+   "Białystok, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793693710,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "fba1b1a45466",
+  "company": "Wyższa Szkoła Kształcenia Zawodowego",
+  "title": "Specjalista/ka Helpdesk",
+  "url": "https://www.pracuj.pl/praca/specjalista-ka-helpdesk-wroclaw-plac-powstancow-slaskich-1,oferta,1005196524",
+  "locations": [
+   "Wrocław, Krzyki, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": "7 000–13 000 zł / mies. (zal. od umowy)",
+  "posted": 1793688607,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "134dbd770cdd",
+  "company": "P.T.H. Eurotronic",
+  "title": "PMO/Junior PM (IT/SCADA)",
+  "url": "https://www.pracuj.pl/praca/pmo-junior-pm-it-scada-poznan-drobna-1,oferta,1005195754",
+  "locations": [
+   "Poznań, Grunwald, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793629497,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "466594ec9f77",
+  "company": "PreZero Polska",
+  "title": "Specjalista IT ds. Bezpieczeństwa Informacji (M/K)",
+  "url": "https://www.pracuj.pl/praca/specjalista-it-ds-bezpieczenstwa-informacji-m-k-warszawa-zawodzie-5,oferta,1005195597",
+  "locations": [
+   "Warszawa, Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793627782,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "9ab9cdd51df1",
+  "company": "CLIMATIC sp. z o.o. SPÓŁKA KOMANDYTOWA",
+  "title": "IT Helpdesk",
+  "url": "https://www.pracuj.pl/praca/it-helpdesk-reguly-pow-pruszkowski,oferta,1005195367",
+  "locations": [
+   "Reguły (pow. pruszkowski), Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": "7 500–9 500 zł / mies. (zal. od umowy)",
+  "posted": 1793625401,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "f0dfa980020e",
+  "company": "Arla Global Shared Services",
+  "title": "IT Graduate Programme 2027",
+  "url": "https://www.pracuj.pl/praca/it-graduate-programme-2027-gdansk-nad-stawem-3,oferta,1005249878",
+  "locations": [
+   "Poland"
+  ],
+  "scope": "pl",
+  "mode": "hybrid",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1793625350,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "66e61b4e45d5",
+  "company": "\"WIŚNIOWSKI\" spółka z ograniczoną odpowiedzialnością spółka komandytowo-akcyjna",
+  "title": "Wdrożeniowiec WEBCON - programista SQL K/M",
+  "url": "https://www.pracuj.pl/praca/wdrozeniowiec-webcon-programista-sql-k-m-wieloglowy-pow-nowosadecki,oferta,1005195104",
+  "locations": [
+   "Wielogłowy (pow. nowosądecki), Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793623244,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "48fc67bbddfa",
+  "company": "Miele Global Services",
+  "title": "Junior IT Specialist",
+  "url": "https://www.pracuj.pl/praca/junior-it-specialist-poznan-pastelowa-6,oferta,1005194998",
+  "locations": [
+   "Poznań, Grunwald, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793622514,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "c6a6d9d45299",
+  "company": "Quanta Lynx",
+  "title": "Software Developer / Software Developerka (AI & Automation)",
+  "url": "https://www.pracuj.pl/praca/software-developer-software-developerka-ai-automation-warszawa-pulawska-17,oferta,1005194979",
+  "locations": [
+   "Warszawa, Mokotów, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793622204,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "ca08857eddf1",
+  "company": "TBS Consulting",
+  "title": "Programista PLC / Automatyk",
+  "url": "https://www.pracuj.pl/praca/programista-plc-automatyk-piaseczno,oferta,1005194675",
+  "locations": [
+   "Piaseczno, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793618341,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "67423dbb9c80",
+  "company": "Intelligent Logistic Solutions",
+  "title": "SOC Analyst (L1)",
+  "url": "https://www.pracuj.pl/praca/soc-analyst-l1-lodz-kinga-c-gillette-11,oferta,1005194562",
+  "locations": [
+   "Łódź, Polesie, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793617096,
+  "source": "pracuj.pl",
+  "origin": "pracuj.pl",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12403,7 +13953,7 @@
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12423,8 +13973,260 @@
   "posted": 1793607618,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "51c06dc5859b",
+  "company": "Citi",
+  "title": "Technology - Infrastructure, Full Time Analyst, Warsaw 2027",
+  "url": "https://jobs.citi.com/job/warsaw/technology-infrastructure-full-time-analyst-warsaw-2027/287/102767855152",
+  "locations": [
+   "Warsaw, 78, PL"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793577600,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d7a4ef11860f",
+  "company": "Honeywell",
+  "title": "Junior Software Engineer (m/f/d) - hybrid",
+  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/161294",
+  "locations": [
+   "Gdansk, Pomorskie, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793577600,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "bd0f004251a6",
+  "company": "Motorola",
+  "title": "Intern Software Developer (React/JS)",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--React-JS-_R68879",
+  "locations": [
+   "Krakow, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1793577600,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "bc23669b06ef",
+  "company": "Nvidia",
+  "title": "Image and Data Processing Libraries Intern",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517",
+  "locations": [
+   "Poland, Warsaw"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1793491200,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "ac62cc5b8c11",
+  "company": "Nvidia",
+  "title": "Developer Tools DevOps Engineering Intern - 2027",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Developer-Tools-DevOps-Engineering-Intern---2027_JR2027826",
+  "locations": [
+   "Poland, Warsaw"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1793491200,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "5379f9e42f37",
+  "company": "Eurofins",
+  "title": "Junior Data Management and Reporting Analyst (m/f/d)",
+  "url": "https://jobs.smartrecruiters.com/Eurofins/744000158794849",
+  "locations": [
+   "Katowice, Silesian Voivodeship, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793377047,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "746acd73fa6d",
+  "company": "Digica",
+  "title": "Junior Software Tester",
+  "url": "https://jobs.smartrecruiters.com/Digica/744000158753436",
+  "locations": [
+   "Łódź, województwo łódzkie, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "qa",
+  "level": "junior",
+  "ua": null,
+  "salary": null,
+  "posted": 1793369375,
+  "source": "github:jordan-belfort-ai",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "97a579a231af",
+  "company": "Intel",
+  "title": "System Software Engineering Intern",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0288207",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1792627200,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "c0ecaf683536",
+  "company": "Intel",
+  "title": "Media AI Software Intern",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Media-AI-Software-Intern_JR0288216",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1792627200,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "697cdb79f49b",
+  "company": "Intel",
+  "title": "Intern Software QA Test Engineer",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Intern-Software-QA-Test-Engineer_JR0288220",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "qa",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1792627200,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "d12d7b9ebd29",
+  "company": "Intel",
+  "title": "DevOps Software Engineering Intern",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/DevOps-Software-Engineering-Intern_JR0288210",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ops",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1792540800,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "6bed7727540f",
+  "company": "Intel",
+  "title": "Middleware Software Engineering Intern",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Middleware-Software-Engineering-Intern_JR0288213",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1792540800,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12445,8 +14247,8 @@
   "posted": 1792510225,
   "source": "ashby",
   "origin": "ashby:alan",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12467,7 +14269,49 @@
   "source": "smartrecruiters",
   "origin": "smartrecruiters:BoschGroup",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "a0d5de75170a",
+  "company": "Intel",
+  "title": "GPU Software Engineering Intern",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/GPU-Software-Engineering-Intern_JR0287893",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1791936000,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "52e417520846",
+  "company": "Intel",
+  "title": "Compiler Engineering Intern",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Compiler-Engineering-Intern_JR0287897",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1791936000,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12489,7 +14333,91 @@
   "source": "ashby",
   "origin": "ashby:snowflake",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "513cf5a73104",
+  "company": "Intel",
+  "title": "AI Software Engineering - Workloads Validation Intern",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/AI-Software-Engineering---Workloads-Validation-Intern_JR0287890",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1791504000,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "e236287e96f7",
+  "company": "Intel",
+  "title": "Intern C++ Developer - Graphics Compute Driver (AI, HPC)",
+  "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Intern-C---Developer---Graphics-Compute-Driver--AI--HPC-_JR0287886",
+  "locations": [
+   "Poland, Gdansk"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1791417600,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "f4b5a5e384d7",
+  "company": "Amazon",
+  "title": "2027 Software Dev Engineer Intern - Poland",
+  "url": "https://www.amazon.jobs/en/jobs/10555873/2027-software-dev-engineer-intern-poland",
+  "locations": [
+   "Gdansk, Pomeranian Voivodeship, POL"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1790035200,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "04191c8605c2",
+  "company": "Waymo",
+  "title": "2027 Summer Intern, BS/MS, Software Engineer, RO Performance team, Release Evaluation (Simulation)",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8214729",
+  "locations": [
+   "Warsaw, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1789689600,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12516,7 +14444,50 @@
   "source": "github:SimplifyJobs",
   "origin": "github",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "0f9c2bcbe404",
+  "company": "Google",
+  "title": "Data Science PhD Intern, 2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/74389446190867142",
+  "locations": [
+   "Warsaw, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "ai",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1788393600,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
+  "active": true
+ },
+ {
+  "id": "720754b47b9d",
+  "company": "Google",
+  "title": "Software Engineering PhD Intern, 2027",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/107087730147500742",
+  "locations": [
+   "Kraków, Poland",
+   "Warsaw, Poland"
+  ],
+  "scope": "pl",
+  "mode": "office",
+  "category": "swe",
+  "level": "intern",
+  "ua": null,
+  "salary": null,
+  "posted": 1786924800,
+  "source": "github:Emjumaev",
+  "origin": "github",
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12541,7 +14512,7 @@
   "source": "ashby",
   "origin": "ashby:cohere",
   "first_seen": 1796204322,
-  "last_seen": 1796221427,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12561,8 +14532,8 @@
   "posted": 1762533352,
   "source": "greenhouse",
   "origin": "greenhouse:canonical",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12582,8 +14553,8 @@
   "posted": 1745314181,
   "source": "greenhouse",
   "origin": "greenhouse:canonical",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12603,8 +14574,8 @@
   "posted": 1708918549,
   "source": "greenhouse",
   "origin": "greenhouse:canonical",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12624,8 +14595,8 @@
   "posted": 1695588998,
   "source": "pracuj.pl",
   "origin": "pracuj.pl",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  },
  {
@@ -12645,8 +14616,8 @@
   "posted": 1519743626,
   "source": "smartrecruiters",
   "origin": "smartrecruiters:lingaro",
-  "first_seen": 1796221427,
-  "last_seen": 1796221427,
+  "first_seen": 1796221890,
+  "last_seen": 1796221890,
   "active": true
  }
 ]
