@@ -82,32 +82,77 @@ def row(item, now):
     )
 
 
+def stats(items):
+    return {
+        "total": len(items),
+        "in_pl": sum(1 for x in items if x["scope"] == "pl"),
+        "remote": sum(1 for x in items if x["mode"] == "remote"),
+        "ua": sum(1 for x in items if x.get("ua")),
+    }
+
+
+def tables(items, now, page=""):
+    groups = {key: [x for x in items if x["category"] == key] for key, _, _ in SECTIONS}
+    toc = [f"{icon} **[{title}]({page}#{anchor(icon + ' ' + title)})** ({len(groups[key])})  " for key, icon, title in SECTIONS]
+    body = []
+    for key, icon, title in SECTIONS:
+        body.append(f"\n## {icon} {title}\n")
+        if not groups[key]:
+            body.append("_Nothing open right now. The list refreshes every day._\n")
+            continue
+        body.append("| Company | Role | Location | Mode | Pay | Age | Link |")
+        body.append("| --- | --- | --- | --- | --- | --- | --- |")
+        body.extend(row(x, now) for x in groups[key])
+    return toc, body
+
+
 def write_readme(root, listings, now):
     active = [x for x in listings if x.get("active")]
-    groups = {key: [x for x in active if x["category"] == key] for key, _, _ in SECTIONS}
-    in_pl = sum(1 for x in active if x["scope"] == "pl")
-    remote = sum(1 for x in active if x["mode"] == "remote")
-    ua = sum(1 for x in active if x.get("ua"))
+    interns = [x for x in active if x.get("level", "intern") == "intern"]
+    juniors = [x for x in active if x.get("level") == "junior"]
     updated = datetime.fromtimestamp(now, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
-    out = [TEMPLATE_HEAD.format(total=len(active), in_pl=in_pl, remote=remote, ua=ua, updated=updated)]
+    toc, body = tables(interns, now)
+    jtoc, jbody = tables(juniors, now, "./JUNIOR.md")
+    out = [TEMPLATE_HEAD.format(updated=updated, juniors=len(juniors), **stats(interns))]
     out.append("### Browse by category\n")
-    for key, icon, title in SECTIONS:
-        out.append(f"{icon} **[{title}](#{anchor(icon + ' ' + title)})** ({len(groups[key])})  ")
-    out.append("")
+    out.extend(toc)
+    out.append(f"\n💼 **[Junior & entry-level jobs](./JUNIOR.md)** ({len(juniors)}): first full-time roles, no student status needed\n")
     out.append(LEGEND)
-    for key, icon, title in SECTIONS:
-        items = groups[key]
-        out.append(f"\n## {icon} {title}\n")
-        if not items:
-            out.append("_Nothing open right now. The list refreshes every day._\n")
-            continue
-        out.append("| Company | Role | Location | Mode | Pay | Age | Link |")
-        out.append("| --- | --- | --- | --- | --- | --- | --- |")
-        out.extend(row(x, now) for x in items)
+    out.extend(body)
+    out.append(JUNIOR_TEASER.format(juniors=len(juniors)))
+    out.extend(jtoc)
     out.append(TEMPLATE_FOOT)
     (root / "README.md").write_text("\n".join(out) + "\n", encoding="utf8", newline="\n")
 
+    toc, body = tables(juniors, now)
+    out = [JUNIOR_HEAD.format(updated=updated, **stats(juniors))]
+    out.append("### Browse by category\n")
+    out.extend(toc)
+    out.append("")
+    out.append(LEGEND)
+    out.extend(body)
+    out.append(TEMPLATE_FOOT)
+    (root / "JUNIOR.md").write_text("\n".join(out) + "\n", encoding="utf8", newline="\n")
+
+
+JUNIOR_TEASER = """
+## 💼 Junior & Entry-Level Jobs
+
+Finishing your studies or already done? **{juniors} junior and entry-level tech roles** in Poland and remote-EU are
+collected on a separate page: **[JUNIOR.md](./JUNIOR.md)**.
+"""
+
+JUNIOR_HEAD = """# 💼 Poland Tech Junior Jobs
+
+Junior and entry-level tech jobs (software, AI/ML, data, DevOps, security, QA, embedded) that you can do **from Poland**:
+on-site or hybrid in Polish cities, or remote from Poland / anywhere in the EU. Looking for internships instead?
+See the [main list](./README.md).
+
+**{total} open roles** · {in_pl} in Poland · {remote} remote · {ua} marked open to Ukrainians · updated {updated}
+
+---
+"""
 
 TEMPLATE_HEAD = """# 🇵🇱 Poland Tech Internships
 
@@ -117,7 +162,7 @@ Tech internships, traineeships and student jobs (software, AI/ML, data, DevOps, 
 Built for students living in Poland, including Ukrainians, who need roles they can take legally without relocating.
 The list is collected automatically every day from company career pages and Polish job boards.
 
-**{total} open roles** · {in_pl} in Poland · {remote} remote · {ua} marked open to Ukrainians · updated {updated}
+**{total} open internships** · {in_pl} in Poland · {remote} remote · {ua} marked open to Ukrainians · + {juniors} [junior jobs](./JUNIOR.md) · updated {updated}
 
 🙏 Know a role that is missing? [Open an issue](../../issues/new/choose) or see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
@@ -160,7 +205,8 @@ TEMPLATE_FOOT = """
 
 - Company job boards through their public APIs: Greenhouse, Lever, Ashby, SmartRecruiters, Workable and Workday
   (the full list is in [companies.toml](./companies.toml); add a company there to start tracking it)
-- [JustJoin.it](https://justjoin.it) and [NoFluffJobs](https://nofluffjobs.com) intern/trainee offers
+- [JustJoin.it](https://justjoin.it), [NoFluffJobs](https://nofluffjobs.com) and [it.pracuj.pl](https://it.pracuj.pl)
+  intern, trainee and junior offers
 - Roles in Poland or remote-EU from [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships) and
   [vanshb03](https://github.com/vanshb03/Summer2027-Internships) lists
 - Community submissions in [data/manual.json](./data/manual.json)
