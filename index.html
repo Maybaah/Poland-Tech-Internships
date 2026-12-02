@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poland Tech Internships &amp; Junior Jobs</title>
+<meta name="description" content="Tech internships and junior jobs you can do from Poland: on-site, hybrid or remote. Updated twice a day.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1b16; --muted: #6b665c; --line: #e4e0d6; --card: #fff;
+    --accent: #c8102e; --accent-soft: #fbe9ec; --chip: #f1eee6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14130f; --fg: #ece8de; --muted: #9c968a; --line: #2c2a24; --card: #1b1a15;
+      --accent: #ff5a6e; --accent-soft: #3a1d22; --chip: #24221c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+    font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { max-width: 1100px; margin: 0 auto; padding: 40px 20px 16px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h1 span { color: var(--accent); }
+  header p { margin: 0; color: var(--muted); max-width: 680px; }
+  .meta { margin-top: 10px; font-size: 13px; color: var(--muted); }
+  .meta a { color: inherit; }
+  .controls { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .controls-inner { max-width: 1100px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  input[type=search], select { font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line);
+    border-radius: 8px; padding: 7px 10px; }
+  input[type=search] { flex: 1 1 240px; min-width: 0; }
+  input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .seg button { font: inherit; color: var(--muted); background: var(--card); border: 0; padding: 7px 12px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button[aria-pressed=true] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  label.ua { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); font-size: 14px; cursor: pointer; }
+  main { max-width: 1100px; margin: 0 auto; padding: 8px 20px 60px; }
+  .count { color: var(--muted); font-size: 13px; margin: 10px 0; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .role { font-weight: 600; color: var(--fg); text-decoration: none; }
+  .role:hover { color: var(--accent); }
+  .co { color: var(--muted); }
+  .tags { grid-column: 1; display: flex; flex-wrap: wrap; gap: 6px; font-size: 12.5px; }
+  .tag { background: var(--chip); border-radius: 5px; padding: 1px 7px; color: var(--muted); }
+  .tag.new { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .side { grid-row: 1 / span 2; grid-column: 2; text-align: right; font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .side b { display: block; color: var(--fg); font-weight: 500; }
+  .empty { padding: 40px 0; color: var(--muted); text-align: center; }
+  @media (max-width: 640px) { li { grid-template-columns: 1fr; } .side { grid-row: auto; grid-column: 1; text-align: left; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tech internships &amp; junior jobs <span>from Poland</span></h1>
+  <p>Software, AI/ML, data, DevOps, security, QA and embedded roles you can take while living in Poland: on-site or hybrid in Polish cities, or remote across the EU. Collected twice a day from company career pages and Polish job boards.</p>
+  <div class="meta" id="meta">Loading…</div>
+</header>
+<div class="controls"><div class="controls-inner">
+  <input type="search" id="q" placeholder="Search company, role, city, tech…" aria-label="Search">
+  <div class="seg" id="level" role="group" aria-label="Level">
+    <button data-v="intern" aria-pressed="true">Internships</button>
+    <button data-v="junior" aria-pressed="false">Junior</button>
+    <button data-v="" aria-pressed="false">All</button>
+  </div>
+  <select id="cat" aria-label="Category">
+    <option value="">All fields</option>
+    <option value="swe">Software Engineering</option>
+    <option value="ai">AI, ML &amp; Data</option>
+    <option value="ops">DevOps, Cloud &amp; Security</option>
+    <option value="qa">QA &amp; Testing</option>
+    <option value="hw">Embedded &amp; Hardware</option>
+  </select>
+  <select id="mode" aria-label="Work mode">
+    <option value="">Any mode</option>
+    <option value="remote">Remote</option>
+    <option value="hybrid">Hybrid</option>
+    <option value="office">Office</option>
+  </select>
+  <select id="city" aria-label="City"><option value="">Any city</option></select>
+  <label class="ua"><input type="checkbox" id="ua"> Open to Ukrainians</label>
+</div></div>
+<main>
+  <div class="count" id="count"></div>
+  <ul id="list"></ul>
+</main>
+<script>
+const CITIES = ["Warsaw|Warszawa", "Kraków|Krakow|Cracow", "Wrocław|Wroclaw", "Gdańsk|Gdansk|Gdynia|Sopot|Tricity|Trójmiasto",
+  "Poznań|Poznan", "Łódź|Lodz", "Katowice|Gliwice", "Lublin", "Szczecin", "Bydgoszcz|Toruń|Torun", "Rzeszów|Rzeszow", "Białystok|Bialystok"];
+const MODES = { remote: "Remote", hybrid: "Hybrid", office: "Office" };
+const CATS = { swe: "Software", ai: "AI / Data", ops: "DevOps / Security", qa: "QA", hw: "Embedded" };
+const $ = id => document.getElementById(id);
+let data = [], level = "intern";
+
+function cityOf(item) {
+  if (item.scope === "eu") return "Remote EU";
+  const text = item.locations.join(" ");
+  const hit = CITIES.find(c => new RegExp(c, "i").test(text));
+  return hit ? hit.split("|")[0] : "Poland";
+}
+function ago(ts) {
+  if (!ts) return "";
+  const d = Math.max(0, Math.floor((Date.now() / 1000 - ts) / 86400));
+  return d === 0 ? "today" : d < 60 ? d + "d ago" : Math.floor(d / 30) + "mo ago";
+}
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+
+function render() {
+  const q = $("q").value.trim().toLowerCase();
+  const cat = $("cat").value, mode = $("mode").value, city = $("city").value, ua = $("ua").checked;
+  const rows = data.filter(x => (!level || (x.level || "intern") === level) && (!cat || x.category === cat)
+    && (!mode || x.mode === mode) && (!city || x._city === city) && (!ua || x.ua)
+    && (!q || x._text.includes(q)));
+  $("count").textContent = rows.length + (rows.length === 1 ? " role" : " roles");
+  const list = $("list");
+  list.replaceChildren();
+  if (!rows.length) { list.append(el("li", "empty", "Nothing matches these filters.")); return; }
+  const now = Date.now() / 1000;
+  for (const x of rows.slice(0, 600)) {
+    const li = el("li");
+    const head = el("div");
+    const a = el("a", "role", x.title);
+    a.href = x.url; a.target = "_blank"; a.rel = "noopener";
+    head.append(a, el("span", "co", " · " + x.company));
+    const tags = el("div", "tags");
+    if (now - (x.posted || 0) < 7 * 86400) tags.append(el("span", "tag new", "New"));
+    tags.append(el("span", "tag", CATS[x.category] || x.category), el("span", "tag", MODES[x.mode]));
+    if ((x.level || "intern") === "junior" && !level) tags.append(el("span", "tag", "Junior"));
+    if (x.ua) tags.append(el("span", "tag", "🇺🇦 Open to Ukrainians"));
+    const side = el("div", "side");
+    side.append(el("b", "", x._city), document.createTextNode([x.salary, ago(x.posted)].filter(Boolean).join(" · ")));
+    li.append(head, side, tags);
+    list.append(li);
+  }
+}
+
+fetch("data/listings.json").then(r => r.json()).then(all => {
+  data = all.filter(x => x.active);
+  for (const x of data) {
+    x._city = cityOf(x);
+    x._text = [x.company, x.title, x.locations.join(" "), x._city].join(" ").toLowerCase();
+  }
+  const cities = [...new Set(data.map(x => x._city))].sort((a, b) => a.localeCompare(b));
+  for (const c of cities) $("city").append(new Option(c, c));
+  const interns = data.filter(x => (x.level || "intern") === "intern").length;
+  $("meta").innerHTML = "";
+  $("meta").append(`${interns} internships · ${data.length - interns} junior jobs · `);
+  const gh = el("a", "", "GitHub list & sources"); gh.href = "https://github.com/Maybaah/Poland-Tech-Internships";
+  $("meta").append(gh);
+  render();
+}).catch(() => { $("meta").textContent = "Could not load the list. Try the GitHub page."; });
+
+$("level").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  level = b.dataset.v;
+  for (const x of $("level").children) x.setAttribute("aria-pressed", x === b);
+  render();
+});
+for (const id of ["q", "cat", "mode", "city", "ua"]) $(id).addEventListener("input", render);
+</script>
+</body>
+</html>
