@@ -189,24 +189,23 @@ def workday(c):
                 break
 
 
-def justjoin():
-    for level in ("intern", "junior"):
-        cursor = 0
-        while cursor is not None and cursor < 2000:
-            q = urllib.parse.urlencode({"experienceLevels": level, "perPage": 100, "from": cursor})
-            d = http_json(f"https://justjoin.it/api/candidate-api/offers?{q}")
-            for j in d["data"]:
-                cities = [l["city"] for l in j.get("locations") or []] or [j.get("city", "")]
-                wp = {"remote": "remote", "hybrid": "hybrid", "office": "office"}.get(j.get("workplaceType"))
-                yield job("justjoin.it", j["companyName"], j["title"], f"https://justjoin.it/job-offer/{j['slug']}",
-                          [f"{c}, Poland" for c in cities], workplace=wp, posted=iso_ts(j.get("publishedAt")),
-                          ua=bool(j.get("isOpenToHireUkrainians")), salary=jj_salary(j),
-                          hint=(j.get("category") or {}).get("key", ""), level=level)
-            meta = d.get("meta") or {}
-            cursor = (meta.get("next") or {}).get("cursor")
-            if not d["data"] or cursor is None or cursor >= meta.get("totalItems", 0):
-                break
-            time.sleep(0.3)
+def justjoin(level):
+    cursor = 0
+    while cursor is not None and cursor < 10000:
+        q = urllib.parse.urlencode({"experienceLevels": level, "perPage": 100, "from": cursor})
+        d = http_json(f"https://justjoin.it/api/candidate-api/offers?{q}")
+        for j in d["data"]:
+            cities = [l["city"] for l in j.get("locations") or []] or [j.get("city", "")]
+            wp = {"remote": "remote", "hybrid": "hybrid", "office": "office"}.get(j.get("workplaceType"))
+            yield job("justjoin.it", j["companyName"], j["title"], f"https://justjoin.it/job-offer/{j['slug']}",
+                      [f"{c}, Poland" for c in cities], workplace=wp, posted=iso_ts(j.get("publishedAt")),
+                      ua=bool(j.get("isOpenToHireUkrainians")), salary=jj_salary(j),
+                      hint=(j.get("category") or {}).get("key", ""), level=level)
+        meta = d.get("meta") or {}
+        cursor = (meta.get("next") or {}).get("cursor")
+        if not d["data"] or cursor is None or cursor >= meta.get("totalItems", 0):
+            break
+        time.sleep(0.2)
 
 
 def jj_salary(j):
@@ -217,17 +216,15 @@ def jj_salary(j):
     return None
 
 
-def nofluffjobs():
+NFJ_LEVELS = {"trainee": "intern", "junior": "junior", "mid": "mid", "senior": "senior", "expert": "senior"}
+
+
+def nofluffjobs(seniority):
     url = "https://nofluffjobs.com/api/search/posting?salaryCurrency=PLN&salaryPeriod=month&region=pl&language=en-GB"
+    level = NFJ_LEVELS[seniority]
     seen = set()
-    for seniority in ("trainee", "junior"):
-        yield from nfj_pages(url, seniority, seen)
-
-
-def nfj_pages(url, seniority, seen):
-    level = "intern" if seniority == "trainee" else "junior"
     page = 1
-    while page <= 30:
+    while page <= 60:
         d = http_json(url, {"rawSearch": f"seniority={seniority}", "page": page},
                       headers={"Content-Type": "application/infiniteSearch+json"})
         new = [j for j in d.get("postings", []) if j["id"] not in seen]
@@ -250,21 +247,26 @@ def nfj_pages(url, seniority, seen):
         if page >= (d.get("totalPages") or 1):
             break
         page += 1
+        time.sleep(0.5)
 
 
 BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 PRACUJ_MODES = {"Praca zdalna": "remote", "Praca hybrydowa": "hybrid", "Praca stacjonarna": "office", "Praca mobilna": "office"}
+PRACUJ_LEVELS = [("praktykant", "intern"), ("asystent", "junior"), ("junior", "junior"), ("mid", "mid"),
+                 ("senior", "senior"), ("ekspert", "senior"), ("kierownik", "senior"), ("menedżer", "senior"),
+                 ("dyrektor", "senior"), ("prezes", "senior")]
+LEVEL_ORDER = ["intern", "junior", "mid", "senior"]
+
+
+def pracuj_level(levels):
+    found = [lvl for text in levels for key, lvl in PRACUJ_LEVELS if key in text.lower()]
+    return min(found, key=LEVEL_ORDER.index) if found else None
 
 
 def pracuj():
-    for et, level in ((1, "intern"), (17, "junior")):
-        yield from pracuj_pages(et, level)
-
-
-def pracuj_pages(et, level):
-    for page in range(1, 21):
-        req = urllib.request.Request(f"https://it.pracuj.pl/praca?et={et}&pn={page}", headers={"User-Agent": BROWSER_UA})
+    for page in range(1, 151):
+        req = urllib.request.Request(f"https://it.pracuj.pl/praca?pn={page}", headers={"User-Agent": BROWSER_UA})
         with urllib.request.urlopen(req, timeout=40) as r:
             html = r.read().decode("utf8")
         data = json.loads(NEXT_DATA.search(html).group(1))
@@ -285,10 +287,83 @@ def pracuj_pages(et, level):
             locs = ["Poland" if o.get("isWholePoland") else f"{o.get('displayWorkplace', '')}, Poland" for o in subs]
             yield job("pracuj.pl", g["companyName"], g["jobTitle"], subs[0]["offerAbsoluteUri"], locs, workplace=wp,
                       posted=iso_ts(g.get("initialPublicated")), salary=g.get("salaryDisplayText") or None,
-                      hint=" ".join(g.get("technologies") or []), level=level)
+                      hint=" ".join(g.get("technologies") or []), level=pracuj_level(g.get("positionLevels") or []))
         if len(offers) < 50:
             break
         time.sleep(1)
+
+
+HIMALAYAS_TECH = {"Developer", "Data Science", "IT", "DevOps", "Hardware Engineer", "QA", "Security", "Product",
+                  "Engineering", "Software Engineer", "Design"}
+HIMALAYAS_LEVELS = {"Internship": "intern", "Entry-level": "junior", "Mid-level": "mid", "Senior": "senior",
+                    "Manager": "senior", "Director": "senior", "Executive": "senior"}
+
+
+def himalayas():
+    for page in range(1, 501):
+        d = http_json(f"https://himalayas.app/jobs/api/search?country=Poland&page={page}")
+        jobs = d.get("jobs") or []
+        for j in jobs:
+            parents = set(j.get("parentCategories") or [])
+            if not parents & HIMALAYAS_TECH:
+                continue
+            restr = j.get("locationRestrictions") or []
+            locs = ["Poland"] if "Poland" in restr else ["Worldwide"] if not restr else []
+            if not locs:
+                continue
+            levels = [HIMALAYAS_LEVELS.get(x) for x in j.get("seniority") or []]
+            levels = [x for x in levels if x]
+            salary = None
+            if j.get("minSalary") and j.get("currency"):
+                salary = f"{int(j['minSalary']):,}–{int(j.get('maxSalary') or j['minSalary']):,} {j['currency']}/yr".replace(",", " ")
+            yield job("himalayas", j["companyName"], j["title"], j["applicationLink"], locs, workplace="remote",
+                      posted=int(j["pubDate"]) if j.get("pubDate") else None, salary=salary,
+                      hint=" ".join(sorted(parents)), level=min(levels, key=LEVEL_ORDER.index) if levels else None)
+        if len(jobs) < 20 or page * 20 >= int(d.get("totalCount") or 0):
+            break
+        time.sleep(0.4)
+
+
+JOBICY_LEVELS = {"senior": "senior", "director": "senior", "midweight": "mid", "junior": "junior",
+                 "entry-level": "junior", "internship": "intern"}
+
+
+def jobicy():
+    for geo in ("poland",):
+        cursor = None
+        for _ in range(30):
+            q = {"geo": geo, "count": 100}
+            if cursor:
+                q["cursor"] = cursor
+            d = http_json(f"https://jobicy.com/api/jobs?{urllib.parse.urlencode(q)}")
+            for j in d.get("jobs") or []:
+                levels = [JOBICY_LEVELS[x] for x in j.get("jobLevelSlugs") or [] if x in JOBICY_LEVELS]
+                salary = None
+                if j.get("salaryMin") and j.get("salaryCurrency"):
+                    per = {"yearly": "/yr", "monthly": "/mo", "hourly": "/h"}.get(j.get("salaryPeriod"), "")
+                    salary = f"{int(j['salaryMin']):,}–{int(j.get('salaryMax') or j['salaryMin']):,} {j['salaryCurrency']}{per}".replace(",", " ")
+                yield job("jobicy", j["companyName"], j["jobTitle"], j["url"], [j.get("jobGeo") or ""], workplace="remote",
+                          posted=iso_ts(j.get("pubDate")), salary=salary, hint=" ".join(j.get("jobIndustry") or []),
+                          level=min(levels, key=LEVEL_ORDER.index) if levels else None)
+            cursor = d.get("nextCursor")
+            if not d.get("hasMore") or not cursor:
+                break
+            time.sleep(1)
+
+
+def remote_boards():
+    d = http_json("https://remotive.com/api/remote-jobs")
+    for j in d.get("jobs") or []:
+        yield job("remotive", j["company_name"], j["title"], j["url"], [j.get("candidate_required_location") or ""],
+                  workplace="remote", posted=iso_ts(j.get("publication_date")), salary=j.get("salary") or None,
+                  hint=j.get("category") or "")
+    for j in http_json("https://remoteok.com/api", headers={"User-Agent": BROWSER_UA})[1:]:
+        yield job("remoteok", j.get("company") or "", j.get("position") or "", j.get("url") or "",
+                  [j.get("location") or "Worldwide"], workplace="remote", posted=int(j["epoch"]) if j.get("epoch") else None,
+                  hint=" ".join(j.get("tags") or []))
+    for j in http_json("https://www.workingnomads.com/api/exposed_jobs/"):
+        yield job("workingnomads", j.get("company_name") or "", j.get("title") or "", j["url"], [j.get("location") or ""],
+                  workplace="remote", posted=iso_ts(j.get("pub_date")), hint=j.get("category_name") or "")
 
 
 GITHUB_LISTS = [
