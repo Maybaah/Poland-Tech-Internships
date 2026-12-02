@@ -68,8 +68,10 @@ def run_source(name, fn):
 def collect():
     companies = tomllib.loads((ROOT / "companies.toml").read_text(encoding="utf8"))["company"]
     tasks = [(f"{c['ats']}:{c['slug']}", lambda c=c: sources.ATS[c["ats"]](c)) for c in companies if c["ats"] != "workday"]
-    tasks += [("justjoin.it", sources.justjoin), ("nofluffjobs", sources.nofluffjobs), ("pracuj.pl", sources.pracuj),
-              ("github", sources.github_lists)]
+    tasks += [(f"justjoin.it:{lvl}", lambda lvl=lvl: sources.justjoin(lvl)) for lvl in ("intern", "junior", "mid", "senior")]
+    tasks += [(f"nofluffjobs:{lvl}", lambda lvl=lvl: sources.nofluffjobs(lvl)) for lvl in sources.NFJ_LEVELS]
+    tasks += [("pracuj.pl", sources.pracuj), ("himalayas", sources.himalayas), ("jobicy", sources.jobicy),
+              ("remote-boards", sources.remote_boards), ("github", sources.github_lists)]
     workday = [(f"workday:{c['slug']}", lambda c=c: sources.workday(c)) for c in companies if c["ats"] == "workday"]
 
     def workday_serial():
@@ -104,6 +106,7 @@ def main():
     seen_roles = defaultdict(list)
     ok_sources = set()
     ordered = sorted(results.items(), key=lambda kv: kv[0].startswith("github"))
+    failed = {name for name, (_, err) in results.items() if err}
     for name, (jobs, err) in ordered:
         if err is None:
             ok_sources.add(name)
@@ -139,7 +142,7 @@ def main():
     for id_, prev in old.items():
         if id_ in merged:
             continue
-        if prev.get("origin") not in ok_sources and prev.get("origin") != "manual":
+        if prev.get("origin") in failed:
             merged[id_] = prev
             continue
         if prev.get("source") in ROLLING_FEEDS and prev.get("active") and now - prev["last_seen"] < 21 * 86400:
@@ -148,18 +151,20 @@ def main():
         if prev.get("active"):
             prev["active"] = False
             prev["date_closed"] = now
-        if now - prev.get("date_closed", now) < KEEP_CLOSED_DAYS * 86400:
+        keep = KEEP_CLOSED_DAYS if prev.get("level", "intern") in ("intern", "junior") else 3
+        if now - prev.get("date_closed", now) < keep * 86400:
             merged[id_] = prev
 
     listings = sorted(merged.values(), key=lambda x: (-(x.get("posted") or 0), x["company"].lower()))
     DATA.parent.mkdir(exist_ok=True)
-    DATA.write_text(json.dumps(listings, ensure_ascii=False, indent=1) + "\n", encoding="utf8", newline="\n")
+    lines = ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in listings)
+    DATA.write_text(f"[\n{lines}\n]\n", encoding="utf8", newline="\n")
 
     by_source = defaultdict(int)
     for x in listings:
         if x["active"]:
             by_source[x["origin"].split(":")[0]] += 1
-    failed = sorted(set(results) - ok_sources)
+    failed = sorted(failed)
     print(f"active listings: {sum(by_source.values())} {dict(by_source)}")
     if failed:
         print("failed sources:", ", ".join(failed))
