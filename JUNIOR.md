@@ -4,18 +4,18 @@ Junior and entry-level tech jobs (software, AI/ML, data, DevOps, security, QA, e
 on-site or hybrid in Polish cities, or remote from Poland / anywhere in the EU. Looking for internships instead?
 See the [main list](./README.md).
 
-**593 open roles** · 554 in Poland · 160 remote · 23 marked open to Ukrainians · updated 2026-12-02 15:18 UTC
+**619 open roles** · 579 in Poland · 179 remote · 23 marked open to Ukrainians · updated 2026-12-02 15:28 UTC
 
 ---
 
 ### Browse by category
 
-💻 **[Software Engineering](#software-engineering)** (203)  
-🤖 **[AI, ML & Data](#ai-ml--data)** (133)  
-🛡️ **[DevOps, Cloud & Security](#devops-cloud--security)** (175)  
-🧪 **[QA & Testing](#qa--testing)** (30)  
-🔧 **[Embedded & Hardware](#embedded--hardware)** (5)  
-📋 **[IT, ERP & Product](#it-erp--product)** (47)  
+💻 **[Software Engineering](#software-engineering)** (206)  
+🤖 **[AI, ML & Data](#ai-ml--data)** (145)  
+🛡️ **[DevOps, Cloud & Security](#devops-cloud--security)** (179)  
+🧪 **[QA & Testing](#qa--testing)** (44)  
+🔧 **[Embedded & Hardware](#embedded--hardware)** (4)  
+📋 **[IT, ERP & Product](#it-erp--product)** (41)  
 
 ## Legend
 
@@ -66,7 +66,7 @@ This is not legal advice.
 | **Antal** | Junior Software Enginieer (C++) 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/antal-sp-z-o-o--junior-software-enginieer-c--warszawa-c) |
 | **Transition Technologies PSC** | Junior/Regular Desktop .NET Developer 🆕 | Łódź | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-junior-regular-desktop-net-developer--lodz-net) |
 | **Payback** | Junior Fullstack Engineer (m/f/d) 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/payback-junior-fullstack-engineer-m-f-d--warszawa-net) |
-| **MindPal** | Frontend Developer (React) 🆕 | Gliwice | 🔀 Hybrid | 6 720–10 080 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/mindpal-frontend-developer-react--gliwice-javascript-22baa0a2) |
+| **MindPal** | Frontend Developer (React) 🆕 | Gliwice | 🔀 Hybrid | 6 720–10 080 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/mindpal-frontend-developer-react--gliwice-javascript-22baa0a2) |
 | **MindPal** | Junior Backend Developer 🆕 | Gliwice | 🏢 Office | 5 300–7 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/mindpal-junior-backend-developer-gliwice-python-fd766804) |
 | **Nexio Management** | Android Developer (k/m/n) 🆕 | Warsaw | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/nexio-management-android-developer-k-m-n--warszawa-mobile) |
 | **cloudatus** | Junior Software Developer – Java Application Support & Modernisation 🆕 | Gdańsk, Gdynia, Szczecin +2 | 🏠 Remote | 10 000–13 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/cloudatus-junior-software-developer---java-application-support-modernisation-gdansk-java) |
@@ -80,6 +80,7 @@ This is not legal advice.
 | **Kreski Spółka Jawna** | Specjalista ds. sieci LAN/WLAN - Inżynier - Młodszy specjalista 🆕 | Warsaw | 🔀 Hybrid | 8 000–13 000 PLN/mo | 1d | [Apply](https://www.pracuj.pl/praca/specjalista-ds-sieci-lan-wlan-inzynier-mlodszy-specjalista-warszawa-mory-12,oferta,1005251054) |
 | **Mindbox** | Administrator/-ka Systemów Aplikacyjnych i Integracji 🆕 | Wrocław | 🔀 Hybrid | 11 340–13 440 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/administrator-ka-systemow-aplikacyjnych-i-integracji-mindbox-wroclaw) |
 | **Kodland** | Korepetytor online - Python i Scratch 🆕 | Katowice, Białystok | 🏠 Remote | 3 086–3 527 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/kodland-korepetytor-online---python-i-scratch-katowice-python-826ec807) |
+| **Spyrosoft** | Software Engineer (AI & China Partnerships) 🆕 | Wrocław, Brussels | 🏠 Remote | 13 440–24 360 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/software-engineer-ai-china-partnerships-spyrosoft-remote) |
 | **emagine Polska** | Basic Offshore Service Technician (m/w/d) 🆕 🇺🇦 | Nordenham | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-basic-offshore-service-technician-m-w-d--nordenham-other) |
 | **Agencja Bezpieczeństwa Wewnętrznego** | Informatyk śledczy 🆕 | Białystok, Bydgoszcz, Gdańsk +13 | 🏢 Office | — | 1d | [Apply](https://www.pracuj.pl/praca/informatyk-sledczy-bialystok,oferta,1005250239) |
 | **Rublon** | Młodszy Programista PHP (k/m) 🆕 | Zielona Góra, Kraków | 🏢 Office | 5 880–9 240 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/rublon-mlodszy-programista-php-k-m--zielona-gora-php) |
@@ -130,11 +131,13 @@ This is not legal advice.
 | **Zdrowit** | Młodszy specjalista ds. IT (k/m) 🆕 | Bytom | 🏢 Office | — | 5d | [Apply](https://www.pracuj.pl/praca/mlodszy-specjalista-ds-it-k-m-bytom,oferta,1005245951) |
 | **Centrum Medyczne ENEL-MED** | Młodszy administrator bezpieczeństwa IT (k/m) 🆕 | Warsaw | 🏢 Office | — | 5d | [Apply](https://www.pracuj.pl/praca/mlodszy-administrator-bezpieczenstwa-it-k-m-warszawa-domaniewska-49,oferta,1005245881) |
 | **Quad** | .NET Developer (F/M/X) 🆕 | Piła | 🏠 Remote | 7 800–9 000 PLN/mo | 5d | [Apply](https://justjoin.it/job-offer/quad--net-developer-f-m-x--pila-net-769f26fc) |
+| **Infor Polska** | Junior/Regular Java Software Engineer (Wroclaw) 🆕 | Wrocław | 🔀 Hybrid | — | 5d | [Apply](https://nofluffjobs.com/pl/job/junior-regular-java-software-engineer-wroclaw-infor-polska-wroclaw) |
 | **Mindbox** | Architekt/-ka Rozwiązań IT – obszar płatności 🆕 | Wrocław | 🔀 Hybrid | 14 070–16 275 PLN/mo | 5d | [Apply](https://nofluffjobs.com/pl/job/architekt-ka-rozwiazan-it-obszar-platnosci-mindbox-wroclaw) |
 | **Attech Serwis** | Specjalista/ka ds Help Desk i Sewisu IT 🆕 | Zawada | 🏢 Office | — | 5d | [Apply](https://www.pracuj.pl/praca/specjalista-ka-ds-help-desk-i-sewisu-it-zawada-pow-tarnogorski,oferta,1005244506) |
 | **QLOS** | Junior IT System Engineer (k/m) 🆕 | Łódź | 🏠 Remote | — | 5d | [Apply](https://www.pracuj.pl/praca/junior-it-system-engineer-k-m-lodz-generala-walerego-wroblewskiego-18,oferta,1005244088) |
 | **Wojewódzkie Pogotowie Ratunkowe W Katowicach** | Informatyk / Informatyczka / Technik Informatyk 🆕 | Katowice | 🏢 Office | — | 5d | [Apply](https://www.pracuj.pl/praca/informatyk-informatyczka-technik-informatyk-katowice,oferta,1005244034) |
 | **Sollers Consulting** | Developer with German (f/m) 🆕 | Białystok, Bydgoszcz, Gdańsk +9 | 🔀 Hybrid | — | 5d | [Apply](https://www.pracuj.pl/praca/developer-with-german-f-m-bialystok,oferta,1005243828) |
+| **Motorola Solutions Systems Polska** | Junior Java/DevOps Engineer 🆕 | Kraków | 🔀 Hybrid | 9 000–15 000 PLN/mo | 6d | [Apply](https://nofluffjobs.com/pl/job/junior-java-devops-engineer-motorola-solutions-systems-polska-krakow) |
 | **Ata Szczecin** | Technik Informatyk / Informatyczka - Pracownik wsparcia 🆕 | Szczecin | 🏢 Office | 5 900–7 000 PLN/mo | 6d | [Apply](https://www.pracuj.pl/praca/technik-informatyk-informatyczka-pracownik-wsparcia-szczecin-janiny-smolenskiej-ps-jachna-11,oferta,1005242531) |
 | **Fundacja Szkoła w Chmurze** | Frontend Developer 🆕 | Warsaw | 🏢 Office | 5 000–7 000 zł / mies. (zal. od umowy) | 6d | [Apply](https://www.pracuj.pl/praca/frontend-developer-warszawa-powazkowska-44c,oferta,1005242192) |
 | **Aflofarm Farmacja Polska** | Młodszy Administrator Systemów IT (K/M) 🆕 | Pabianice | 🏢 Office | — | 6d | [Apply](https://www.pracuj.pl/praca/mlodszy-administrator-systemow-it-k-m-pabianice-partyzancka-133,oferta,1005242089) |
@@ -149,6 +152,7 @@ This is not legal advice.
 | **PKO Bank Polski** | Specjalistka / Specjalista ds. wsparcia aplikacji IT | Warsaw | 🔀 Hybrid | — | 8d | [Apply](https://www.pracuj.pl/praca/specjalistka-specjalista-ds-wsparcia-aplikacji-it-warszawa-chmielna-89,oferta,1005238452) |
 | **Transfer Multisort Elektronik** | Junior Atlassian Administrator (K/M) | Łódź | 🏢 Office | — | 8d | [Apply](https://www.pracuj.pl/praca/junior-atlassian-administrator-k-m-lodz-rozalii-1,oferta,1005238181) |
 | **HOLITO Justyna Ojrzyńska** | Specjalista / Specjalistka ds. wsparcia IT i administracji | Warsaw | 🔀 Hybrid | 5 000–8 500 zł / mies. (zal. od umowy) | 8d | [Apply](https://www.pracuj.pl/praca/specjalista-specjalistka-ds-wsparcia-it-i-administracji-warszawa-pulawska-77,oferta,1005237986) |
+| **MasterBorn** | Junior Python Developer | Wrocław | 🏠 Remote | 6 000–10 000 PLN/mo | 8d | [Apply](https://nofluffjobs.com/pl/job/junior-python-developer-masterborn-remote) |
 | **T2S** | Młodszy programista C# .NET (m/k) | Warsaw | 🏢 Office | 7 000–12 000 zł / mies. (zal. od umowy) | 9d | [Apply](https://www.pracuj.pl/praca/mlodszy-programista-c%23-net-m-k-warszawa-krakowiakow-80-98,oferta,1005236360) |
 | **Alfavox** | Informatyk - Młodszy Specjalista Serwis Desk | Bielsko, Poznań | 🔀 Hybrid | — | 9d | [Apply](https://www.pracuj.pl/praca/informatyk-mlodszy-specjalista-serwis-desk-bielsko-biala-montazowa-3,oferta,1005234908) |
 | **Araj Realizacje** | Młodszy programista sterowników PLC / Automatyk | Wrocław | 🔀 Hybrid | 7 000–10 500 PLN/mo | 9d | [Apply](https://www.pracuj.pl/praca/mlodszy-programista-sterownikow-plc-automatyk-katy-wroclawskie-jozefa-mireckiego-30,oferta,1005234429) |
@@ -157,7 +161,6 @@ This is not legal advice.
 | **Elemont** | Młodszy Administrator IT / Młodsza Administratorka IT (K/M) | Wrocław | 🏢 Office | — | 11d | [Apply](https://www.pracuj.pl/praca/mlodszy-administrator-it-mlodsza-administratorka-it-k-m-wroclaw,oferta,1005233515) |
 | **Sagitum** | Młodszy Inżynier Systemowy / Junior System Engineer (k/m) | Rzeszów | 🏢 Office | 6 000–9 000 PLN/mo | 12d | [Apply](https://www.pracuj.pl/praca/mlodszy-inzynier-systemowy-junior-system-engineer-k-m-rzeszow-jana-twardowskiego-9,oferta,1005232954) |
 | **Wrosystem** | Młodszy Specjalista / Młodsza Specjalistka ds. Informatyki | Gdańsk | 🏢 Office | — | 12d | [Apply](https://www.pracuj.pl/praca/mlodszy-specjalista-mlodsza-specjalistka-ds-informatyki-pruszcz-gdanski-feliksa-nowowiejskiego-31,oferta,1005232572) |
-| **Sii** | Junior Endpoint Management Engineer (f/m/x) | Warsaw | 🔀 Hybrid | — | 12d | [Apply](https://www.pracuj.pl/praca/junior-endpoint-management-engineer-f-m-x-warszawa-aleja-niepodleglosci-69,oferta,1005231736) |
 | **Mennica Polska** | Młodszy specjalista ds. wsparcia aplikacji produkcyjnych ( K/M) | Warsaw | 🏢 Office | — | 12d | [Apply](https://www.pracuj.pl/praca/mlodszy-specjalista-ds-wsparcia-aplikacji-produkcyjnych-k-m-warszawa-annopol-3,oferta,1005230943) |
 | **Action1** | Technical Support Engineer Tier 1 - Europe | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/action1/jobs/technical-support-engineer-tier-1-europe?utm_source=api) |
 | **MasterBorn** | Junior Frontend Developer (React.js) | Poland | 🏠 Remote | 6 000–9 000 PLN/yr | 12d | [Apply](https://himalayas.app/companies/masterborn/jobs/junior-frontend-developer-react-js?utm_source=api) |
@@ -243,7 +246,7 @@ This is not legal advice.
 | **micro1** | Engineering PhD 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 28d | [Apply](https://himalayas.app/companies/micro1/jobs/engineering-phd?utm_source=api) |
 | **Centra Medyczne Medyceusz** | Technik IT | Łódź | 🏢 Office | — | 28d | [Apply](https://www.pracuj.pl/praca/technik-it-lodz-bazarowa-9,oferta,1005199223) |
 | **MasterBorn** | Junior Backend Developer (Python) | Wrocław | 🏠 Remote | — | 28d | [Apply](https://jobs.lever.co/masterborn-2/d283927e-859f-438d-a75b-04fa1e1b78be) |
-| **Axians IT Poland** | Mobilny Inżynier / Mobilna Inżynierka ds. Wsparcia Technicznego | Poznań | 🏢 Office | — | 28d | [Apply](https://www.pracuj.pl/praca/mobilny-inzynier-mobilna-inzynierka-ds-wsparcia-technicznego-poznan,oferta,1005199004) |
+| **Axians IT Poland** | Mobilny Inżynier / Mobilna Inżynierka ds. Wsparcia Technicznego | Poznań | 🏢 Office | — | 29d | [Apply](https://www.pracuj.pl/praca/mobilny-inzynier-mobilna-inzynierka-ds-wsparcia-technicznego-poznan,oferta,1005199004) |
 | **Axians IT Poland** | Inżynierka / Inżynier Wsparcia Technicznego | Wrocław | 🏢 Office | — | 29d | [Apply](https://www.pracuj.pl/praca/inzynierka-inzynier-wsparcia-technicznego-wroclaw,oferta,1005198393) |
 | **Linktis** | Młodszy Programista / Młodsza Programistka (Python / TypeScript) | Warsaw | 🏢 Office | — | 29d | [Apply](https://www.pracuj.pl/praca/mlodszy-programista-mlodsza-programistka-python-typescript-warszawa-czerniakowska-87a,oferta,1005197640) |
 | **Centrum Informatyki "ZETO"** | Projektant / Projektantka Systemów Biznesowych (k/m) | Białystok | 🏢 Office | — | 29d | [Apply](https://www.pracuj.pl/praca/projektant-projektantka-systemow-biznesowych-k-m-bialystok-skorupska-9,oferta,1005196793) |
@@ -259,46 +262,56 @@ This is not legal advice.
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| **VM.PL** | Junior AI Automation Specialist 🆕 | Wrocław, Kalisz | 🔀 Hybrid | 6 500–9 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/vm-pl-junior-ai-automation-specialist-wroclaw-pm) |
+| **Daikin Europe Business Support (DEBS)** | Material Master Data Coordinator 🆕 | Warsaw | 🏢 Office | — | 0d | [Apply](https://www.pracuj.pl/praca/material-master-data-coordinator-warszawa,oferta,1005255044) |
 | **BlockWise** | AI Agent Developer (Python) 🆕 | Warsaw | 🏢 Office | 7 000–11 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/blockwise-ai-agent-developer-python--warszawa-python) |
 | **Eurocash** | Junior Data Engineer (Azure / SAP) 🆕 | Komorniki | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/eurocash-s-a--junior-data-engineer-azure-sap--komorniki-data) |
-| **Scalo** | Junior UX Researcher 🆕 | Warsaw | 🔀 Hybrid | 7 560–9 240 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/junior-ux-researcher-scalo-warszawa) |
+| **Capgemini** | Junior Business IT Consultant (Manufacturing, German) 🆕 | Wrocław, Gdańsk, Poznań | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/capgemini-junior-business-it-consultant-manufacturing-german--wroclaw-analytics) |
 | **B2Bnetwork** | Analityk AML (k/m/x) 🆕 | Gdańsk, Gdynia, Warsaw +1 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/b2bnetwork-analityk-aml-k-m-x--gdansk-analytics) |
+| **TERG** | Młodszy Specjalista Microsoft Dynamics 365 F&O (k/m) 🆕 | Warsaw, Złotów | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/terg-s-a--mlodszy-specjalista-microsoft-dynamics-365-f-o-k-m--warszawa-analytics) |
+| **Lufthansa Systems Poland** | Junior/Standard Data Engineer 🆕 | Gdańsk | 🔀 Hybrid | 9 000–16 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/junior-standard-data-engineer-lufthansa-systems-poland-gdansk) |
 | **Transfer Multisort Elektronik** | Junior Computer Vision Engineer 🆕 | Łódz | 🏢 Office | — | 0d | [Apply](https://nofluffjobs.com/pl/job/junior-computer-vision-engineer-transfer-multisort-elektronik-rzgowlodzkie) |
 | **Nexio Management** | Data Entry Specialist (k/m/n) 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/nexio-management-data-entry-specialist-k-m-n--warszawa-data) |
 | **Codefusion** | Product Designer (UI/UX + AI) 🆕 | Opole | 🏢 Office | — | 0d | [Apply](https://www.pracuj.pl/praca/product-designer-ui-ux-%2b-ai-opole-glogowska-21,oferta,1005253976) |
 | **Transition Technologies PSC** | Data Scientist(Junior/Regular) 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-data-scientist-junior-regular--warszawa-data) |
 | **Cloudfide** | Junior AI Fullstack Engineer (Python/Java + React) 🆕 | Warsaw, Kraków, Wrocław +2 | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-ai-fullstack-engineer-python-java-react--warszawa-javascript) |
+| **KPMG** | Consultant / Junior Consultant - Ryzyko Kredytowe 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/kpmg-consultant-junior-consultant---ryzyko-kredytowe-warszawa-analytics) |
+| **Accenture** | Wealth Platforms Junior Programmer (She/He/They) 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/accenture-wealth-platforms-junior-programmer-she-he-they--warszawa-data) |
 | **Transfer Multisort Elektronik** | Młodszy Analityk Danych (SQL,Python) (K/M) 🆕 | Łódź | 🔀 Hybrid | — | 0d | [Apply](https://www.pracuj.pl/praca/mlodszy-analityk-danych-sql-python-k-m-lodz-rozalii-1,oferta,1005253440) |
 | **PKO BP Finat** | Analityk/Analityczka AML/CFT – projekt B2B do 2 miesięcy 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/pko-bp-finat-analityk-analityczka-aml-cft---projekt-b2b-do-2-miesiecy-warszawa-analytics) |
+| **Transition Technologies PSC** | Business Analyst 🆕 | Łódź, Poznań, Wrocław +3 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-business-analyst-lodz-analytics-0ac2ff5a) |
 | **emagine Polska** | Data Analyst 🆕 🇺🇦 | Bengaluru | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-data-analyst-bengaluru-data) |
 | **Mercor** | Research Analyst - Data Annotation 🆕 | Poland | 🏠 Remote | 20–30 USD/yr | 0d | [Apply](https://himalayas.app/companies/mercor/jobs/research-analyst-data-annotation-9511986932?utm_source=api) |
 | **Mercor** | German Audiobook Reviewer - AI Trainer 🆕 | Poland | 🏠 Remote | 15–20 USD/yr | 0d | [Apply](https://himalayas.app/companies/mercor/jobs/german-audiobook-reviewer-ai-trainer?utm_source=api) |
 | **Welo Global** | Shape the Future of AI — Polish Talent Hub 🆕 | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/welo-global/jobs/shape-the-future-of-ai-polish-talent-hub?utm_source=api) |
 | **Mercor** | Audiobook Reviewer - AI Trainer 🆕 | Poland | 🏠 Remote | 15–20 USD/yr | 0d | [Apply](https://himalayas.app/companies/mercor/jobs/audiobook-reviewer-ai-trainer?utm_source=api) |
+| **Mercor** | Bilingual Internet Evaluator - French - AI Trainer 🆕 | Poland | 🏠 Remote | 50 USD/yr | 0d | [Apply](https://himalayas.app/companies/mercor/jobs/bilingual-internet-evaluator-french-ai-trainer?utm_source=api) |
+| **Antykwariat I Księgarnia Tezeusz** | Junior Business Analyst 🆕 | Kraków | 🏢 Office | 8 000–11 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/antykwariat-i-ksiegarnia-tezeusz-junior-business-analyst-krakow-analytics) |
 | **Mercor** | AI Coding Session Contributor - AI Trainer 🆕 | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/mercor/jobs/ai-coding-session-contributor-ai-trainer?utm_source=api) |
 | **Skywise** | Aeronautical Analyst - Airport+ 🆕 | Gdańsk | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/skywise-aeronautical-analyst---airport--gdansk-data) |
 | **Strategicsiq** | Product Analyst - Data, Risk and AI 🆕 | Warsaw | 🔀 Hybrid | 16 800–25 200 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/strategicsiq-product-analyst---data-risk-and-ai-warszawa-analytics) |
 | **Mercor** | Health Data Contributor - AI Trainer 🆕 | Poland | 🏠 Remote | 60 USD/yr | 1d | [Apply](https://himalayas.app/companies/mercor/jobs/health-data-contributor-ai-trainer?utm_source=api) |
 | **Kuehne+Nagel** | Junior Computer System Validation (CSV) Specialist 🆕 | Wrocław | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/kuehne-nagel-junior-computer-system-validation-csv-specialist-bielany-wroclawskie-analytics) |
+| **Monit24.Pl** | Machine Learning Engineer (Junior+/Mid) – Python / Applied ML 🆕 | Kraków, Warsaw | 🔀 Hybrid | 15 000–20 000 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/machine-learning-engineer-junior-mid-python-applied-ml-monit24-pl-krakow) |
 | **InsERT** | Junior Python GenAI Developer 🆕 | Wrocław | 🏢 Office | 8 500–12 500 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/insert-junior-python-genai-developer-wroclaw-python) |
+| **Mercor** | AI Assistant User Experience Rater 🆕 | Poland | 🏠 Remote | 30–35 USD/yr | 1d | [Apply](https://himalayas.app/companies/mercor/jobs/ai-assistant-user-experience-rater?utm_source=api) |
 | **Reply Polska** | Junior Application Developer 🆕 | Katowice | 🔀 Hybrid | 5 000–7 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/reply-polska-sp-z-o-o--junior-application-developer-katowice-data) |
-| **ALTEN Polska** | System Support Engineer - AI Supercomputers (junior/mid) 🆕 | Warsaw | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/alten-polska-system-support-engineer---ai-supercomputers-junior-mid--warszawa-admin) |
+| **Infoplus Technologies** | CALYPSO CATT Business Analyst 🆕 | Warsaw, Gdańsk, Poznań +5 | 🏠 Remote | 18 900–21 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/infoplus-technologies-calypso-catt-business-analyst-warszawa-analytics) |
 | **Numrah** | Machine Learning Engineer 🆕 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/numrah/jobs/machine-learning-engineer?utm_source=api) |
+| **ASTEK Polska** | System Analyst (K/M) 🆕 | Warsaw | 🏠 Remote | 10 500–12 500 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/astek-polska-system-analyst-k-m--warszawa-analytics) |
 | **Ness Solution** | Developer Baz Danych Oracle (APEX / PL/SQL) 🆕 | Warsaw | 🔀 Hybrid | 13 440–20 160 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/ness-solution-developer-baz-danych-oracle-apex-pl-sql--warszawa-data) |
-| **Flying Bisons** | Junior UX/UI Designer (AI-Native) 🆕 | Warsaw, Poznań, Kraków +4 | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/flying-bisons-junior-ux-ui-designer-ai-native--warszawa-ux) |
-| **Spyrosoft** | Software Engineer (AI & China Partnerships) 🆕 | Wrocław, Brussels | 🏠 Remote | 13 440–24 360 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/software-engineer-ai-china-partnerships-spyrosoft-remote) |
 | **Mercor** | Fitness Data Collector - AI Trainer 🆕 | Poland | 🏠 Remote | 60 USD/yr | 1d | [Apply](https://himalayas.app/companies/mercor/jobs/fitness-data-collector-ai-trainer?utm_source=api) |
-| **Rise Data Labs** | Entry-Level Remote Job - Generative AI Content Reviewer 🆕 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) |
+| **Rise Data Labs** | Entry-Level Remote Job - Generative AI Content Reviewer 🆕 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 2d | [Apply](https://himalayas.app/companies/rise-data-labs/jobs/entry-level-remote-job-generative-ai-content-reviewer?utm_source=api) |
+| **Capgemini Polska** | Junior Business IT Consultant (Public Services, German) 🆕 | Wrocław, Poznań, Gdańsk | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/capgemini-polska-junior-business-it-consultant-public-services-german--wroclaw-analytics) |
 | **Proxin Development** | Młodszy Asystent/ Młodsza Asystentka ds. automatyzacji procesów i AI 🆕 | Poznań | 🔀 Hybrid | 35–40 zł / godz. (zal. od umowy) | 2d | [Apply](https://www.pracuj.pl/praca/mlodszy-asystent-mlodsza-asystentka-ds-automatyzacji-procesow-i-ai-poznan-ratajczaka-19,oferta,1005249673) |
-| **Upvanta** | Junior/Mid Master Data Specialist (SAP) 🆕 | Wrocław | 🔀 Hybrid | 8 400–12 600 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/upvanta-sp-z-o-o--junior-mid-master-data-specialist-sap--wroclaw-erp) |
+| **Capgemini Polska** | Junior Business IT Consultant (Automotive, German) 🆕 | Wrocław, Poznań, Gdańsk | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/capgemini-polska-junior-business-it-consultant-automotive-german--wroclaw-analytics) |
 | **Jit Team** | Junior KYC Analyst with Swedish 🆕 | Łódź, Warsaw, Gdynia +1 | 🔀 Hybrid | 5 250–7 350 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/jit-team-junior-kyc-analyst-with-swedish-lodz-analytics) |
 | **Adamed** | Młodszy Specjalista ds. Automatyzacji Procesów Biznesowych (K/M/N) 🆕 | Pabianice, Pieńków | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/adamed-mlodszy-specjalista-ds-automatyzacji-procesow-biznesowych-k-m-n--pabianice-data) |
 | **BlockWise** | Python Developer (LLM / AI Infrastructure) 🆕 | Warsaw | 🏢 Office | 9 000–12 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/blockwise-python-developer-llm-ai-infrastructure--warszawa-python-fde3cf08) |
 | **Sii** | Junior Data Engineer (f/m/x) 🆕 | Poznań | 🔀 Hybrid | 10 500–11 550 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/sii-junior-data-engineer-f-m-x--poznan-data) |
-| **TP Polska** | Technical Support Engineer – Enterprise AI & LLM Solutions 🆕 | Warsaw | 🏢 Office | 8 500 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/tp-polska-sp-z-o-o--technical-support-engineer---enterprise-ai-llm-solutions-warszawa-support) |
 | **PI Limited** | Client Data Analyst (Gdańsk) 🆕 | Gdańsk | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/pi-limited-client-data-analyst-gdansk--gdansk-analytics-f2d2d4d7) |
 | **Silky Coders** | Junior RPA Developer 🆕 | Gdańsk | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/silky-coders-junior-rpa-developer-gdansk-ai) |
+| **Enxoo** | Junior Salesforce Consultant 🆕 | Warsaw | 🔀 Hybrid | 5 000–9 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/enxoo-junior-salesforce-consultant-warszawa-analytics-5c5ba615) |
+| **mITp** | Junior DevOps Engineer 🆕 | Warsaw | 🔀 Hybrid | 6 000–8 500 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/mitp-junior-devops-engineer-warszawa-analytics) |
 | **Ideamotive** | Junior Analityk Przetwarzania Danych (k/m) 🆕 | Wrocław | 🏢 Office | 55–70 zł netto (+ VAT) / godz. | 2d | [Apply](https://www.pracuj.pl/praca/junior-analityk-przetwarzania-danych-k-m-wroclaw,oferta,1005247492) |
 | **Talent Hunter** | Junior / Mid Quant Trader / Quant Reseacher (Analityk/ Trader) 🆕 | Warsaw | 🏢 Office | 12 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/talent-hunter-sp-z-o-o--junior-mid-quant-researcher-quant-developer-warszawa-python) |
 | **BPX** | Junior ETL Developer – IBM DataStage (training provided) 🆕 | Warsaw | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/bpx-s-a--junior-etl-developer---ibm-datastage-training-provided--warszawa-data) |
@@ -311,10 +324,10 @@ This is not legal advice.
 | **Cloudfide** | Junior Power BI Engineer 🆕 | Warsaw, Wrocław, Kraków +2 | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-power-bi-engineer-warszawa-data) |
 | **DCG** | Junior IT Analyst 🆕 | Warsaw, Gdynia, Gdańsk | 🔀 Hybrid | 10 080–12 600 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/dcg-junior-it-analyst-warszawa-analytics) |
 | **Ds Stream** | Junior Data Engineer (GCP) - 0,5 FTE 🆕 | Warsaw, Katowice, Kraków +2 | 🏠 Remote | 13 440–16 800 PLN/mo | 3d | [Apply](https://nofluffjobs.com/pl/job/junior-data-engineer-gcp-0-5-fte-ds-stream-remote) |
-| **SQUAD** | On site Junior/Middle General QA Engineer (AI track) 🆕 | Gdańsk | 🏢 Office | — | 3d | [Apply](https://justjoin.it/job-offer/squad-on-site-junior-middle-general-qa-engineer-ai-track--gdansk-testing) |
 | **Square One Resources** | Supply Chain Planning Systems Consultant (SQL / Data Analysis / OMP Platform) 🆕 | Poznań | 🏠 Remote | 10 000–12 000 PLN/mo | 3d | [Apply](https://nofluffjobs.com/pl/job/supply-chain-planning-systems-consultant-sql-data-analysis-omp-platform-square-one-resources-remote-2) |
 | **Britenet** | Data Entry Clerk (EU public) 🆕 | Warsaw | 🔀 Hybrid | 9 240–12 600 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/britenet-data-entry-clerk-eu-public--warszawa-data-5b4f5f8b) |
 | **N-iX** | Junior Data Engineer (Databricks) 🆕 | Kraków, Wrocław, Warsaw | 🏠 Remote | 6 100–7 100 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/n-ix-junior-data-engineer-databricks--krakow-data) |
+| **Asseco Data Systems** | Konsultant ds. wdrożeń (k/m/os.) 🆕 | Gdańsk, Szczecin, Rzeszów +2 | 🔀 Hybrid | — | 3d | [Apply](https://justjoin.it/job-offer/asseco-data-systems-konsultant-ds-wdrozen-k-m-os--gdansk-analytics) |
 | **Optiveum** | Junior IT Analyst 🆕 | Warsaw, Gdańsk, Gdynia | 🔀 Hybrid | 13 440 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/optiveum-junior-it-analyst-warszawa-analytics-0aeebd85) |
 | **Cloudfide** | Junior Software AI Engineer 🆕 | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-software-ai-engineer-warszawa-python) |
 | **B2Bnetwork** | Junior IT Analyst – Data & Reporting (f/m/x) 🆕 | Warsaw, Gdańsk, Gdynia | 🔀 Hybrid | 5 880–8 400 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/b2bnetwork-junior-it-analyst---data-reporting-f-m-x--warszawa-data) |
@@ -361,8 +374,10 @@ This is not legal advice.
 | **TELUS Digital** | Online Data Analyst - Polish speakers in Poland | Poland | 🏠 Remote | — | 8d | [Apply](https://himalayas.app/companies/telus-digital/jobs/online-data-analyst-polish-speakers-in-poland-9574639506?utm_source=api) |
 | **Hubs** | Applied AI Product Associate, Business | Poland | 🏠 Remote | — | 8d | [Apply](https://himalayas.app/companies/hubs-is/jobs/applied-ai-product-associate-business?utm_source=api) |
 | **Hubs** | Applied AI Product Associate, Technical | Poland | 🏠 Remote | — | 8d | [Apply](https://himalayas.app/companies/hubs-is/jobs/applied-ai-product-associate-technical?utm_source=api) |
+| **Lunar Logic** | Growth Marketer with SEO & AI Search (Office based) | Kraków | 🔀 Hybrid | 7 000–12 000 PLN/mo | 9d | [Apply](https://nofluffjobs.com/pl/job/growth-marketer-with-seo-ai-search-office-based-lunar-logic-krakow) |
 | **EXEA** | Data Center Infrastructure Specialist | Toruń | 🏢 Office | — | 9d | [Apply](https://www.pracuj.pl/praca/data-center-infrastructure-specialist-torun-wloclawska-167,oferta,1005234815) |
 | **Macrobond Financial Polska** | Junior Data Specialist | Szczecin | 🔀 Hybrid | — | 9d | [Apply](https://www.pracuj.pl/praca/junior-data-specialist-szczecin-jacka-malczewskiego-26,oferta,1005234796) |
+| **Comscore via CC** | Junior Clojure (wannabe?) Engineer | Wrocław | 🏠 Remote | 6 000–10 000 PLN/mo | 9d | [Apply](https://nofluffjobs.com/pl/job/junior-clojure-wannabe-engineer-comscore-via-cc-remote) |
 | **Welocalize** | Polish AI Data Rater 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/welocalize/jobs/polish-ai-data-rater-3313626938?utm_source=api) |
 | **Welocalize** | Dutch AI Data Rater 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/welocalize/jobs/dutch-ai-data-rater-1629909044?utm_source=api) |
 | **NewRocket** | AI Engineer-Anthropic-University/Graduate Level - Netherlands/Western Europe | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/newrocket/jobs/ai-engineer-anthropic-university-graduate-level-netherlands-western-europe?utm_source=api) |
@@ -375,8 +390,8 @@ This is not legal advice.
 | **Gama Gym** | AI Developer | Warsaw | 🔀 Hybrid | — | 14d | [Apply](https://www.pracuj.pl/praca/ai-developer-warszawa,oferta,1005225576) |
 | **Euronet** | Junior Data Scientist | Warsaw | 🔀 Hybrid | — | 15d | [Apply](https://www.pracuj.pl/praca/junior-data-scientist-warszawa-inflancka-4c,oferta,1005223835) |
 | **micro1** | Junior Machine Learning Engineer 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 15d | [Apply](https://himalayas.app/companies/micro1/jobs/junior-machine-learning-engineer?utm_source=api) |
+| **micro1** | AI Agent Tester 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 15d | [Apply](https://himalayas.app/companies/micro1/jobs/ai-agent-tester?utm_source=api) |
 | **Pw Autos** | Analityk Danych | Solec Kujawski | 🏢 Office | 6 500–9 000 PLN/mo | 16d | [Apply](https://www.pracuj.pl/praca/analityk-danych-solec-kujawski-unii-europejskiej-2b,oferta,1005220998) |
-| **Finture** | Młodszy Analityk Biznesowy (k/m) | Warsaw | 🏢 Office | — | 19d | [Apply](https://www.pracuj.pl/praca/mlodszy-analityk-biznesowy-k-m-warszawa,oferta,1005218495) |
 | **Upvanta** | Master Data Specialist (SAP) | Wrocław | 🏢 Office | — | 22d | [Apply](https://www.pracuj.pl/praca/master-data-specialist-sap-wroclaw-legnicka-70,oferta,1005212031) |
 | **xyt** | Data Scientist | Wrocław | 🔀 Hybrid | 7 000–12 000 PLN/mo | 24d | [Apply](https://justjoin.it/job-offer/xyt-data-scientist-wroclaw-data) |
 | **micro1** | Generalist for Data Annotation 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 25d | [Apply](https://himalayas.app/companies/micro1/jobs/generalist-for-data-annotation-4376089855?utm_source=api) |
@@ -398,6 +413,7 @@ This is not legal advice.
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Centrum e-Zdrowia** | Młodszy specjalista (k/m) w Sektorowym Zespole Reagowania Na Incydenty Bezpieczeństwa Komputerowego 🆕 | Warsaw, Gdańsk, Poznań +2 | 🏠 Remote | 6 000–10 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/centrum-e-zdrowia-mlodszy-specjalista-k-m-w-sektorowym-zespole-reagowania-na-incydenty-bezpieczenstwa-komputerowego-warszawa-security-eb975ad2) |
+| **Algoteque Services** | DevOps / System Administrator - Junior / Regular 🆕 | Wrocław | 🔀 Hybrid | 10 500–12 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/algoteque-services-devops-system-administrator---junior-regular-wroclaw-admin) |
 | **Reply Polska** | Junior Network Engineer 🆕 | Katowice | 🔀 Hybrid | 5 000–8 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/reply-polska-sp-z-o-o--junior-network-engineer-katowice-admin) |
 | **Kodano** | Młodszy specjalista (k/m) ds. wsparcia technicznego 🆕 | Kraków | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/kodano-mlodszy-specjalista-k-m-ds-wsparcia-technicznego-krakow-support) |
 | **ASTEK Polska** | Młodszy Koordynator ds. cyberbezpieczeństwa i testów (K/M) 🆕 | Warsaw, Gdańsk | 🔀 Hybrid | 16 800–18 816 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/mlodszy-koordynator-ds-cyberbezpieczenstwa-i-testow-k-m-astek-polska-warszawa) |
@@ -414,9 +430,10 @@ This is not legal advice.
 | **Żabka Future** | Specjalistka/Specjalista ds. Wsparcia IT 🆕 | Radzymin, Wyszków | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/zabka-future-specjalistka-specjalista-ds-wsparcia-it-radzymin-support) |
 | **emagine Polska** | AML Analyst 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-aml-analyst-warsaw-security) |
 | **emagine Polska** | Network Operations Engineer — Palo Alto Firewalls and Network 🆕 🇺🇦 | Pune | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-network-operations-engineer---palo-alto-firewalls-and-network-pune-admin) |
+| **Ework Group** | Junior Test Coordinator (penetration tests) 🆕 | Gdańsk, Warsaw | 🔀 Hybrid | 10 920–14 280 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/junior-test-coordinator-penetration-tests-ework-group-gdansk) |
 | **Netia** | Młodszy Specjalista SOC (k/m) 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://www.pracuj.pl/praca/mlodszy-specjalista-soc-k-m-warszawa-poleczki-13,oferta,1005253978) |
+| **Veeva Systems** | Associate Technical Consultant (Entry-Level) 🆕 | Warsaw, Wrocław, Kraków | 🏠 Remote | 10 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/veeva-systems-associate-technical-consultant-entry-level--warszawa-support) |
 | **Cheil Poland** | IT Helpdesk Support_ (Short-term project) 🆕 | Warsaw | 🏢 Office | — | 0d | [Apply](https://www.pracuj.pl/praca/it-helpdesk-support-short-term-project-warszawa,oferta,1005253556) |
-| **Accenture** | Wealth Platforms Junior Programmer (She/He/They) 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/accenture-wealth-platforms-junior-programmer-she-he-they--warszawa-data) |
 | **Netformers** | Junior Implementation Engineer (Młodszy Inżynier Wdrożeniowy) 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/netformers-spolka-z-ograniczona-odpowiedzialnoscia-junior-implementation-engineer-mlodszy-inzynier-wdrozeniowy--warszawa-admin) |
 | **Smart-Hr** | Informatyk (m/k) – branża medyczna (Mirth, DICOM i HL7) 🆕 | Katowice | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/smart-hr-informatyk-m-k---branza-medyczna-mirth-dicom-i-hl7--katowice-admin) |
 | **T-Mobile** | Inżynier/-ka SOC L1 - Tribe Security 🆕 | Warsaw | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/t-mobile-inzynier--ka-soc-l1---tribe-security-warszawa-security) |
@@ -427,7 +444,7 @@ This is not legal advice.
 | **emagine Polska** | IT Support Consultant 🆕 🇺🇦 | Gurugram | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-it-support-consultant-gurugram-support) |
 | **emagine Polska** | Network Operations Engineer - Wi-Fi Specialist 🆕 | Pune | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-network-operations-engineer---wi-fi-specialist-pune-admin) |
 | **DCG** | Junior Cyber Security Test Coordinator 🆕 🇺🇦 | Warsaw, Gdańsk | 🔀 Hybrid | 15 120–16 800 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/dcg-junior-cyber-security-test-coordinator-warszawa-security) |
-| **Smart-Hr** | Informatyk – branża medyczna (Mirth, DICOM i HL7) 🆕 | Katowice | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/smart-hr-informatyk---branza-medyczna-mirth-dicom-i-hl7--katowice-support) |
+| **Smart-Hr** | Informatyk – branża medyczna (Mirth, DICOM i HL7) 🆕 | Katowice | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/smart-hr-informatyk---branza-medyczna-mirth-dicom-i-hl7--katowice-support) |
 | **Flügger Poland** | IT Service Desk Supporter 🆕 | Gdańsk | 🏢 Office | 6 500–7 300 PLN/mo | 1d | [Apply](https://www.pracuj.pl/praca/it-service-desk-supporter-gdansk-rakietowa-20a,oferta,1005252543) |
 | **Netcompany Poland** | Junior Operations Engineer - endpoint management (f/m) 🆕 | Warsaw | 🏢 Office | 10 500–13 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/netcompany-poland-junior-operations-engineer---endpoint-management-f-m--warszawa-security) |
 | **Wipro It Services Poland** | Service Desk Analyst with Dutch and French 🆕 | Gdańsk, Warsaw | 🔀 Hybrid | — | 1d | [Apply](https://www.pracuj.pl/praca/service-desk-analyst-with-dutch-and-french-gdansk,oferta,1005252193) |
@@ -437,10 +454,13 @@ This is not legal advice.
 | **emagine Polska** | IT Support Technician Level 1 🆕 🇺🇦 | Barcelona | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-it-support-technician-level-1--barcelona-support) |
 | **emagine Polska** | IT Support Consultant (Junior) 🆕 🇺🇦 | Birmingham | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-it-support-consultant-junior--birmingham-support) |
 | **WearTech** | Specjalista / Specjalistka ds. wsparcia technicznego 🆕 | Wrocław | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/weartech-specjalista-specjalistka-ds-wsparcia-technicznego-wroclaw-support) |
+| **Ework Group** | Penetration Test Coordinator (penetration test) 🆕 | Gdańsk, Warsaw | 🔀 Hybrid | 10 920–14 280 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/ework-group-penetration-test-coordinator-penetration-test--gdansk-security) |
 | **Agencja Wywiadu** | Junior Cyber Threat Intelligence Analyst 🆕 | Warsaw | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/agencja-wywiadu-junior-cyber-threat-intelligence-analyst-warszawa-security) |
 | **Agencja Wywiadu** | Funkcjonariusz wsparcia IT 🆕 | Warsaw | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/agencja-wywiadu-funkcjonariusz-wsparcia-it-warszawa-support) |
 | **Asseco Poland** | Młodszy Administrator Aplikacji (m/k/os.) 🆕 | Rzeszów | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/asseco-poland-s-a--mlodszy-administrator-aplikacji-m-k-os--rzeszow-admin) |
+| **ALTEN Polska** | System Support Engineer - AI Supercomputers (junior/mid) 🆕 | Warsaw | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/alten-polska-system-support-engineer---ai-supercomputers-junior-mid--warszawa-admin) |
 | **Nomios Poland** | Detection & Response Analyst - Junior 🆕 | Warsaw, Gdańsk, Wrocław +2 | 🔀 Hybrid | 7 000–10 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/nomios-poland-sp-z-o-o--detection-response-analyst---junior-warszawa-security-d634c89b) |
+| **Andersen** | Junior Application Support Specialist (Salesforce SAP ERP) 🆕 | Warsaw, Praga, Kraków +2 | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/andersen-junior-application-support-specialist-salesforce-sap-erp--warszawa-support) |
 | **Fujitsu Poland** | Junior Endpoint Protection and Cloud Enginner 🆕 | Katowice, Łódź | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/fujitsu-poland-sp-z-o-o--junior-endpoint-protection-and-cloud-enginner-katowice-security) |
 | **Jit Team** | Cyber Security Coordinator / Penetration Test Coordinator 🆕 | Gdańsk | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/jit-team-cyber-security-coordinator-penetration-test-coordinator-gdansk-security) |
 | **Eurocash** | Młodszy Specjalista IT - Help Desk 🆕 | Poznań | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/eurocash-s-a--mlodszy-specjalista-it---help-desk-poznan-support) |
@@ -464,13 +484,13 @@ This is not legal advice.
 | **Teltonika Poland** | Networking and IoT Engineer \| Networking Solutions 🆕 | Warsaw | 🏢 Office | 8 000–10 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/teltonika-poland-sp-z-o-o--networking-and-iot-engineer-networking-solutions-warszawa-support) |
 | **Darize** | Windows/Linux Operations Engineer 🆕 | Warsaw | 🔀 Hybrid | 9 500–11 000 PLN/mo | 2d | [Apply](https://nofluffjobs.com/pl/job/windows-linux-operations-engineer-darize-warsaw) |
 | **Parleto** | Młodszy Administrator / Młodsza Administratorka Systemów (Linux) 🆕 | Gdańsk | 🏢 Office | 5 000–10 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/parleto-mlodszy-administrator-mlodsza-administratorka-systemow-linux--gdansk-admin) |
+| **TP Polska** | Technical Support Engineer – Enterprise AI & LLM Solutions 🆕 | Warsaw | 🏢 Office | 8 500 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/tp-polska-sp-z-o-o--technical-support-engineer---enterprise-ai-llm-solutions-warszawa-support) |
 | **ALTEN Polska** | Linux Infrastructure Engineer (junior/mid) 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/alten-polska-linux-infrastructure-engineer-junior-mid--warszawa-devops) |
 | **Reply Polska** | IT Support with Italian 🆕 | Katowice | 🔀 Hybrid | 5 000–9 000 PLN/mo | 2d | [Apply](https://nofluffjobs.com/pl/job/it-support-with-italian-reply-polska-katowice) |
 | **Delfarma** | Młodszy Specjalista/Młodsza Specjalistka Helpdesk / Administrator 🆕 | Łódź | 🏢 Office | — | 2d | [Apply](https://www.pracuj.pl/praca/mlodszy-specjalista-mlodsza-specjalistka-helpdesk-administrator-lodz-dostawcza-17,oferta,1005248667) |
 | **Welcome Airport Services** | Młodszy Specjalista / Młodsza Specjalistka ds. Cyberbezpieczeństwa 🆕 | Balice | 🏢 Office | 7 000–9 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/welcome-airport-services-mlodszy-specjalista-mlodsza-specjalistka-ds-cyberbezpieczenstwa-balice-security) |
 | **Orange Polska** | Cybersecurity Analyst (m/k) 🆕 | Warsaw | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/orange-polska-cybersecurity-analyst-m-k--warszawa-security) |
 | **ENEA Centrum** | Młodszy Specjalista ds. Bezpieczeństwa Teleinformatycznego (M/K) 🆕 | Poznań | 🏢 Office | — | 2d | [Apply](https://justjoin.it/job-offer/grupa-enea-mlodszy-specjalista-ds-bezpieczenstwa-teleinformatycznego-m-k--poznan-security) |
-| **mITp** | Junior DevOps Engineer 🆕 | Warsaw | 🔀 Hybrid | 6 000–8 500 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/mitp-junior-devops-engineer-warszawa-analytics) |
 | **Reply Polska** | IT Analyst (Italian speaking) 🆕 | Katowice | 🔀 Hybrid | 5 000–9 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/reply-polska-sp-z-o-o--it-analyst-italian-speaking--katowice-support) |
 | **AirHelp** | Junior IT Support Engineer 🆕 | Kraków | 🔀 Hybrid | 6 000–9 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/airhelp-junior-it-support-engineer-krakow-admin-85352aba) |
 | **Security Masters** | Support IT & Helpdesk - SOC Microsoft 365 🆕 | Warsaw | 🔀 Hybrid | 6 000–10 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/security-masters-sp-z-o-o--support-it-helpdesk---soc-microsoft-365-warszawa-security) |
@@ -499,8 +519,6 @@ This is not legal advice.
 | **emagine Polska** | SOC Security Developer 🆕 | Warsaw | 🏠 Remote | 21 000–22 680 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/emagine-polska-soc-security-developer-warszawa-security) |
 | **ITLT** | Junior DevOps (with Rancher) 🆕 | Warsaw | 🔀 Hybrid | 11 760 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/itlt-junior-devops-with-rancher--warszawa-devops) |
 | **Fabrity** | Junior IT Helpdesk Specialist 🆕 | Warsaw | 🔀 Hybrid | — | 3d | [Apply](https://justjoin.it/job-offer/fabrity-s-a--junior-it-helpdesk-specialist-warszawa-admin) |
-| **Awareson** | Power Platform Developer 🆕 | Warsaw | 🏠 Remote | 11 760–15 120 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/awareson-sp-z-o-o--power-platform-developer-warszawa-erp-b7e4d010) |
-| **Awareson** | Junior Power Platform Developer 🆕 | Warsaw | 🏠 Remote | 8 400–10 920 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/awareson-sp-z-o-o--junior-power-platform-developer-warszawa-erp-666b60b3) |
 | **Darize** | Cybersecurity Analyst 🆕 | Warsaw | 🔀 Hybrid | 9 500–11 000 PLN/mo | 4d | [Apply](https://nofluffjobs.com/pl/job/cybersecurity-analyst-darize-warsaw) |
 | **Asseco Data Systems** | Młodszy specjalista ds. wsparcia technicznego (k/m/os.) 🆕 | Szczecin | 🔀 Hybrid | — | 4d | [Apply](https://justjoin.it/job-offer/asseco-data-systems-mlodszy-specjalista-ds-wsparcia-technicznego-k-m-os--szczecin-support) |
 | **Erste Operations GmbH oddział w Polsce** | Junior Software Engineer - Calypso Platform 🆕 | Wrocław | 🔀 Hybrid | 9 500–11 500 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/erste-operations-gmbh-oddzial-w-polsce-junior-software-engineer---calypso-platform-wroclaw-devops) |
@@ -515,18 +533,19 @@ This is not legal advice.
 | **emagine Polska** | WS Client Administrator 🆕 🇺🇦 | Warsaw | 🏠 Remote | — | 4d | [Apply](https://justjoin.it/job-offer/emagine-polska-ws-client-administrator-warsaw-admin-9e2f4eea) |
 | **OKSoft** | Junior DevOps Engineer 🆕 | Warsaw | 🏠 Remote | — | 4d | [Apply](https://justjoin.it/job-offer/oksoft-junior-devops-engineer-warszawa-devops-af5218d9) |
 | **SQUAD** | Technical Support Engineer 🆕 | Wrocław | 🔀 Hybrid | — | 4d | [Apply](https://justjoin.it/job-offer/squad-technical-support-engineer-wroclaw-support) |
-| **Algoteque Services** | DevOps / System Administrator - Junior / Regular 🆕 | Wrocław | 🔀 Hybrid | 10 500–12 600 PLN/mo | 5d | [Apply](https://justjoin.it/job-offer/algoteque-services-devops-system-administrator---junior-regular-wroclaw-admin) |
 | **Mak It** | Junior Helpdesk 🆕 | Warsaw | 🔀 Hybrid | 4 900–5 500 zł / mies. (zal. od umowy) | 5d | [Apply](https://www.pracuj.pl/praca/junior-helpdesk-warszawa-domaniewska-39,oferta,1005245942) |
 | **Vista** | IT Support Specialist / System Administrator 🆕 | Kraków | 🏢 Office | 6 200–7 800 zł netto (+ VAT) / mies. | 5d | [Apply](https://www.pracuj.pl/praca/it-support-specialist-system-administrator-krakow,oferta,1005245689) |
 | **Lux Med** | Inżynier / Inżynierka DevOps (AWS) (Ubezpieczenia) 🆕 | Warsaw | 🔀 Hybrid | — | 5d | [Apply](https://www.pracuj.pl/praca/inzynier-inzynierka-devops-aws-ubezpieczenia-warszawa-szturmowa-2,oferta,1005243700) |
 | **intive** | OpenShift Application Migration Engineer (Red Hat OpenShift / Kubernetes) Contra 🆕 | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/intive/jobs/openshift-application-migration-engineer-red-hat-openshift-kubernetes-contra?utm_source=api) |
 | **Poznańskie Centrum Superkomputerowo-Sieciowe** | Specjalista / Specjalistka ds. bezpieczeństwa IT – Security Operations Centre (Junior) 🆕 | Poznań | 🏢 Office | 6 000–9 000 PLN/mo | 6d | [Apply](https://www.pracuj.pl/praca/specjalista-specjalistka-ds-bezpieczenstwa-it-security-operations-centre-junior-poznan-jana-pawla-ii-10,oferta,1005243509) |
 | **T-Mobile** | Zleceniobiorca/-czyni do zespołu SOC 🆕 | Warsaw | 🔀 Hybrid | — | 6d | [Apply](https://www.pracuj.pl/praca/zleceniobiorca-czyni-do-zespolu-soc-warszawa-marynarska-12,oferta,1005242982) |
+| **Sii Polska** | Junior Endpoint Management Engineer (f/m/x) 🆕 | Warsaw | 🔀 Hybrid | — | 6d | [Apply](https://nofluffjobs.com/pl/job/junior-endpoint-management-engineer-f-m-x-sii-polska-warszawa) |
 | **Mostostal Warszawa** | Młodszy Specjalista ds. Wsparcia IT / Helpdesk L1 (k/m) 🆕 | Warsaw | 🏢 Office | — | 6d | [Apply](https://www.pracuj.pl/praca/mlodszy-specjalista-ds-wsparcia-it-helpdesk-l1-k-m-warszawa,oferta,1005241451) |
 | **It Connect** | Network and Firewall Operations Engineer | Poland | 🔀 Hybrid | 9 500–11 000 PLN/mo | 7d | [Apply](https://www.pracuj.pl/praca/network-and-firewall-operations-engineer-warszawa-chlodna-51,oferta,1005240940) |
 | **It Connect** | Windows/Linux Operations Engineer | Poland | 🏢 Office | 9 500–11 000 PLN/mo | 7d | [Apply](https://www.pracuj.pl/praca/windows-linux-operations-engineer-warszawa,oferta,1005240739) |
 | **Kontomatik** | Technical Support Engineer (L1/L2) | Warsaw | 🏠 Remote | 7 000–10 000 PLN/mo | 7d | [Apply](https://justjoin.it/job-offer/kontomatik-sp-z-o-o--technical-support-engineer-l1-l2--warszawa-support-e33e8277) |
 | **Macrobond Financial Polska** | Junior System Administrator | Szczecin | 🔀 Hybrid | — | 7d | [Apply](https://www.pracuj.pl/praca/junior-system-administrator-szczecin-jacka-malczewskiego-26,oferta,1005239828) |
+| **Innowise** | System Administrator | Warsaw | 🏢 Office | — | 7d | [Apply](https://nofluffjobs.com/pl/job/system-administrator-innowise-warszawa) |
 | **PN standard** | Specjalista Helpdesk IT (m/k) | Warsaw | 🏢 Office | 10 400–13 900 PLN/mo | 11d | [Apply](https://www.pracuj.pl/praca/specjalista-helpdesk-it-m-k-warszawa,oferta,1005233510) |
 | **Sii** | IT Service Desk Specialist with German/French/Spanish (f/m/x) | Poland | 🔀 Hybrid | — | 12d | [Apply](https://www.pracuj.pl/praca/it-service-desk-specialist-with-german-french-spanish-f-m-x-bialystok-jozefa-marjanskiego-3,oferta,1005232281) |
 | **Wazdan Services Limited** | Junior Linux Administrator | Opole | 🏢 Office | — | 12d | [Apply](https://www.pracuj.pl/praca/junior-linux-administrator-opole-technologiczna-4,oferta,1005232162) |
@@ -565,7 +584,7 @@ This is not legal advice.
 | **Elektromontaż-Lublin** | Młodszy Specjalista Service Desk IT (K/M) | Lublin | 🏢 Office | — | 28d | [Apply](https://www.pracuj.pl/praca/mlodszy-specjalista-service-desk-it-k-m-lublin-diamentowa-1,oferta,1005201479) |
 | **W.Kruk** | Młodszy Inżynier Systemowy / DevOps | Kraków | 🏢 Office | — | 28d | [Apply](https://www.pracuj.pl/praca/mlodszy-inzynier-systemowy-devops-krakow-pilotow-10,oferta,1005201422) |
 | **Balticon** | Junior System Administrator (M/K) | Gdynia | 🏢 Office | — | 28d | [Apply](https://www.pracuj.pl/praca/junior-system-administrator-m-k-gdynia-tadeusza-wendy-15,oferta,1005199459) |
-| **Nanovo** | Junior IT Support Specialist | Warsaw | 🏢 Office | 5 385–6 120 PLN/mo | 28d | [Apply](https://www.pracuj.pl/praca/junior-it-support-specialist-warszawa-aleja-ksiecia-jozefa-poniatowskiego-1,oferta,1005199013) |
+| **Nanovo** | Junior IT Support Specialist | Warsaw | 🏢 Office | 5 385–6 120 PLN/mo | 29d | [Apply](https://www.pracuj.pl/praca/junior-it-support-specialist-warszawa-aleja-ksiecia-jozefa-poniatowskiego-1,oferta,1005199013) |
 | **Medlan** | IT Support / Helpdesk | Białystok | 🏢 Office | 7 000–9 000 PLN/mo | 29d | [Apply](https://www.pracuj.pl/praca/it-support-helpdesk-bialystok-handlowa-6g,oferta,1005197295) |
 | **CLIMATIC sp. z o.o. SPÓŁKA KOMANDYTOWA** | IT Helpdesk | Reguły | 🏢 Office | 7 500–9 500 zł / mies. (zal. od umowy) | 30d | [Apply](https://www.pracuj.pl/praca/it-helpdesk-reguly-pow-pruszkowski,oferta,1005195367) |
 | **Intelligent Logistic Solutions** | SOC Analyst (L1) | Łódź | 🏢 Office | — | 30d | [Apply](https://www.pracuj.pl/praca/soc-analyst-l1-lodz-kinga-c-gillette-11,oferta,1005194562) |
@@ -577,16 +596,16 @@ This is not legal advice.
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Ework Group** | Junior Test Coordinator (penetration tests) 🆕 | Gdańsk, Warsaw | 🔀 Hybrid | 10 920–14 280 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/junior-test-coordinator-penetration-tests-ework-group-gdansk) |
 | **Tabby** | Risk (QA) Engineer 🆕 | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/tabby/jobs/risk-qa-engineer-407267869?utm_source=api) |
 | **Mindbox** | Tester/ -ka Oprogramowania _ Junior 🆕 | Warsaw | 🔀 Hybrid | 6 174–8 610 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/tester-ka-oprogramowania-junior-mindbox-warszawa) |
+| **Volga Partners** | User Experience Study Tester - OKX Crypto Exchange (Netherlands) 🆕 | Poland | 🏠 Remote | 20–25 USD/yr | 0d | [Apply](https://himalayas.app/companies/volga-partners/jobs/user-experience-study-tester-okx-crypto-exchange-netherlands?utm_source=api) |
 | **RITS** | Junior Manual Tester 🆕 | Warsaw | 🏢 Office | 6 720–7 560 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/rits-junior-manual-tester-warszawa-testing-a88d3d46) |
-| **Ework Group** | Penetration Test Coordinator (penetration test) 🆕 | Gdańsk, Warsaw | 🔀 Hybrid | 10 920–14 280 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/ework-group-penetration-test-coordinator-penetration-test--gdansk-security) |
 | **Acturis Poland** | Junior Quality Analyst 🆕 | Wrocław | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/acturis-poland-sp-z-o-o--junior-quality-analyst-wroclaw-testing-93a3e538) |
 | **Mercor** | Arabic CX Agent Tester - Remote \| Upto $18/hr 🆕 | Poland | 🏠 Remote | 16–18 USD/yr | 1d | [Apply](https://himalayas.app/companies/mercor/jobs/arabic-cx-agent-tester-remote-upto-18-hr?utm_source=api) |
 | **Edge One Solutions** | Junior Test Automation Engineer \| Branża Bankowa 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/edge-one-solutions-sp-z-o-o-junior-test-automation-engineer-branza-bankowa-warszawa-testing) |
 | **ProService Finteco** | Tester Manualny / Testerka Manualna 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/proservice-finteco-sp-z-o-o--tester-manualny-testerka-manualna-warszawa-testing) |
 | **Asseco Poland** | Młodszy Inżynier Środowisk Testowych – aplikacje mobilne (m./k./os/) 🆕 | Gdynia | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/asseco-poland-s-a--mlodszy-inzynier-srodowisk-testowych---aplikacje-mobilne-m-k-os--gdynia-testing) |
+| **SQUAD** | On site Junior/Middle General QA Engineer (AI track) 🆕 | Gdańsk | 🏢 Office | — | 3d | [Apply](https://justjoin.it/job-offer/squad-on-site-junior-middle-general-qa-engineer-ai-track--gdansk-testing) |
 | **Dignio** | QA Specialist 🆕 | Lublin | 🏢 Office | 6 500–10 000 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/dignio-qa-specialist-lublin-testing) |
 | **One Bayt** | Tester / Testerka oprogramowania 🆕 | Wrocław | 🔀 Hybrid | 8 400–10 920 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/one-bayt-sp-z-o-o--tester-testerka-oprogramowania-wroclaw-testing) |
 | **ASTEK Polska** | IT Automation Tester [he/she] (F/M) 🆕 | Warsaw | 🏠 Remote | 18 480–22 680 PLN/mo | 4d | [Apply](https://nofluffjobs.com/pl/job/it-automation-tester-he-she-f-m-astek-polska-remote) |
@@ -595,9 +614,23 @@ This is not legal advice.
 | **ASTEK Polska** | Junior Tester Manualny bankowość 🆕 | Łódź | 🔀 Hybrid | 9 450–11 550 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/astek-polska-junior-tester-manualny-bankowosc-lodz-lodzkie--testing-05ffc2dd) |
 | **IGE-XAO Polska** | Junior QA Engineer 🆕 | Kraków | 🔀 Hybrid | — | 5d | [Apply](https://www.pracuj.pl/praca/junior-qa-engineer-krakow-generala-bohdana-zielinskiego-22,oferta,1005250510) |
 | **MasterBorn** | Junior QA Specialist 🆕 | Wrocław | 🏠 Remote | 6 000–8 000 PLN/mo | 6d | [Apply](https://nofluffjobs.com/pl/job/junior-qa-specialist-masterborn-remote-7) |
+| **Spyrosoft** | Process Quality Engineer (Defense & Aerospace) 🆕 | Wrocław | 🔀 Hybrid | 7 000–13 000 PLN/mo | 6d | [Apply](https://nofluffjobs.com/pl/job/process-quality-engineer-defense-aerospace-spyrosoft-wroclaw) |
 | **AmRest** | IT Test Environment Cordinator 🆕 | Wrocław | 🔀 Hybrid | — | 6d | [Apply](https://www.pracuj.pl/praca/it-test-environment-cordinator-wroclaw,oferta,1005241950) |
 | **Edge One Solutions** | Tester manualny / Testerka manualna \| Branża bankowa | Warsaw | 🏢 Office | — | 9d | [Apply](https://www.pracuj.pl/praca/tester-manualny-testerka-manualna-branza-bankowa-warszawa,oferta,1005234699) |
+| **Pole To Win International** | LQA Game Tester (French) - Freelance Remote | Poland | 🏠 Remote | — | 10d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-french-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (European Spanish) - Freelance Remote | Poland | 🏠 Remote | — | 10d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-european-spanish-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (Italian) - Freelance Remote | Poland | 🏠 Remote | — | 11d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-italian-freelance-remote?utm_source=api) |
+| **TSMG** | Entry-Level Browser Tester | Poland | 🏠 Remote | — | 11d | [Apply](https://himalayas.app/companies/tsmg/jobs/entry-level-browser-tester-917583261?utm_source=api) |
 | **IGE-XAO Polska** | Automatic Tests Developer Junior | Kraków | 🔀 Hybrid | — | 12d | [Apply](https://www.pracuj.pl/praca/automatic-tests-developer-junior-krakow-generala-bohdana-zielinskiego-22,oferta,1005232957) |
+| **Pole To Win International** | LQA Game Tester (Simplified Chinese) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-simplified-chinese-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (Traditional Chinese) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-traditional-chinese-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (Arabic) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-arabic-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (Polish) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-polish-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (Ukrainian) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-ukrainian-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (German) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-german-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (Korean) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-korean-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (Czech) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-czech-freelance-remote?utm_source=api) |
+| **Pole To Win International** | LQA Game Tester (Dutch) - Freelance Remote | Poland | 🏠 Remote | — | 12d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-dutch-freelance-remote?utm_source=api) |
 | **Grupa Amica** | Specjalista / Specjalistka ds. Badań i Testów Sprzętów AGD | Wronki | 🏢 Office | — | 14d | [Apply](https://www.pracuj.pl/praca/specjalista-specjalistka-ds-badan-i-testow-sprzetow-agd-wronki-adama-mickiewicza-52,oferta,1005225565) |
 | **Lionbridge Poland** | Video Game Tester (FQA/Entry Level) | Warsaw | 🏢 Office | 31,40–32 PLN/h | 15d | [Apply](https://www.pracuj.pl/praca/video-game-tester-fqa-entry-level-warszawa-konstruktorska-13,oferta,1005224285) |
 | **Unisoft** | Młodszy Tester / Młodsza Testerka Manualna | Gdynia | 🏢 Office | — | 16d | [Apply](https://www.pracuj.pl/praca/mlodszy-tester-mlodsza-testerka-manualna-gdynia-kazimierza-pulaskiego-8,oferta,1005220867) |
@@ -613,7 +646,6 @@ This is not legal advice.
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
 | **DCG** | Junior Firmware Engineer 🆕 | Gdańsk | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/dcg-junior-firmware-engineer-gdansk-c) |
-| **Capgemini Polska** | Junior Business IT Consultant (Automotive, German) 🆕 | Wrocław, Poznań, Gdańsk | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/capgemini-polska-junior-business-it-consultant-automotive-german--wroclaw-analytics) |
 | **Next Technology Professionals** | Junior/Mid Embedded Firmware Engineer (Electronics) 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/next-technology-professionals-junior-mid-embedded-firmware-engineer-electronics--warszawa-c) |
 | **xBerry** | Robotics Engineer 🆕 | Wrocław | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/xberry-robotics-engineer-wroclaw-python) |
 | **EBS Sp.z.o.o** | Embedded C++ Developer | Warsaw | 🔀 Hybrid | — | 12d | [Apply](https://www.pracuj.pl/praca/embedded-c%2b%2b-developer-warszawa-bronislawa-czecha-59,oferta,1005233135) |
@@ -622,45 +654,39 @@ This is not legal advice.
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| **VM.PL** | Junior AI Automation Specialist 🆕 | Wrocław, Kalisz | 🔀 Hybrid | 6 500–9 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/vm-pl-junior-ai-automation-specialist-wroclaw-pm) |
 | **Next Technology Professionals** | ERP Application Support (m/f/d) 🆕 | Toruń | 🏢 Office | 5 000–15 000 zł / mies. (zal. od umowy) | 0d | [Apply](https://www.pracuj.pl/praca/erp-application-support-m-f-d-torun,oferta,1005254815) |
-| **Capgemini** | Junior Business IT Consultant (Manufacturing, German) 🆕 | Wrocław, Gdańsk, Poznań | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/capgemini-junior-business-it-consultant-manufacturing-german--wroclaw-analytics) |
-| **TERG** | Młodszy Specjalista Microsoft Dynamics 365 F&O (k/m) 🆕 | Warsaw, Złotów | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/terg-s-a--mlodszy-specjalista-microsoft-dynamics-365-f-o-k-m--warszawa-analytics) |
-| **Veeva Systems** | Associate Technical Consultant (Entry-Level) 🆕 | Warsaw, Wrocław, Kraków | 🏠 Remote | 10 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/veeva-systems-associate-technical-consultant-entry-level--warszawa-support) |
-| **KPMG** | Consultant / Junior Consultant - Ryzyko Kredytowe 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/kpmg-consultant-junior-consultant---ryzyko-kredytowe-warszawa-analytics) |
-| **Transition Technologies PSC** | Business Analyst 🆕 | Łódź, Poznań, Wrocław +3 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-business-analyst-lodz-analytics-0ac2ff5a) |
+| **Scalo** | Junior UX Researcher 🆕 | Warsaw | 🔀 Hybrid | 7 560–9 240 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/junior-ux-researcher-scalo-warszawa) |
 | **Citigroup** | Know Your Customer (KYC) Technology Business Analyst 🆕 | Warsaw | 🔀 Hybrid | 10 017–15 833 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/citigroup-know-your-customer-kyc-technology-business-analyst-warsaw-ux) |
 | **Neontri** | UX/UI Designer - Junior/Mid (K/M) 🆕 | Warsaw | 🔀 Hybrid | 10 920–16 800 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/neontri-ux-ui-designer---junior-mid-k-m--warszawa-ux) |
 | **Bank BPS** | Młodszy Menadżer Projektów IT / Młodsza Menadżerka Projektów IT 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/bank-bps-s-a--mlodszy-menadzer-projektow-it-mlodsza-menadzerka-projektow-it-warszawa-pm) |
 | **Valora Outcomes** | Product Owner (Junior/Regular) 🆕 | Gdańsk, Sopot, Gdynia | 🔀 Hybrid | 11 000–12 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/valora-outcomes-sp-z-o-o--product-owner-junior-regular--gdansk-pm) |
 | **Square One Resources** | Koordynatorka / Koordynator ds. Zarządzania Zmianą w projekcie IT 🆕 | Warsaw | 🔀 Hybrid | 5 880–6 720 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/koordynatorka-koordynator-ds-zarzadzania-zmiana-w-projekcie-it-square-one-resources-warsaw) |
-| **Antykwariat I Księgarnia Tezeusz** | Junior Business Analyst 🆕 | Kraków | 🏢 Office | 8 000–11 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/antykwariat-i-ksiegarnia-tezeusz-junior-business-analyst-krakow-analytics) |
+| **Finture** | Młodszy Analityk Biznesowy (k/m) 🆕 | Warsaw | 🔀 Hybrid | — | 1d | [Apply](https://nofluffjobs.com/pl/job/mlodszy-analityk-biznesowy-k-m-finture-warszawa) |
 | **YourITeams** | Junior IT Project Assistant 🆕 | Warsaw | 🔀 Hybrid | 13 440–18 480 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/youriteams-junior-it-project-assistant-warszawa-pm) |
-| **Andersen** | Junior Application Support Specialist (Salesforce SAP ERP) 🆕 | Warsaw, Praga, Kraków +2 | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/andersen-junior-application-support-specialist-salesforce-sap-erp--warszawa-support) |
 | **emagine Polska** | AML Analyst (asap) 🆕 | Warsaw, Łódź, Gdańsk +1 | 🏠 Remote | 11 760–14 112 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-aml-analyst-asap--warszawa-erp) |
-| **Infoplus Technologies** | CALYPSO CATT Business Analyst 🆕 | Warsaw, Gdańsk, Poznań +5 | 🏠 Remote | 18 900–21 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/infoplus-technologies-calypso-catt-business-analyst-warszawa-analytics) |
-| **ASTEK Polska** | System Analyst (K/M) 🆕 | Warsaw | 🏠 Remote | 10 500–12 500 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/astek-polska-system-analyst-k-m--warszawa-analytics) |
 | **BPX** | Młodszy Programista ERP (stack .net) 🆕 | Wrocław | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/bpx-s-a--mlodszy-programista-erp-stack-net--wroclaw-erp-b397eb92) |
+| **Flying Bisons** | Junior UX/UI Designer (AI-Native) 🆕 | Warsaw, Poznań, Kraków +4 | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/flying-bisons-junior-ux-ui-designer-ai-native--warszawa-ux) |
 | **Accenture** | SAP IAM Analyst / Consultant (She/He/They) 🆕 | Kraków, Wrocław, Łódź | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/accenture-sap-iam-analyst-consultant-she-he-they--krakow-erp-0188b2a3) |
-| **Capgemini Polska** | Junior Business IT Consultant (Public Services, German) 🆕 | Wrocław, Poznań, Gdańsk | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/capgemini-polska-junior-business-it-consultant-public-services-german--wroclaw-analytics) |
+| **Upvanta** | Junior/Mid Master Data Specialist (SAP) 🆕 | Wrocław | 🔀 Hybrid | 8 400–12 600 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/upvanta-sp-z-o-o--junior-mid-master-data-specialist-sap--wroclaw-erp) |
 | **Modivo Platform** | Młodszy projektant UX /UI (k/m) 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/modivo-platform-mlodszy-projektant-ux-ui-k-m--warszawa-ux) |
 | **Inter Cars** | Technik administrator systemów księgowych (K/M) 🆕 | Cząstków Mazowiecki | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/inter-cars-s-a--technik-administrator-systemow-ksiegowych-k-m--czastkow-mazowiecki-erp) |
 | **emagine Polska** | Junior Technical VMware Consultant - French Speaker 🆕 🇺🇦 | Abu Dhabi | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/emagine-polska-junior-technical-vmware-consultant---french-speaker-abu-dhabi-erp) |
 | **COIG** | Konsultantka/Konsultant systemu ERP w obszarze kadrowo-płacowym 🆕 | Katowice | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/coig-s-a--konsultantka-konsultant-systemu-erp-w-obszarze-kadrowo-placowym-katowice-erp) |
-| **Enxoo** | Junior Salesforce Consultant 🆕 | Warsaw | 🔀 Hybrid | 5 000–9 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/enxoo-junior-salesforce-consultant-warszawa-analytics-5c5ba615) |
 | **Enxoo** | Junior Salesforce Developer 🆕 | Warsaw | 🔀 Hybrid | 6 000–9 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/enxoo-junior-salesforce-developer-warszawa-java-898781f0) |
 | **COIG** | Młodszy Konsultant/ Konsultantka 🆕 | Katowice | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/coig-s-a--mlodszy-konsultant-konsultantka-katowice-erp) |
 | **Futuriti** | Junior Product Owner 🆕 | Kraków | 🏢 Office | 7 000–11 000 zł / mies. (zal. od umowy) | 2d | [Apply](https://www.pracuj.pl/praca/junior-product-owner-krakow-doktora-jozefa-babinskiego-69,oferta,1005248103) |
 | **Kodland** | Projektowanie/ilustracja/grafika 🆕 | Katowice, Białystok | 🏠 Remote | 3 500–4 200 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/kodland-projektowanie-ilustracja-grafika-katowice-ux-c1ebcb74) |
 | **emagine Polska** | Associate – IT GBCR Environment Support – 3 To 5 Years 🆕 🇺🇦 | Bengaluru | 🔀 Hybrid | — | 3d | [Apply](https://justjoin.it/job-offer/emagine-polska-associate---it-gbcr-environment-support---3-to-5-years-bengaluru-pm-ff1b8735) |
 | **SNI** | Integration Engineer (EDI / WMS) 🆕 | Warsaw | 🏠 Remote | 10 000–12 000 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/sni-integration-engineer-edi-wms--warszawa-erp-4b295265) |
-| **Asseco Data Systems** | Konsultant ds. wdrożeń (k/m/os.) 🆕 | Gdańsk, Szczecin, Rzeszów +2 | 🔀 Hybrid | — | 3d | [Apply](https://justjoin.it/job-offer/asseco-data-systems-konsultant-ds-wdrozen-k-m-os--gdansk-analytics) |
 | **AmRest** | IT Business Systems Specialist 🆕 | Wrocław | 🔀 Hybrid | — | 3d | [Apply](https://justjoin.it/job-offer/amrest-sp-z-o-o--it-business-systems-specialist-wroclaw-erp) |
+| **Awareson** | Power Platform Developer 🆕 | Warsaw | 🏠 Remote | 11 760–15 120 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/awareson-sp-z-o-o--power-platform-developer-warszawa-erp-b7e4d010) |
+| **Awareson** | Junior Power Platform Developer 🆕 | Warsaw | 🏠 Remote | 8 400–10 920 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/awareson-sp-z-o-o--junior-power-platform-developer-warszawa-erp-666b60b3) |
 | **NESC** | Junior SAP MM Consultant 🆕 | Poznań | 🏠 Remote | 14 000–15 000 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/nesc-junior-sap-mm-consultant-poznan-erp-1b534574) |
 | **TQLO** | Junior IT Project Specialist 🆕 | Warsaw | 🏢 Office | 7 560–10 080 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--junior-it-project-specialist-warszawa-pm-d2fc8a55) |
 | **emagine Polska** | SAP SuccessFactors (Compensation and Variable Pay) 🆕 🇺🇦 | Lisbon | 🔀 Hybrid | — | 4d | [Apply](https://justjoin.it/job-offer/emagine-polska-sap-successfactors-compensation-and-variable-pay--lisbon-erp) |
 | **Media Expert** | Młodszy Specjalista Microsoft Dynamics 365 F&O (k/m) 🆕 | Łódź, Bydgoszcz, Warsaw +2 | 🔀 Hybrid | — | 5d | [Apply](https://nofluffjobs.com/pl/job/mlodszy-specjalista-microsoft-dynamics-365-f-o-k-m-media-expert-lodz) |
 | **Develsoft** | Konsultant / Konsultantka ERP - Księgowość / Kadry i Płace | Rzeszów | 🏢 Office | — | 9d | [Apply](https://www.pracuj.pl/praca/konsultant-konsultantka-erp-ksiegowosc-kadry-i-place-rzeszow,oferta,1005236347) |
-| **Mindbox** | CALYPSO CATT Business Analyst | Warsaw | 🏢 Office | 14 000–23 000 zł netto (+ VAT) / mies. | 12d | [Apply](https://www.pracuj.pl/praca/calypso-catt-business-analyst-warszawa,oferta,1005231702) |
 | **Integral Solutions** | Middle UI/UX Designer | Warsaw | 🏢 Office | 64–74 zł netto (+ VAT) / godz. | 13d | [Apply](https://www.pracuj.pl/praca/middle-ui-ux-designer-warszawa-ksiedza-ignacego-jana-skorupki-5,oferta,1005229446) |
 | **Multicube** | Junior IT consultant with native Hebrew | Poland | 🏠 Remote | 5 000–16 000 zł / mies. (zal. od umowy) | 13d | [Apply](https://www.pracuj.pl/praca/junior-it-consultant-with-native-hebrew-warszawa-rakowiecka-41,oferta,1005229106) |
 | **Pw Autos** | Administrator systemu ERP | Solec Kujawski | 🏢 Office | 6 500–9 000 PLN/mo | 16d | [Apply](https://www.pracuj.pl/praca/administrator-systemu-erp-solec-kujawski-unii-europejskiej-2b,oferta,1005219710) |
