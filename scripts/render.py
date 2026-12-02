@@ -166,7 +166,7 @@ The list is collected automatically every day from company career pages and Poli
 
 **{total} open internships** · {in_pl} in Poland · {remote} remote · {ua} marked open to Ukrainians · + {juniors} [junior jobs](./JUNIOR.md) · updated {updated}
 
-🔎 **[Search and filter everything on the website](https://maybaah.github.io/Poland-Tech-Internships/)** (by city, mode, field, 🇺🇦)
+🔎 **[Search and filter everything on the website](https://maybaah.com/Poland-Tech-Internships/)** (by city, mode, field, 🇺🇦)
 
 🙏 Know a role that is missing? [Open an issue](../../issues/new/choose) or see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
