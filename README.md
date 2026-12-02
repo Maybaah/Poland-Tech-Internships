@@ -6,7 +6,7 @@ Tech internships, traineeships and student jobs (software, AI/ML, data, DevOps, 
 Built for students living in Poland, including Ukrainians, who need roles they can take legally without relocating.
 The list is collected automatically every day from company career pages and Polish job boards.
 
-**71 open roles** · 70 in Poland · 10 remote · 1 marked open to Ukrainians · updated 2026-12-02 09:50 UTC
+**71 open roles** · 70 in Poland · 10 remote · 1 marked open to Ukrainians · updated 2026-12-02 09:54 UTC
 
 🙏 Know a role that is missing? [Open an issue](../../issues/new/choose) or see [CONTRIBUTING.md](./CONTRIBUTING.md).
 

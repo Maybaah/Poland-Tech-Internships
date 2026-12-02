@@ -103,8 +103,7 @@ def write_readme(root, listings, now):
         out.append("| --- | --- | --- | --- | --- | --- | --- |")
         out.extend(row(x, now) for x in items)
     out.append(TEMPLATE_FOOT)
-    (root / "README.md").write_text("\n".join(out) + "\n", encoding="utf8", newline="
-")
+    (root / "README.md").write_text("\n".join(out) + "\n", encoding="utf8", newline="\n")
 
 
 TEMPLATE_HEAD = """# 🇵🇱 Poland Tech Internships
