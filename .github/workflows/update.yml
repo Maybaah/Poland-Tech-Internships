@@ -21,7 +21,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
 
@@ -41,5 +41,6 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update listings $(date -u +'%Y-%m-%d %H:%M')"
+            git pull --rebase -X theirs origin main
             git push
           fi

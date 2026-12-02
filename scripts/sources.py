@@ -146,7 +146,7 @@ def workday(c):
         offset = 0
         while offset < 200:
             d = http_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
-                          retries=2)
+                          retries=4)
             posts = d.get("jobPostings") or []
             for p in posts:
                 path = p.get("externalPath")
