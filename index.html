@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Poland Tech Internships &amp; Junior Jobs</title>
+<title>Tech Jobs &amp; Internships from Poland</title>
 <meta name="description" content="Tech internships and junior jobs you can do from Poland: on-site, hybrid or remote. Updated twice a day.">
 <style>
   :root {
@@ -46,13 +46,15 @@
   .tag.new { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
   .side { grid-row: 1 / span 2; grid-column: 2; text-align: right; font-size: 13px; color: var(--muted); white-space: nowrap; }
   .side b { display: block; color: var(--fg); font-weight: 500; }
+  .more { margin: 16px auto; display: block; font: inherit; color: var(--accent); background: var(--accent-soft);
+    border: 0; border-radius: 8px; padding: 8px 16px; cursor: pointer; }
   .empty { padding: 40px 0; color: var(--muted); text-align: center; }
   @media (max-width: 640px) { li { grid-template-columns: 1fr; } .side { grid-row: auto; grid-column: 1; text-align: left; } }
 </style>
 </head>
 <body>
 <header>
-  <h1>Tech internships &amp; junior jobs <span>from Poland</span></h1>
+  <h1>Tech internships &amp; jobs <span>from Poland</span></h1>
   <p>Software, AI/ML, data, DevOps, security, QA and embedded roles you can take while living in Poland: on-site or hybrid in Polish cities, or remote across the EU. Collected twice a day from company career pages and Polish job boards.</p>
   <div class="meta" id="meta">Loading…</div>
 </header>
@@ -61,6 +63,8 @@
   <div class="seg" id="level" role="group" aria-label="Level">
     <button data-v="intern" aria-pressed="true">Internships</button>
     <button data-v="junior" aria-pressed="false">Junior</button>
+    <button data-v="mid" aria-pressed="false">Mid</button>
+    <button data-v="senior" aria-pressed="false">Senior</button>
     <button data-v="" aria-pressed="false">All</button>
   </div>
   <select id="cat" aria-label="Category">
@@ -70,6 +74,7 @@
     <option value="ops">DevOps, Cloud &amp; Security</option>
     <option value="qa">QA &amp; Testing</option>
     <option value="hw">Embedded &amp; Hardware</option>
+    <option value="it">IT, ERP &amp; Product</option>
   </select>
   <select id="mode" aria-label="Work mode">
     <option value="">Any mode</option>
@@ -88,7 +93,10 @@
 const CITIES = ["Warsaw|Warszawa", "Kraków|Krakow|Cracow", "Wrocław|Wroclaw", "Gdańsk|Gdansk|Gdynia|Sopot|Tricity|Trójmiasto",
   "Poznań|Poznan", "Łódź|Lodz", "Katowice|Gliwice", "Lublin", "Szczecin", "Bydgoszcz|Toruń|Torun", "Rzeszów|Rzeszow", "Białystok|Bialystok"];
 const MODES = { remote: "Remote", hybrid: "Hybrid", office: "Office" };
-const CATS = { swe: "Software", ai: "AI / Data", ops: "DevOps / Security", qa: "QA", hw: "Embedded" };
+const CATS = { swe: "Software", ai: "AI / Data", ops: "DevOps / Security", qa: "QA", hw: "Embedded", it: "IT / ERP / Product" };
+const LEVELS = { intern: "Intern", junior: "Junior", mid: "Mid", senior: "Senior" };
+const PAGE = 300;
+let shown = PAGE;
 const $ = id => document.getElementById(id);
 let data = [], level = "intern";
 
@@ -105,7 +113,8 @@ function ago(ts) {
 }
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 
-function render() {
+function render(keep) {
+  if (!keep) shown = PAGE;
   const q = $("q").value.trim().toLowerCase();
   const cat = $("cat").value, mode = $("mode").value, city = $("city").value, ua = $("ua").checked;
   const rows = data.filter(x => (!level || (x.level || "intern") === level) && (!cat || x.category === cat)
@@ -116,7 +125,7 @@ function render() {
   list.replaceChildren();
   if (!rows.length) { list.append(el("li", "empty", "Nothing matches these filters.")); return; }
   const now = Date.now() / 1000;
-  for (const x of rows.slice(0, 600)) {
+  for (const x of rows.slice(0, shown)) {
     const li = el("li");
     const head = el("div");
     const a = el("a", "role", x.title);
@@ -125,12 +134,17 @@ function render() {
     const tags = el("div", "tags");
     if (now - (x.posted || 0) < 7 * 86400) tags.append(el("span", "tag new", "New"));
     tags.append(el("span", "tag", CATS[x.category] || x.category), el("span", "tag", MODES[x.mode]));
-    if ((x.level || "intern") === "junior" && !level) tags.append(el("span", "tag", "Junior"));
+    if (!level) tags.append(el("span", "tag", LEVELS[x.level || "intern"]));
     if (x.ua) tags.append(el("span", "tag", "🇺🇦 Open to Ukrainians"));
     const side = el("div", "side");
     side.append(el("b", "", x._city), document.createTextNode([x.salary, ago(x.posted)].filter(Boolean).join(" · ")));
     li.append(head, side, tags);
     list.append(li);
+  }
+  if (rows.length > shown) {
+    const more = el("button", "more", `Show more (${rows.length - shown} left)`);
+    more.onclick = () => { shown += PAGE; render(true); };
+    list.append(more);
   }
 }
 
@@ -142,9 +156,10 @@ fetch("data/listings.json").then(r => r.json()).then(all => {
   }
   const cities = [...new Set(data.map(x => x._city))].sort((a, b) => a.localeCompare(b));
   for (const c of cities) $("city").append(new Option(c, c));
-  const interns = data.filter(x => (x.level || "intern") === "intern").length;
+  const n = l => data.filter(x => (x.level || "intern") === l).length;
+  const remote = data.filter(x => x.mode === "remote").length;
   $("meta").innerHTML = "";
-  $("meta").append(`${interns} internships · ${data.length - interns} junior jobs · `);
+  $("meta").append(`${n("intern")} internships · ${n("junior")} junior · ${n("mid") + n("senior")} mid/senior · ${remote} remote · `);
   const gh = el("a", "", "GitHub list & sources"); gh.href = "https://github.com/Maybaah/Poland-Tech-Internships";
   $("meta").append(gh);
   render();
@@ -156,7 +171,7 @@ $("level").addEventListener("click", e => {
   for (const x of $("level").children) x.setAttribute("aria-pressed", x === b);
   render();
 });
-for (const id of ["q", "cat", "mode", "city", "ua"]) $(id).addEventListener("input", render);
+for (const id of ["q", "cat", "mode", "city", "ua"]) $(id).addEventListener("input", () => render());
 </script>
 </body>
 </html>
