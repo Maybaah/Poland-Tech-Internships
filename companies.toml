@@ -337,13 +337,6 @@ slug = "mastercard"
 site = "CorporateCareers"
 
 [[company]]
-name = "Akamai"
-ats = "workday"
-host = "akamai.wd1.myworkdayjobs.com"
-slug = "akamai"
-site = "akamai_careers"
-
-[[company]]
 name = "State Street"
 ats = "workday"
 host = "statestreet.wd1.myworkdayjobs.com"
