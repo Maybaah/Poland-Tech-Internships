@@ -76,7 +76,7 @@ def classify_location(locations, workplace=None):
 
 CATEGORIES = [
     ("ai", re.compile(
-        r"machine learning|\bml\b|\bai\b|genai|artificial intelligence|\bllm|\bnlp\b|computer vision|deep learning|data|analytics"
+        r"machine learning|\bml\b|\bai\b|genai|artificial intelligence|\bllm|\bnlp\b|computer vision|deep learning|data|analytics|analityk|analiz"
         r"|\bbi\b|scientist|research|quant|algorithm|python developer.*data", re.I)),
     ("ops", re.compile(
         r"devops|\bsre\b|cloud|platform|infrastructure|security|cyber|\bsoc\b|pentest|network|linux|kubernetes|aws|azure|gcp"
@@ -97,3 +97,26 @@ def categorize(title, hint=""):
         if rx.search(title):
             return key
     return CATEGORY_HINTS.get(hint, "swe")
+
+
+LEGAL_SUFFIX = re.compile(
+    r"[,\s]\s*(?:sp\.? ?z ?o\.? ?o\.?|spółka z ograniczoną odpowiedzialnością|sp\. k\.|s\.a\.|sa|gmbh|ltd\.?|inc\.?|llc)\s*$", re.I)
+
+
+def clean_company(name):
+    name = " ".join(name.split())
+    for _ in range(2):
+        name = LEGAL_SUFFIX.sub("", name).strip(" ,")
+    if name.isupper() and len(name) > 5:
+        name = name.title()
+    return name
+
+
+def company_tokens(name):
+    stop = {"polska", "poland", "group", "services", "service", "delivery", "systems", "solutions", "the", "and",
+            "it", "technologies", "sp", "z", "o", "spółek", "grupa"}
+    return {t for t in re.findall(r"[a-ząćęłńóśźż0-9]+", name.lower()) if len(t) > 2 and t not in stop}
+
+
+def title_key(title):
+    return re.sub(r"[^a-ząćęłńóśźż0-9]+", " ", title.lower()).strip()

@@ -34,7 +34,7 @@ def accept(j):
     scope, mode = loc
     return {
         "id": listing_id(j),
-        "company": j["company"],
+        "company": filters.clean_company(j["company"]),
         "title": j["title"],
         "url": j["url"],
         "locations": j["locations"],
@@ -62,7 +62,8 @@ def run_source(name, fn):
 def collect():
     companies = tomllib.loads((ROOT / "companies.toml").read_text(encoding="utf8"))["company"]
     tasks = [(f"{c['ats']}:{c['slug']}", lambda c=c: sources.ATS[c["ats"]](c)) for c in companies if c["ats"] != "workday"]
-    tasks += [("justjoin.it", sources.justjoin), ("nofluffjobs", sources.nofluffjobs), ("github", sources.github_lists)]
+    tasks += [("justjoin.it", sources.justjoin), ("nofluffjobs", sources.nofluffjobs), ("pracuj.pl", sources.pracuj),
+              ("github", sources.github_lists)]
     workday = [(f"workday:{c['slug']}", lambda c=c: sources.workday(c)) for c in companies if c["ats"] == "workday"]
 
     def workday_serial():
@@ -88,7 +89,7 @@ def main():
     results = collect()
 
     fresh = {}
-    seen_roles = set()
+    seen_roles = defaultdict(list)
     ok_sources = set()
     ordered = sorted(results.items(), key=lambda kv: kv[0].startswith("github"))
     for name, (jobs, err) in ordered:
@@ -98,10 +99,11 @@ def main():
             item = accept(j)
             if not item:
                 continue
-            role = (item["company"].lower(), item["title"].lower())
-            if item["id"] in fresh or role in seen_roles:
+            key = filters.title_key(item["title"])
+            tokens = filters.company_tokens(item["company"])
+            if item["id"] in fresh or any(tokens & t for t in seen_roles[key]):
                 continue
-            seen_roles.add(role)
+            seen_roles[key].append(tokens)
             item["origin"] = name
             fresh[item["id"]] = item
 

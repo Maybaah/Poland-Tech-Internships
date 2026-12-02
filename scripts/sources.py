@@ -226,6 +226,40 @@ def nofluffjobs():
         page += 1
 
 
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
+NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
+PRACUJ_MODES = {"Praca zdalna": "remote", "Praca hybrydowa": "hybrid", "Praca stacjonarna": "office", "Praca mobilna": "office"}
+
+
+def pracuj():
+    for page in range(1, 11):
+        req = urllib.request.Request(f"https://it.pracuj.pl/praca?et=1&pn={page}", headers={"User-Agent": BROWSER_UA})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            html = r.read().decode("utf8")
+        data = json.loads(NEXT_DATA.search(html).group(1))
+        offers = None
+        for q in data["props"]["pageProps"]["dehydratedState"]["queries"]:
+            d = q["state"]["data"]
+            if isinstance(d, dict) and "groupedOffers" in d:
+                offers = d["groupedOffers"]
+        if not offers:
+            break
+        for g in offers:
+            modes = [PRACUJ_MODES.get(m) for m in g.get("workModes") or []]
+            wp = "hybrid" if "hybrid" in modes else "remote" if modes == ["remote"] else \
+                "remote" if "remote" in modes and "office" not in modes else modes[0] if modes else None
+            subs = g.get("offers") or []
+            if not subs:
+                continue
+            locs = ["Poland" if o.get("isWholePoland") else f"{o.get('displayWorkplace', '')}, Poland" for o in subs]
+            yield job("pracuj.pl", g["companyName"], g["jobTitle"], subs[0]["offerAbsoluteUri"], locs, workplace=wp,
+                      posted=iso_ts(g.get("initialPublicated")), salary=g.get("salaryDisplayText") or None,
+                      hint=" ".join(g.get("technologies") or []), intern_hint=True)
+        if len(offers) < 50:
+            break
+        time.sleep(1)
+
+
 GITHUB_LISTS = [
     ("SimplifyJobs", "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"),
     ("vanshb03", "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json"),

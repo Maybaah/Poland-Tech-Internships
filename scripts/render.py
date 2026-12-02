@@ -43,16 +43,28 @@ def place(item):
     pl = []
     for loc in item["locations"]:
         if filters.PL.search(loc):
-            city = re.split(r",| - |\(", loc)[0].strip()
+            ashby_style = re.match(r"PL-([^-]+)", loc)
+            city = ashby_style.group(1) if ashby_style else re.split(r",| - |\(", loc)[0].strip()
             city = CITY_ALIASES.get(city.lower(), city)
-            if not filters.PL.search(city) or city.lower().startswith(("poland", "polska", "pl")):
+            if not city or re.match(r"(poland|polska|pl|remote)\b", city, re.I):
                 city = "Poland"
             if city and city not in pl:
                 pl.append(city)
+    if len(pl) > 1 and "Poland" in pl:
+        pl.remove("Poland")
     if not pl:
         return "Poland"
     shown = ", ".join(pl[:3])
     return shown + (f" +{len(pl) - 3}" if len(pl) > 3 else "")
+
+
+def pay(text):
+    if not text:
+        return "—"
+    text = re.sub(r"\s+", " ", text)
+    text = re.sub(r"zł brutto / (?:mies\.|mc)", "PLN/mo", text).replace("zł brutto / godz.", "PLN/h")
+    text = re.sub(r"^([\d ,]+)–\1 ", r"\1 ", text)
+    return text if "/" in text else f"{text}/mo"
 
 
 def row(item, now):
@@ -63,7 +75,7 @@ def row(item, now):
         flags += " 🌍"
     return (
         f"| **{esc(item['company'])}** | {esc(item['title'])}{flags} | {esc(place(item))} | {MODE[item['mode']]} "
-        f"| {esc(item.get('salary') or '—')} | {age(item.get('posted'), now)} | [Apply]({item['url']}) |"
+        f"| {esc(pay(item.get('salary')))} | {age(item.get('posted'), now)} | [Apply]({item['url']}) |"
     )
 
 
@@ -87,7 +99,7 @@ def write_readme(root, listings, now):
         if not items:
             out.append("_Nothing open right now. The list refreshes every day._\n")
             continue
-        out.append("| Company | Role | Location | Mode | Pay / month | Age | Link |")
+        out.append("| Company | Role | Location | Mode | Pay | Age | Link |")
         out.append("| --- | --- | --- | --- | --- | --- | --- |")
         out.extend(row(x, now) for x in items)
     out.append(TEMPLATE_FOOT)
@@ -114,7 +126,7 @@ LEGEND = """## Legend
 - 🏢 Office · 🔀 Hybrid · 🏠 Remote
 - 🇺🇦 The employer marked the offer as open to candidates from Ukraine (JustJoin.it / NoFluffJobs flag)
 - 🌍 Remote across the EU/EMEA, not tied to a Polish office: check that the company can hire someone who lives in Poland
-- **Pay / month** is shown only when the posting lists it (gross PLN)
+- **Pay** is shown only when the posting lists it (gross)
 - **Age** = days since the role was posted or first seen
 
 <details>
