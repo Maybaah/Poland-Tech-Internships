@@ -1,0 +1,18 @@
+name: Track a company
+description: Suggest a company with an office in Poland (or remote EU internships) to scan every day
+title: "Track company: <company>"
+labels: ["new company"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: careers
+    attributes:
+      label: Careers page link
+      description: A Greenhouse, Lever, Ashby, SmartRecruiters, Workable or Workday link is best
+    validations:
+      required: true

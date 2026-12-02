@@ -1,0 +1,54 @@
+name: New internship
+description: Add an internship that is missing from the list
+title: "New internship: <company> - <role>"
+labels: ["new internship"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Role title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the posting
+    validations:
+      required: true
+  - type: input
+    id: locations
+    attributes:
+      label: Location(s)
+      description: City in Poland, or "Remote, Poland" / "Remote, Europe"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Work mode
+      options: ["Office", "Hybrid", "Remote"]
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: ["Software Engineering", "AI, ML & Data", "DevOps, Cloud & Security", "QA & Testing", "Embedded & Hardware"]
+    validations:
+      required: true
+  - type: dropdown
+    id: ua
+    attributes:
+      label: Does the posting say candidates from Ukraine are welcome?
+      options: ["Not stated", "Yes"]
+  - type: input
+    id: salary
+    attributes:
+      label: Pay (optional)
+      placeholder: "6 000 PLN/mo"
