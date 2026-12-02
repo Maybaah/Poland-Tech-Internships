@@ -72,6 +72,8 @@ def pay(text):
 
 def row(item, now):
     flags = ""
+    if now - (item.get("posted") or 0) < 7 * 86400:
+        flags += " 🆕"
     if item.get("ua"):
         flags += " 🇺🇦"
     if item["scope"] == "eu":
@@ -175,6 +177,7 @@ LEGEND = """## Legend
 - 🇺🇦 The employer marked the offer as open to candidates from Ukraine (JustJoin.it / NoFluffJobs flag)
 - 🌍 Remote across the EU/EMEA, not tied to a Polish office: check that the company can hire someone who lives in Poland
 - **Pay** is shown only when the posting lists it (gross)
+- 🆕 Posted in the last 7 days
 - **Age** = days since the role was posted or first seen
 
 <details>
@@ -207,7 +210,8 @@ TEMPLATE_FOOT = """
   (the full list is in [companies.toml](./companies.toml); add a company there to start tracking it)
 - [JustJoin.it](https://justjoin.it), [NoFluffJobs](https://nofluffjobs.com) and [it.pracuj.pl](https://it.pracuj.pl)
   intern, trainee and junior offers
-- Roles in Poland or remote-EU from [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships) and
+- Roles in Poland or remote-EU from other open lists: [Emjumaev](https://github.com/Emjumaev/FAANG-2027-Internships-Tracker-Europe),
+  [jordan-belfort-ai](https://github.com/jordan-belfort-ai/European-Tech-Internships-2027), [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships) and
   [vanshb03](https://github.com/vanshb03/Summer2027-Internships) lists
 - Community submissions in [data/manual.json](./data/manual.json)
 
