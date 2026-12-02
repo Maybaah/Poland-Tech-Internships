@@ -6,7 +6,7 @@ Tech internships, traineeships and student jobs (software, AI/ML, data, DevOps, 
 Built for students living in Poland, including Ukrainians, who need roles they can take legally without relocating.
 The list is collected automatically every day from company career pages and Polish job boards.
 
-**80 open roles** · 79 in Poland · 10 remote · 1 marked open to Ukrainians · updated 2026-12-02 10:02 UTC
+**82 open roles** · 81 in Poland · 10 remote · 1 marked open to Ukrainians · updated 2026-12-02 10:08 UTC
 
 🙏 Know a role that is missing? [Open an issue](../../issues/new/choose) or see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
@@ -14,10 +14,10 @@ The list is collected automatically every day from company career pages and Poli
 
 ### Browse by category
 
-💻 **[Software Engineering](#software-engineering)** (30)  
+💻 **[Software Engineering](#software-engineering)** (31)  
 🤖 **[AI, ML & Data](#ai-ml--data)** (28)  
 🛡️ **[DevOps, Cloud & Security](#devops-cloud--security)** (16)  
-🧪 **[QA & Testing](#qa--testing)** (6)  
+🧪 **[QA & Testing](#qa--testing)** (7)  
 🔧 **[Embedded & Hardware](#embedded--hardware)** (0)  
 
 ## Legend
@@ -53,8 +53,9 @@ This is not legal advice.
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Solaris Bus & Coach** | Stażysta / Stażystka w dziale Bus IT Systems | Poznań | 🏢 Office | — | 0d | [Apply](https://www.pracuj.pl/praca/stazysta-stazystka-w-dziale-bus-it-systems-bolechowo-osiedle-pow-poznanski-obornicka-46,oferta,1005253636) |
 | **Ericsson** | LTE Developer - 1 year internship | Łódź | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/ericsson-lte-developer---1-year-internship-lodz-c) |
-| **Motorola Solutions** | Intern Software Developer (Salesforce) | Kraków | 🏢 Office | — | 0d | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887) |
+| **Motorola Solutions** | Intern Software Developer (Salesforce) | Kraków | 🏢 Office | — | 1d | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887) |
 | **Transition Technologies PSC** | Java Intern – PLM | Łódź, Białystok, Kielce | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-java-intern---plm-lodz-java) |
 | **Innowise** | Trainee Python developer (with German) | Warsaw | 🏢 Office | — | 1d | [Apply](https://nofluffjobs.com/pl/job/trainee-python-developer-with-german-innowise-warsaw-1) |
 | **Accenture** | SAP SD Internship Program (She/He/They) | Warsaw, Kraków, Katowice +1 | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/accenture-sap-sd-internship-program-she-he-they--warszawa-erp) |
@@ -75,7 +76,7 @@ This is not legal advice.
 | **GGS IT Consulting** | Software Engineer Intern | Kraków | 🏢 Office | 31,40–35 PLN/h | 19d | [Apply](https://www.pracuj.pl/praca/software-engineer-intern-krakow-cystersow-13a,oferta,1005217405) |
 | **GGS IT Consulting** | SQL Intern | Kraków | 🏢 Office | 31,40–35 PLN/h | 19d | [Apply](https://www.pracuj.pl/praca/sql-intern-krakow-cystersow-13,oferta,1005217402) |
 | **Uniwersalne IT i Elektronika Marcin Ziółkowski** | Stażysta / Stażystka IT | Warsaw | 🏠 Remote | — | 20d | [Apply](https://www.pracuj.pl/praca/stazysta-stazystka-it-warszawa,oferta,1005214353) |
-| **Motorola Solutions** | Intern Software Developer (JavaScript & React) | Kraków | 🏢 Office | — | 21d | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--JavaScript---React-_R70490) |
+| **Motorola Solutions** | Intern Software Developer (JavaScript & React) | Kraków | 🏢 Office | — | 22d | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--JavaScript---React-_R70490) |
 | **Transition Technologies Psc S.A** | Java/Python PLM - Internship Program | Łódź | 🏢 Office | — | 26d | [Apply](https://www.pracuj.pl/praca/java-python-plm-internship-program-lodz,oferta,1005203908) |
 | **PPG** | Automation Engineering Intern | Wrocław | 🔀 Hybrid | — | 26d | [Apply](https://www.pracuj.pl/praca/automation-engineering-intern-wroclaw-curie-sklodowskiej-12,oferta,1005203365) |
 | **Intel** | Middleware Software Engineering Intern | Gdańsk | 🏢 Office | — | 29d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Middleware-Software-Engineering-Intern_JR0288213) |
@@ -91,7 +92,7 @@ This is not legal advice.
 | **Simplicity** | Staż Analityk/czka Biznesowy/a | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/simplicity-sp-z-o-o--staz-analityk-czka-biznesowy-a-warszawa-analytics) |
 | **Simplicity** | Business Analyst Intern | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/simplicity-sp-z-o-o--business-analyst-intern-warszawa-analytics) |
 | **Arla** | IT Graduate Programme 2027 - Gdansk | Gdańsk | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/arla-it-graduate-programme-2027---gdansk-gdansk-ai) |
-| **Nordea** | Student in Technology Resource Management | Gdynia, Gdańsk | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/nordea-student-in-technology-resource-management-gdynia-analytics) |
+| **Nordea** | Student in Technology Resource Management | Gdynia, Gdańsk | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/nordea-student-in-technology-resource-management-gdynia-analytics) |
 | **Polpharma** | Intern (Young Talents program AI NextGen) | Warsaw | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/polpharma-intern-young-talents-program-ai-nextgen--warszawa-ai) |
 | **KMD Poland** | Student Worker - AI Tools Administration & Governance Support | Warsaw | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/kmd-poland-student-worker---ai-tools-administration-governance-support-warszawa-admin) |
 | **HSBC Service Delivery** | HSBC 2027 Technology Graduate Programmes | Kraków | 🔀 Hybrid | 11 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/hsbc-service-delivery-hsbc-2027-technology-graduate-programmes-krakow-data) |
@@ -147,6 +148,7 @@ This is not legal advice.
 | **EPAM Systems** | Automated Testing in JavaScript Trainee | Gdańsk | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/epam-systems-automated-testing-in-javascript-trainee-gdansk-testing-3fb7ddd0) |
 | **Hitachi Energy Services** | Internship - Testing & Automation | Kraków | 🔀 Hybrid | — | 15d | [Apply](https://www.pracuj.pl/praca/internship-testing-automation-krakow-pawia-7,oferta,1005223577) |
 | **Signal Group** | Youth Development Program - Tester/ka oprogramowania (staż/praktyki) (m/k/d) | Poznań | 🏢 Office | — | 26d | [Apply](https://www.pracuj.pl/praca/youth-development-program-tester-ka-oprogramowania-staz-praktyki-m-k-d-poznan-28-czerwca-1956-r-406,oferta,1005203064) |
+| **Intel** | Intern Software QA Test Engineer | Gdańsk | 🏢 Office | — | 29d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Intern-Software-QA-Test-Engineer_JR0288220) |
 | **ING Hubs Poland** | Staż z Lwem w obszarze QA | Warsaw | 🏢 Office | — | 30d | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/PB_Cen_Warszawa-ul-Puawska-2/Sta-z-Lwem-w-obszarze-QA_PB_KK_0251567) |
 
 ## 🔧 Embedded & Hardware
