@@ -11,7 +11,11 @@ SECTIONS = [
     ("ops", "🛡️", "DevOps, Cloud & Security"),
     ("qa", "🧪", "QA & Testing"),
     ("hw", "🔧", "Embedded & Hardware"),
+    ("it", "📋", "IT, ERP & Product"),
 ]
+LEVELS = {"intern": "Intern", "junior": "Junior", "mid": "Mid", "senior": "Senior"}
+SITE = "https://maybaah.com/Poland-Tech-Internships/"
+REMOTE_CAP = 250
 CITY_ALIASES = {
     "warszawa": "Warsaw", "kraków": "Kraków", "krakow": "Kraków", "cracow": "Kraków", "wroclaw": "Wrocław",
     "gdansk": "Gdańsk", "poznan": "Poznań", "lodz": "Łódź", "łódź": "Łódź", "rzeszow": "Rzeszów", "bialystok": "Białystok",
@@ -70,7 +74,7 @@ def pay(text):
     return text if "/" in text else f"{text}/mo"
 
 
-def row(item, now):
+def row(item, now, show_level=False):
     flags = ""
     if now - (item.get("posted") or 0) < 7 * 86400:
         flags += " 🆕"
@@ -78,6 +82,8 @@ def row(item, now):
         flags += " 🇺🇦"
     if item["scope"] == "eu":
         flags += " 🌍"
+    if show_level:
+        flags += f" `{LEVELS.get(item.get('level'), 'Mid')}`"
     return (
         f"| **{esc(item['company'])}** | {esc(item['title'])}{flags} | {esc(place(item))} | {MODE[item['mode']]} "
         f"| {esc(pay(item.get('salary')))} | {age(item.get('posted'), now)} | [Apply]({item['url']}) |"
@@ -93,7 +99,7 @@ def stats(items):
     }
 
 
-def tables(items, now, page=""):
+def tables(items, now, page="", cap=None, show_level=False):
     groups = {key: [x for x in items if x["category"] == key] for key, _, _ in SECTIONS}
     toc = [f"{icon} **[{title}]({page}#{anchor(icon + ' ' + title)})** ({len(groups[key])})  " for key, icon, title in SECTIONS]
     body = []
@@ -104,39 +110,65 @@ def tables(items, now, page=""):
             continue
         body.append("| Company | Role | Location | Mode | Pay | Age | Link |")
         body.append("| --- | --- | --- | --- | --- | --- | --- |")
-        body.extend(row(x, now) for x in groups[key])
+        body.extend(row(x, now, show_level) for x in groups[key][:cap])
+        if cap and len(groups[key]) > cap:
+            body.append(f"\n_Showing the newest {cap} of {len(groups[key])}. See all of them on the [website]({SITE})._\n")
     return toc, body
+
+
+def write_page(root, name, head, items, now, cap=None, show_level=False):
+    toc, body = tables(items, now, cap=cap, show_level=show_level)
+    out = [head, "### Browse by category\n", *toc, "", LEGEND, *body, TEMPLATE_FOOT]
+    (root / name).write_text("\n".join(out) + "\n", encoding="utf8", newline="\n")
 
 
 def write_readme(root, listings, now):
     active = [x for x in listings if x.get("active")]
     interns = [x for x in active if x.get("level", "intern") == "intern"]
     juniors = [x for x in active if x.get("level") == "junior"]
+    remote = [x for x in active if x["mode"] == "remote"]
+    experienced = sum(1 for x in active if x.get("level") in ("mid", "senior"))
     updated = datetime.fromtimestamp(now, timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    counts = {"juniors": len(juniors), "remote_all": len(remote), "experienced": experienced, "all": len(active)}
 
     toc, body = tables(interns, now)
-    jtoc, jbody = tables(juniors, now, "./JUNIOR.md")
-    out = [TEMPLATE_HEAD.format(updated=updated, juniors=len(juniors), **stats(interns))]
+    jtoc, _ = tables(juniors, now, "./JUNIOR.md")
+    out = [TEMPLATE_HEAD.format(updated=updated, **counts, **stats(interns))]
     out.append("### Browse by category\n")
     out.extend(toc)
-    out.append(f"\n💼 **[Junior & entry-level jobs](./JUNIOR.md)** ({len(juniors)}): first full-time roles, no student status needed\n")
+    out.append(MORE.format(**counts))
     out.append(LEGEND)
     out.extend(body)
-    out.append(JUNIOR_TEASER.format(juniors=len(juniors)))
+    out.append(JUNIOR_TEASER.format(**counts))
     out.extend(jtoc)
     out.append(TEMPLATE_FOOT)
     (root / "README.md").write_text("\n".join(out) + "\n", encoding="utf8", newline="\n")
 
-    toc, body = tables(juniors, now)
-    out = [JUNIOR_HEAD.format(updated=updated, **stats(juniors))]
-    out.append("### Browse by category\n")
-    out.extend(toc)
-    out.append("")
-    out.append(LEGEND)
-    out.extend(body)
-    out.append(TEMPLATE_FOOT)
-    (root / "JUNIOR.md").write_text("\n".join(out) + "\n", encoding="utf8", newline="\n")
+    write_page(root, "JUNIOR.md", JUNIOR_HEAD.format(updated=updated, **stats(juniors)), juniors, now)
+    write_page(root, "REMOTE.md", REMOTE_HEAD.format(updated=updated, cap=REMOTE_CAP, **stats(remote)), remote, now,
+               cap=REMOTE_CAP, show_level=True)
 
+
+MORE = """
+**More than internships:**
+💼 **[Junior & entry-level jobs](./JUNIOR.md)** ({juniors}) ·
+🏠 **[Remote jobs, all levels](./REMOTE.md)** ({remote_all}) ·
+🔎 **[All {all} jobs incl. {experienced} mid/senior on the website](https://maybaah.com/Poland-Tech-Internships/)**
+"""
+
+REMOTE_HEAD = """# 🏠 Remote Tech Jobs You Can Do From Poland
+
+Fully remote tech jobs of every level (intern to senior) that accept people living in Poland: Polish companies hiring
+remotely, plus international companies hiring across Poland, the EU/EMEA or worldwide. Collected twice a day from
+JustJoin.it, NoFluffJobs, pracuj.pl, Himalayas, Jobicy, Remotive, Remote OK, Working Nomads and company career pages.
+
+**{total} remote roles** · {in_pl} with a Polish entity or Polish location · {ua} marked open to Ukrainians · updated {updated}
+
+Each section shows the newest {cap}. Filter all of them by level, field and pay on the
+**[website](https://maybaah.com/Poland-Tech-Internships/)**. Internships: [README](./README.md) · Junior: [JUNIOR.md](./JUNIOR.md)
+
+---
+"""
 
 JUNIOR_TEASER = """
 ## 💼 Junior & Entry-Level Jobs
@@ -164,7 +196,7 @@ Tech internships, traineeships and student jobs (software, AI/ML, data, DevOps, 
 Built for students living in Poland, including Ukrainians, who need roles they can take legally without relocating.
 The list is collected automatically every day from company career pages and Polish job boards.
 
-**{total} open internships** · {in_pl} in Poland · {remote} remote · {ua} marked open to Ukrainians · + {juniors} [junior jobs](./JUNIOR.md) · updated {updated}
+**{total} open internships** · {in_pl} in Poland · {remote} remote · {ua} marked open to Ukrainians · updated {updated}
 
 🔎 **[Search and filter everything on the website](https://maybaah.com/Poland-Tech-Internships/)** (by city, mode, field, 🇺🇦)
 
@@ -211,7 +243,8 @@ TEMPLATE_FOOT = """
 - Company job boards through their public APIs: Greenhouse, Lever, Ashby, SmartRecruiters, Workable and Workday
   (the full list is in [companies.toml](./companies.toml); add a company there to start tracking it)
 - [JustJoin.it](https://justjoin.it), [NoFluffJobs](https://nofluffjobs.com) and [it.pracuj.pl](https://it.pracuj.pl)
-  intern, trainee and junior offers
+- Remote boards: [Himalayas](https://himalayas.app), [Jobicy](https://jobicy.com), [Remotive](https://remotive.com),
+  [Remote OK](https://remoteok.com), [Working Nomads](https://www.workingnomads.com)
 - Roles in Poland or remote-EU from other open lists: [Emjumaev](https://github.com/Emjumaev/FAANG-2027-Internships-Tracker-Europe),
   [jordan-belfort-ai](https://github.com/jordan-belfort-ai/European-Tech-Internships-2027), [SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships) and
   [vanshb03](https://github.com/vanshb03/Summer2027-Internships) lists
