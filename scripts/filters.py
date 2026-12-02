@@ -115,15 +115,18 @@ CATEGORY_HINTS = {
     "bigData": "ai", "devops": "ops", "security": "ops", "admin": "ops", "sysAdministrator": "ops", "support": "ops",
     "itAdministrator": "ops", "testing": "qa", "embedded": "hw", "hardware": "hw",
     "pm": "it", "ux": "it", "erp": "it", "businessAnalysis": "it", "productManagement": "it", "projectManager": "it",
-    "businessAnalyst": "it", "uxUi": "it", "sap": "it", "Product": "it", "Design": "it",
+    "businessAnalyst": "it", "uxUi": "it", "sap": "it", "agile": "it", "backend": "swe", "frontend": "swe",
+    "fullstack": "swe", "mobile": "swe", "telecommunication": "ops", "electricalEng": "hw", "mechanics": "hw",
 }
 
 
 def categorize(title, hint=""):
+    if hint in CATEGORY_HINTS:
+        return CATEGORY_HINTS[hint]
     for key, rx in CATEGORIES:
         if rx.search(title):
             return key
-    return CATEGORY_HINTS.get(hint, "swe")
+    return "swe"
 
 
 LEGAL_SUFFIX = re.compile(

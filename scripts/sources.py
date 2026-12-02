@@ -225,7 +225,7 @@ def nofluffjobs(seniority):
     seen = set()
     page = 1
     while page <= 60:
-        d = http_json(url, {"rawSearch": f"seniority={seniority}", "page": page},
+        d = http_json(f"{url}&pageFrom={page}&pageTo={page}&pageSize=300", {"rawSearch": f"seniority={seniority}"},
                       headers={"Content-Type": "application/infiniteSearch+json"})
         new = [j for j in d.get("postings", []) if j["id"] not in seen]
         if not new:
