@@ -138,7 +138,8 @@ def main():
 
     listings = sorted(merged.values(), key=lambda x: (-(x.get("posted") or 0), x["company"].lower()))
     DATA.parent.mkdir(exist_ok=True)
-    DATA.write_text(json.dumps(listings, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    DATA.write_text(json.dumps(listings, ensure_ascii=False, indent=1) + "\n", encoding="utf8", newline="
+")
 
     by_source = defaultdict(int)
     for x in listings:
