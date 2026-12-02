@@ -17,7 +17,8 @@ DATA = ROOT / "data" / "listings.json"
 MANUAL = ROOT / "data" / "manual.json"
 KEEP_CLOSED_DAYS = 60
 WORKDAY_BUDGET = 15 * 60
-ROLLING_FEEDS = {"github:jordan-belfort-ai"}
+ROLLING_FEEDS = {"github:jordan-belfort-ai", "himalayas"}
+TITLE_ONLY = {"himalayas", "jobicy", "remotive", "remoteok", "workingnomads"}
 
 
 def listing_id(j):
@@ -29,7 +30,7 @@ def accept(j):
     level = filters.level_of(j["title"], j["level"])
     if not level:
         return None
-    if not filters.is_tech(j["title"], j["hint"]):
+    if not filters.is_tech(j["title"], "" if j["source"] in TITLE_ONLY else j["hint"]):
         return None
     loc = filters.classify_location(j["locations"], j["workplace"])
     if not loc:

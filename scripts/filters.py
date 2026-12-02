@@ -20,7 +20,7 @@ TECH = re.compile(
     r"|full[- ]?stack|mobile|android|\bios\b|web|python|java\b|javascript|typescript|react|angular|\.net|c\+\+|\bc#|golang|rust\b"
     r"|kotlin|swift|sql|embedded|firmware|hardware|electronic|fpga|robotic|\bit\b|\bict\b|data|analytics|\bbi\b|machine learning"
     r"|\bml\b|\bai\b|\bgenai\b|artificial intelligence|\bllm|\bnlp\b|computer vision|deep learning|research (?:scientist|engineer)"
-    r"|scientist|quant|algorithm|game|gameplay|unity|unreal|network|linux|sap\b|salesforce|servicenow|erp|crm|ux|ui\b|database"
+    r"|scientist|quant|algorithm|game|gameplay|unity|unreal|network|linux|sap\b|salesforce|servicenow|\berp\b|\bcrm\b|\bux\b|\bui\b|database"
     r"|product (?:manager|owner|designer|analyst)|scrum master|business analyst|analityk biznes|system analyst"
     r"|informatyk|inżynier|tech|helpdesk|help desk|service desk|application consultant|applications consultant|administrator|computing|systems|kubernetes|aws|azure|gcp|blockchain|computer",
     re.I,
@@ -28,12 +28,13 @@ TECH = re.compile(
 NON_TECH = re.compile(
     r"marketing|\bsales\b|recruit|talent acquisition|\bhr\b|human resources|people partner|finance|financial|account(?:ing|ant)"
     r"|\blegal\b|lawyer|payroll|\btax\b|procurement|purchasing|office admin|administrative|customer success|customer service|customer support|compliance|export control|trade compliance"
+    r"|account executive|account manager|business development|partnership|alliances|appointment setter|\bsdr\b|\bbdr\b"
     r"|content writer|copywrit|communications|\bpr\b|event|graphic design|social media|brand|logistics|warehouse|audit",
     re.I,
 )
 STRONG_TECH = re.compile(
     r"software|developer|programist|devops|machine learning|\bml\b|\bai\b|data (?:scien|engineer|analy)|security engineer"
-    r"|backend|frontend|full[- ]?stack|\bqa\b|tester|cloud|cyber|linux|helpdesk|\bit support",
+    r"|backend|frontend|full[- ]?stack|\bqa\b|tester|cyber|linux|helpdesk|\bit support",
     re.I,
 )
 

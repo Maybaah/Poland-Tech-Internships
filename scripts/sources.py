@@ -299,29 +299,48 @@ HIMALAYAS_LEVELS = {"Internship": "intern", "Entry-level": "junior", "Mid-level"
                     "Manager": "senior", "Director": "senior", "Executive": "senior"}
 
 
-def himalayas():
-    for page in range(1, 501):
-        d = http_json(f"https://himalayas.app/jobs/api/search?country=Poland&page={page}")
+HIMALAYAS_QUERIES = ("developer", "engineer", "data", "devops", "security", "qa", "tester", "analyst", "architect",
+                     "product", "designer", "machine learning", "cloud", "sap", "support")
+
+
+def himalayas(budget=8 * 60):
+    seen = set()
+    deadline = time.time() + budget
+    for q in HIMALAYAS_QUERIES:
+        for j in himalayas_search(q, deadline):
+            if j["guid"] not in seen:
+                seen.add(j["guid"])
+                yield from himalayas_job(j)
+
+
+def himalayas_search(q, deadline):
+    for page in range(1, 101):
+        if time.time() > deadline:
+            return
+        d = http_json(f"https://himalayas.app/jobs/api/search?{urllib.parse.urlencode({'country': 'Poland', 'q': q, 'page': page})}",
+                      retries=5)
         jobs = d.get("jobs") or []
-        for j in jobs:
-            parents = set(j.get("parentCategories") or [])
-            if not parents & HIMALAYAS_TECH:
-                continue
-            restr = j.get("locationRestrictions") or []
-            locs = ["Poland"] if "Poland" in restr else ["Worldwide"] if not restr else []
-            if not locs:
-                continue
-            levels = [HIMALAYAS_LEVELS.get(x) for x in j.get("seniority") or []]
-            levels = [x for x in levels if x]
-            salary = None
-            if j.get("minSalary") and j.get("currency"):
-                salary = f"{int(j['minSalary']):,}–{int(j.get('maxSalary') or j['minSalary']):,} {j['currency']}/yr".replace(",", " ")
-            yield job("himalayas", j["companyName"], j["title"], j["applicationLink"], locs, workplace="remote",
-                      posted=int(j["pubDate"]) if j.get("pubDate") else None, salary=salary,
-                      hint=" ".join(sorted(parents)), level=min(levels, key=LEVEL_ORDER.index) if levels else None)
+        yield from jobs
         if len(jobs) < 20 or page * 20 >= int(d.get("totalCount") or 0):
             break
-        time.sleep(0.4)
+        time.sleep(1.2)
+    time.sleep(1.2)
+
+
+def himalayas_job(j):
+    parents = set(j.get("parentCategories") or [])
+    restr = j.get("locationRestrictions") or []
+    locs = ["Poland"] if "Poland" in restr else ["Worldwide"] if not restr else []
+    if not parents & HIMALAYAS_TECH or not locs:
+        return
+    levels = [HIMALAYAS_LEVELS.get(x) for x in j.get("seniority") or []]
+    levels = [x for x in levels if x]
+    salary = None
+    if j.get("minSalary") and j.get("currency"):
+        salary = f"{int(j['minSalary']):,}–{int(j.get('maxSalary') or j['minSalary']):,} {j['currency']}/yr".replace(",", " ")
+    yield job("himalayas", j["companyName"], j["title"], j["applicationLink"], locs, workplace="remote",
+              posted=int(j["pubDate"]) if j.get("pubDate") else None, salary=salary,
+              hint=" ".join(sorted(parents)), level=min(levels, key=LEVEL_ORDER.index) if levels else None)
 
 
 JOBICY_LEVELS = {"senior": "senior", "director": "senior", "midweight": "mid", "junior": "junior",
