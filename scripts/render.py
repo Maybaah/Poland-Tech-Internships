@@ -43,11 +43,14 @@ def place(item):
     pl = []
     for loc in item["locations"]:
         if filters.PL.search(loc):
-            ashby_style = re.match(r"PL-([^-]+)", loc)
-            city = ashby_style.group(1) if ashby_style else re.split(r",| - |\(", loc)[0].strip()
-            city = CITY_ALIASES.get(city.lower(), city)
-            if not city or re.match(r"(poland|polska|pl|remote)\b", city, re.I):
-                city = "Poland"
+            known = [m.group(0) for m in filters.PL.finditer(loc) if m.group(0).lower() not in ("poland", "polska", "pl")]
+            if known:
+                city = known[0]
+                city = CITY_ALIASES.get(city.lower(), city[0].upper() + city[1:])
+            else:
+                city = re.split(r",| - |\(", loc)[0].strip()
+                if not city or re.match(r"(poland|polska|pl|remote)\b", city, re.I):
+                    city = "Poland"
             if city and city not in pl:
                 pl.append(city)
     if len(pl) > 1 and "Poland" in pl:
