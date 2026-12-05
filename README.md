@@ -6,7 +6,7 @@ Tech internships, traineeships and student jobs (software, AI/ML, data, DevOps, 
 Built for students living in Poland, including Ukrainians, who need roles they can take legally without relocating.
 The list is collected automatically every day from company career pages and Polish job boards.
 
-**118 open internships** · 116 in Poland · 19 remote · 1 marked open to Ukrainians · updated 2026-12-04 14:00 UTC
+**119 open internships** · 117 in Poland · 19 remote · 1 marked open to Ukrainians · updated 2026-12-04 23:53 UTC
 
 🔎 **[Search and filter everything on the website](https://maybaah.com/Poland-Tech-Internships/)** (by city, mode, field, 🇺🇦)
 
@@ -17,16 +17,16 @@ The list is collected automatically every day from company career pages and Poli
 ### Browse by category
 
 💻 **[Software Engineering](#software-engineering)** (44)  
-🤖 **[AI, ML & Data](#ai-ml--data)** (41)  
+🤖 **[AI, ML & Data](#ai-ml--data)** (42)  
 🛡️ **[DevOps, Cloud & Security](#devops-cloud--security)** (21)  
 🧪 **[QA & Testing](#qa--testing)** (8)  
 🔧 **[Embedded & Hardware](#embedded--hardware)** (1)  
 📋 **[IT, ERP & Product](#it-erp--product)** (3)  
 
 **More than internships:**
-💼 **[Junior & entry-level jobs](./JUNIOR.md)** (636) ·
-🏠 **[Remote jobs, all levels](./REMOTE.md)** (6675) ·
-🔎 **[All 13815 jobs incl. 13061 mid/senior on the website](https://maybaah.com/Poland-Tech-Internships/)**
+💼 **[Junior & entry-level jobs](./JUNIOR.md)** (635) ·
+🏠 **[Remote jobs, all levels](./REMOTE.md)** (6680) ·
+🔎 **[All 13751 jobs incl. 12997 mid/senior on the website](https://maybaah.com/Poland-Tech-Internships/)**
 
 ## Legend
 
@@ -65,24 +65,24 @@ This is not legal advice.
 | **Innowise** | Trainee React developer 🆕 | Warsaw | 🏢 Office | — | 0d | [Apply](https://nofluffjobs.com/pl/job/trainee-react-developer-innowise-warsaw-6) |
 | **Capgemini** | Intern Software Engineer (Java, Python, with German) 🆕 | Gdańsk, Wrocław, Poznań | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/capgemini-intern-software-engineer-java-python-with-german--gdansk-java) |
 | **Arla Global Shared Services** | IT Graduate Programme 2027 🆕 | Poland | 🔀 Hybrid | — | 0d | [Apply](https://www.pracuj.pl/praca/it-graduate-programme-2027-gdansk-nad-stawem-3,oferta,1005258268) |
-| **HSBC Technology Poland** | HSBC 2027 Technology Graduate Programmes ENGINEERING \| CYBER \| DATA 🆕 | Kraków | 🔀 Hybrid | 11 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/hsbc-2027-technology-graduate-programmes-engineering-cyber-data-hsbc-technology-poland-krakow) |
-| **Transition Technologies PSC** | Java Intern – PLM 🆕 | Łódź, Białystok, Kielce | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-java-intern---plm-lodz-java) |
-| **Arla** | IT Graduate Programme 2027 - Gdansk 🆕 | Gdańsk | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/arla-it-graduate-programme-2027---gdansk-gdansk-other) |
+| **HSBC Technology Poland** | HSBC 2027 Technology Graduate Programmes ENGINEERING \| CYBER \| DATA 🆕 | Kraków | 🔀 Hybrid | 11 000 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/hsbc-2027-technology-graduate-programmes-engineering-cyber-data-hsbc-technology-poland-krakow) |
+| **Transition Technologies PSC** | Java Intern – PLM 🆕 | Łódź, Białystok, Kielce | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-java-intern---plm-lodz-java) |
+| **Arla** | IT Graduate Programme 2027 - Gdansk 🆕 | Gdańsk | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/arla-it-graduate-programme-2027---gdansk-gdansk-other) |
 | **Transition Technologies PSC** | Java Internship - PLM Program 🆕 | Łódź | 🏢 Office | — | 1d | [Apply](https://nofluffjobs.com/pl/job/java-internship-plm-program-transition-technologies-psc-lodz) |
 | **EPAM Systems** | .NET Trainee 🆕 | Katowice | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems--net-trainee-katowice-net-84d6f1be) |
-| **Accenture** | Angular Developer Internship Program (She/He/They) 🆕 | Warsaw | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/accenture-angular-developer-internship-program-she-he-they--warszawa-javascript-c85ff317) |
+| **Accenture** | Angular Developer Internship Program (She/He/They) 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/accenture-angular-developer-internship-program-she-he-they--warszawa-javascript-c85ff317) |
 | **Transition Technologies PSC** | PLM Academy – Internship Program 🆕 | Łódź, Kielce, Białystok | 🏢 Office | — | 2d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-plm-academy---internship-program-lodz-java) |
 | **Solaris Bus & Coach** | Stażysta / Stażystka w dziale Bus IT Systems 🆕 | Poznań | 🏢 Office | — | 2d | [Apply](https://www.pracuj.pl/praca/stazysta-stazystka-w-dziale-bus-it-systems-bolechowo-osiedle-pow-poznanski-obornicka-46,oferta,1005253636) |
 | **Ericsson** | LTE Developer - 1 year internship 🆕 | Łódź | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/ericsson-lte-developer---1-year-internship-lodz-c) |
 | **Innowise** | Trainee Python developer (with German) 🆕 | Warsaw | 🏢 Office | — | 4d | [Apply](https://nofluffjobs.com/pl/job/trainee-python-developer-with-german-innowise-warsaw-1) |
 | **Innowise** | Trainee IOS developer | Warsaw | 🏢 Office | — | 7d | [Apply](https://nofluffjobs.com/pl/job/trainee-ios-developer-innowise-warsaw-1) |
 | **Fundacja Sarigato** | Zdobądź stypendium, trwa nabór do programu „Relativity Technology Grant” | Warsaw, Kraków, Poznań +5 | 🏠 Remote | 2 000 PLN/mo | 9d | [Apply](https://nofluffjobs.com/pl/job/zdobadz-stypendium-trwa-nabor-do-programu-relativity-technology-grant--fundacja-sarigato-remote) |
-| **Procter & Gamble** | IT Supply Chain Talent Development Program | Warsaw | 🔀 Hybrid | 11 000 PLN/mo | 9d | [Apply](https://www.pracuj.pl/praca/it-supply-chain-talent-development-program-warszawa,oferta,1005238847) |
-| **Intel** | Compiler Development Intern | Gdańsk | 🏢 Office | — | 10d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Compiler-Development-Intern_JR0289478) |
-| **Biuro Informacji Kredytowej** | Stażystka / Stażysta - Młodszy Administrator / Młodsza Administratorka IT | Warsaw | 🔀 Hybrid | 5 500 PLN/mo | 10d | [Apply](https://www.pracuj.pl/praca/stazystka-stazysta-mlodszy-administrator-mlodsza-administratorka-it-warszawa-zygmunta-modzelewskiego-77a,oferta,1005236616) |
+| **Procter & Gamble** | IT Supply Chain Talent Development Program | Warsaw | 🔀 Hybrid | 11 000 PLN/mo | 10d | [Apply](https://www.pracuj.pl/praca/it-supply-chain-talent-development-program-warszawa,oferta,1005238847) |
+| **Intel** | Compiler Development Intern | Gdańsk | 🏢 Office | — | 11d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Compiler-Development-Intern_JR0289478) |
+| **Biuro Informacji Kredytowej** | Stażystka / Stażysta - Młodszy Administrator / Młodsza Administratorka IT | Warsaw | 🔀 Hybrid | 5 500 PLN/mo | 11d | [Apply](https://www.pracuj.pl/praca/stazystka-stazysta-mlodszy-administrator-mlodsza-administratorka-it-warszawa-zygmunta-modzelewskiego-77a,oferta,1005236616) |
 | **Bosch** | Płatny staż w dziale IT - AR / VR (k/m) | Warsaw | 🔀 Hybrid | — | 16d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000162271539) |
 | **MAN Truck & Bus Polska** | Praktykant / Praktykantka - IT | Wolica | 🏢 Office | — | 16d | [Apply](https://www.pracuj.pl/praca/praktykant-praktykantka-it-wolica-pow-pruszkowski-aleja-katowicka-9,oferta,1005232653) |
-| **Intel** | Automation Developer - Graphics Software Internship | Gdańsk | 🏢 Office | — | 16d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Automation-Developer---Graphics-Software-Internship_JR0289264) |
+| **Intel** | Automation Developer - Graphics Software Internship | Gdańsk | 🏢 Office | — | 17d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Automation-Developer---Graphics-Software-Internship_JR0289264) |
 | **Visa** | Software Engineer Intern | Warsaw | 🏢 Office | — | 17d | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PL---Warsaw-Poland/Software-Engineer-Intern_REF089675W-2) |
 | **GGS IT Consulting** | Software Engineer Intern | Kraków | 🏢 Office | 31,40–35 PLN/h | 21d | [Apply](https://www.pracuj.pl/praca/software-engineer-intern-krakow-cystersow-13a,oferta,1005217405) |
 | **GGS IT Consulting** | SQL Intern | Kraków | 🏢 Office | 31,40–35 PLN/h | 21d | [Apply](https://www.pracuj.pl/praca/sql-intern-krakow-cystersow-13,oferta,1005217402) |
@@ -94,9 +94,9 @@ This is not legal advice.
 | **Motorola** | Intern Software Developer C/C++ | Kraków | 🏢 Office | — | 28d | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer-C-C--_R70432) |
 | **Transition Technologies Psc S.A** | Java/Python PLM - Internship Program | Łódź | 🏢 Office | — | 29d | [Apply](https://www.pracuj.pl/praca/java-python-plm-internship-program-lodz,oferta,1005203908) |
 | **PPG** | Automation Engineering Intern | Wrocław | 🔀 Hybrid | — | 29d | [Apply](https://www.pracuj.pl/praca/automation-engineering-intern-wroclaw-curie-sklodowskiej-12,oferta,1005203365) |
-| **Intel** | Compiler Engineering Intern | Gdańsk | 🏢 Office | — | 31d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Compiler-Engineering-Intern_JR0287897) |
-| **Intel** | Middleware Software Engineering Intern | Gdańsk | 🏢 Office | — | 31d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Middleware-Software-Engineering-Intern_JR0288213) |
-| **Intel** | System Software Engineering Intern | Gdańsk | 🏢 Office | — | 31d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0288207) |
+| **Intel** | Compiler Engineering Intern | Gdańsk | 🏢 Office | — | 32d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Compiler-Engineering-Intern_JR0287897) |
+| **Intel** | Middleware Software Engineering Intern | Gdańsk | 🏢 Office | — | 32d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Middleware-Software-Engineering-Intern_JR0288213) |
+| **Intel** | System Software Engineering Intern | Gdańsk | 🏢 Office | — | 32d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0288207) |
 | **Motorola** | Intern Software Developer (React/JS) | Kraków | 🏢 Office | — | 32d | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--React-JS-_R68879) |
 | **Intel** | System Software Engineering Intern | Gdańsk | 🏢 Office | — | 43d | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/System-Software-Engineering-Intern_JR0288207) |
 | **Intel** | Middleware Software Engineering Intern | Gdańsk | 🏢 Office | — | 44d | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Middleware-Software-Engineering-Intern_JR0288213) |
@@ -111,40 +111,41 @@ This is not legal advice.
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Vertex Recruitments** | Trainee Data Engineer 🆕 | Warsaw, Gdańsk, Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/vertex-recruitments-trainee-data-engineer-warszawa-data-d2c83743) |
 | **Simplicity** | Business Analyst Intern 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/simplicity-sp-z-o-o--business-analyst-intern-warszawa-analytics-51a0eaba) |
 | **Simplicity** | Staż Analityk/czka Biznesowy/a 🆕 | Warsaw | 🔀 Hybrid | — | 0d | [Apply](https://justjoin.it/job-offer/simplicity-sp-z-o-o--staz-analityk-czka-biznesowy-a-warszawa-analytics) |
 | **AXA IT Solutions** | Trainee AI Engineer (F/M) 🆕 | Warsaw | 🏠 Remote | 35 PLN/h | 0d | [Apply](https://www.pracuj.pl/praca/trainee-ai-engineer-f-m-warszawa-chlodna-51,oferta,1005258414) |
-| **EPAM Systems** | Data Analytics Engineering Trainee 🆕 | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-data-analytics-engineering-trainee-warsaw-analytics-f6d1e807) |
-| **Nebius** | AI Science Writer, Nebius Academy (Contract) 🆕 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3) |
+| **EPAM Systems** | Data Analytics Engineering Trainee 🆕 | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-data-analytics-engineering-trainee-warsaw-analytics-f6d1e807) |
+| **Nebius** | AI Science Writer, Nebius Academy (Contract) 🆕 🌍 | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://jobicy.com/jobs/166697-ai-science-writer-nebius-academy-contract-3) |
 | **HSBC Service Delivery** | HSBC 2027 Technology Graduate Programmes 🆕 | Kraków | 🔀 Hybrid | 11 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/hsbc-service-delivery-hsbc-2027-technology-graduate-programmes-krakow-data) |
 | **Accenture** | Junior Salesforce Consultant- Internship program (She/He/They) 🆕 | Warsaw, Kraków, Gdańsk | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/accenture-junior-salesforce-consultant--internship-program-she-he-they--warszawa-data-ffad684b) |
 | **Twin Labs** | Research Engineer Intern - Core Platform 🆕 | Poland | 🏠 Remote | — | 1d | [Apply](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) |
-| **Innowise** | Trainee Data Engineer (with German) 🆕 | Warsaw | 🔀 Hybrid | — | 1d | [Apply](https://nofluffjobs.com/pl/job/trainee-data-engineer-with-german-innowise-warsaw) |
+| **Innowise** | Trainee Data Engineer (with German) 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://nofluffjobs.com/pl/job/trainee-data-engineer-with-german-innowise-warsaw) |
 | **Grupa Spółek Danone Polska** | IT & Data Internship - GTI Enterprise Platforms Tech Advisory 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://www.pracuj.pl/praca/it-data-internship-gti-enterprise-platforms-tech-advisory-warszawa-bobrowiecka-8,oferta,1005254196) |
 | **Asseco Business Solutions** | Płatny Staż w Wydziale Utrzymania Image Recognition 🆕 | Lublin | 🏢 Office | — | 2d | [Apply](https://justjoin.it/job-offer/asseco-business-solutions-platny-staz-w-wydziale-utrzymania-image-recognition-lublin-ai) |
 | **Payback** | Staż w dziale Analityki 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/payback-staz-w-dziale-analityki-warszawa-analytics) |
-| **Polpharma** | Intern (Young Talents program AI NextGen) 🆕 | Warsaw | 🏢 Office | — | 3d | [Apply](https://justjoin.it/job-offer/polpharma-intern-young-talents-program-ai-nextgen--warszawa-ai) |
+| **Polpharma** | Intern (Young Talents program AI NextGen) 🆕 | Warsaw | 🏢 Office | — | 4d | [Apply](https://justjoin.it/job-offer/polpharma-intern-young-talents-program-ai-nextgen--warszawa-ai) |
 | **Innowise** | Trainee BI/Data Analyst (with German) 🆕 | Warsaw | 🏢 Office | — | 4d | [Apply](https://nofluffjobs.com/pl/job/trainee-bi-data-analyst-with-german-innowise-warsaw-1) |
-| **JawBuddy** | Quality & Data Intern (m/f/d) – Mandatory Internship / Prácticas 🆕 | Poland | 🏠 Remote | 300 EUR/yr | 4d | [Apply](https://himalayas.app/companies/jawbuddy/jobs/quality-data-intern-m-f-d-mandatory-internship-practicas?utm_source=api) |
-| **Vertex Recruitments** | Trainee Data Engineer | Warsaw, Gdańsk, Kraków | 🏠 Remote | — | 7d | [Apply](https://justjoin.it/job-offer/vertex-recruitments-trainee-data-engineer-warszawa-data-d2c83743) |
+| **JawBuddy** | Quality & Data Intern (m/f/d) – Mandatory Internship / Prácticas 🆕 | Poland | 🏠 Remote | 300 EUR/yr | 5d | [Apply](https://himalayas.app/companies/jawbuddy/jobs/quality-data-intern-m-f-d-mandatory-internship-practicas?utm_source=api) |
 | **Robert Bosch** | Paid Internship in AI Application Team (f/m) | Warsaw | 🏢 Office | — | 8d | [Apply](https://www.pracuj.pl/praca/paid-internship-in-ai-application-team-f-m-warszawa-jutrzenki-105,oferta,1005242434) |
-| **Miratech** | Data Engineer Trainee | Poland | 🏠 Remote | — | 8d | [Apply](https://himalayas.app/companies/miratech/jobs/data-engineer-trainee?utm_source=api) |
-| **Nvidia** | Image and Data Processing Libraries Intern | Warsaw | 🏢 Office | — | 8d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517) |
+| **Miratech** | Data Engineer Trainee | Poland | 🏠 Remote | — | 9d | [Apply](https://himalayas.app/companies/miratech/jobs/data-engineer-trainee?utm_source=api) |
+| **Nvidia** | Image and Data Processing Libraries Intern | Warsaw | 🏢 Office | — | 9d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517) |
 | **Miratech** | Copilot AI Trainee | Poland | 🏠 Remote | — | 9d | [Apply](https://himalayas.app/companies/miratech/jobs/copilot-ai-trainee?utm_source=api) |
-| **Portcast** | Data Analyst Intern | Poland | 🏠 Remote | — | 9d | [Apply](https://himalayas.app/companies/portcast/jobs/data-analyst-intern?utm_source=api) |
-| **Allianz** | Allianz CE Graduate Programme: Insurance Pricing, Data Science & AI Analyst (f/m/d) | Warsaw | 🔀 Hybrid | 7 300 PLN/mo | 9d | [Apply](https://www.pracuj.pl/praca/allianz-ce-graduate-programme-insurance-pricing-data-science-ai-analyst-f-m-d-warszawa-inflancka-4b,oferta,1005238819) |
-| **Biuro Informacji Kredytowej** | Stażystka / Stażysta - Młodszy Specjalista / Młodsza Specjalistka ds. Automatyzacji Jakości i AI | Warsaw | 🔀 Hybrid | 5 500 PLN/mo | 10d | [Apply](https://www.pracuj.pl/praca/stazystka-stazysta-mlodszy-specjalista-mlodsza-specjalistka-ds-automatyzacji-jak-warszawa-zygmunta-modzelewskiego-77a,oferta,1005236652) |
+| **Portcast** | Data Analyst Intern | Poland | 🏠 Remote | — | 10d | [Apply](https://himalayas.app/companies/portcast/jobs/data-analyst-intern?utm_source=api) |
+| **Allianz** | Allianz CE Graduate Programme: Insurance Pricing, Data Science & AI Analyst (f/m/d) | Warsaw | 🔀 Hybrid | 7 300 PLN/mo | 10d | [Apply](https://www.pracuj.pl/praca/allianz-ce-graduate-programme-insurance-pricing-data-science-ai-analyst-f-m-d-warszawa-inflancka-4b,oferta,1005238819) |
+| **Biuro Informacji Kredytowej** | Stażystka / Stażysta - Młodszy Specjalista / Młodsza Specjalistka ds. Automatyzacji Jakości i AI | Warsaw | 🔀 Hybrid | 5 500 PLN/mo | 11d | [Apply](https://www.pracuj.pl/praca/stazystka-stazysta-mlodszy-specjalista-mlodsza-specjalistka-ds-automatyzacji-jak-warszawa-zygmunta-modzelewskiego-77a,oferta,1005236652) |
 | **KPMG** | Praktyki – Deal Advisory Transaction Services & Data Analytics | Warsaw | 🔀 Hybrid | — | 12d | [Apply](https://nofluffjobs.com/pl/job/praktyki-deal-advisory-transaction-services-data-analytics-kpmg-warszawa) |
-| **Intel** | AI Software Development Intern | Gdańsk | 🏢 Office | — | 13d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/AI-Software-Development-Intern_JR0288895) |
+| **Intel** | AI Software Development Intern | Gdańsk | 🏢 Office | — | 14d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/AI-Software-Development-Intern_JR0288895) |
 | **Groupe SEB Polska** | Staż z Tefalem - Ugotuj sobie przyszłość w BI | Warsaw | 🏢 Office | — | 14d | [Apply](https://www.pracuj.pl/praca/staz-z-tefalem-ugotuj-sobie-przyszlosc-w-bi-warszawa,oferta,1005231083) |
-| **Crisalix** | AI Automation & Prototyping Intern ( Location: -Barcelona-Spain/ Dubai-UAE /Laus | Poland | 🏠 Remote | — | 14d | [Apply](https://himalayas.app/companies/crisalix/jobs/ai-automation-prototyping-intern-location-barcelona-spain-dubai-uae-laus?utm_source=api) |
-| **Census** | 🚀 CENSUS AI / ML / Data Science Internship | Poland | 🏠 Remote | — | 14d | [Apply](https://himalayas.app/companies/census-sa/jobs/census-ai-ml-data-science-internship?utm_source=api) |
-| **Danone** | Internship Dan One in Packaging Database Management Team | Warsaw | 🔀 Hybrid | — | 14d | [Apply](https://www.pracuj.pl/praca/internship-dan-one-in-packaging-database-management-team-warszawa-bobrowiecka-8,oferta,1005230629) |
+| **Crisalix** | AI Automation & Prototyping Intern ( Location: -Barcelona-Spain/ Dubai-UAE /Laus | Poland | 🏠 Remote | — | 15d | [Apply](https://himalayas.app/companies/crisalix/jobs/ai-automation-prototyping-intern-location-barcelona-spain-dubai-uae-laus?utm_source=api) |
+| **Census** | 🚀 CENSUS AI / ML / Data Science Internship | Poland | 🏠 Remote | — | 15d | [Apply](https://himalayas.app/companies/census-sa/jobs/census-ai-ml-data-science-internship?utm_source=api) |
+| **Danone** | Internship Dan One in Packaging Database Management Team | Warsaw | 🔀 Hybrid | — | 15d | [Apply](https://www.pracuj.pl/praca/internship-dan-one-in-packaging-database-management-team-warszawa-bobrowiecka-8,oferta,1005230629) |
 | **Dalkia Polska Energia** | Stażysta / Stażystka w zespole analiz biznesowych | Katowice | 🏢 Office | — | 16d | [Apply](https://www.pracuj.pl/praca/stazysta-stazystka-w-zespole-analiz-biznesowych-katowice-scigaly-14,oferta,1005226486) |
 | **Snowflake** | Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027) | Warsaw | 🏢 Office | — | 23d | [Apply](https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7) |
 | **Mistral AI** | AI Scientist Intern | Warsaw | 🏢 Office | — | 28d | [Apply](https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97/application?embed=true) |
 | **Signal Group** | Youth Development Program - AI-Assisted Developer (staż/praktyki) (m/k/d) | Poznań | 🏢 Office | — | 29d | [Apply](https://www.pracuj.pl/praca/youth-development-program-ai-assisted-developer-staz-praktyki-m-k-d-poznan-28-czerwca-1956-r-406,oferta,1005203107) |
-| **Intel** | Intern C++ Developer - Graphics Compute Driver (AI, HPC) | Gdańsk | 🏢 Office | — | 31d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Intern-C---Developer---Graphics-Compute-Driver--AI--HPC-_JR0287886) |
+| **Intel** | Intern C++ Developer - Graphics Compute Driver (AI, HPC) | Gdańsk | 🏢 Office | — | 32d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Intern-C---Developer---Graphics-Compute-Driver--AI--HPC-_JR0287886) |
+| **Nvidia** | Image and Data Processing Libraries Intern | Warsaw | 🏢 Office | — | 33d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517) |
 | **Intel** | Media AI Software Intern | Gdańsk | 🏢 Office | — | 43d | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Media-AI-Software-Intern_JR0288216) |
 | **Snowflake** | Software Engineer Intern AI/ML - Warsaw (2027) | Warsaw | 🏢 Office | — | 53d | [Apply](https://jobs.ashbyhq.com/snowflake/418a8f32-1658-47d9-9450-ed3a6e947215) |
 | **Intel** | AI Software Engineering - Workloads Validation Intern | Gdańsk | 🏢 Office | — | 56d | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/AI-Software-Engineering---Workloads-Validation-Intern_JR0287890) |
@@ -162,19 +163,19 @@ This is not legal advice.
 | **Simplicity** | Junior IT Specialist - Internship 🆕 | Warsaw | 🏢 Office | — | 0d | [Apply](https://justjoin.it/job-offer/simplicity-sp-z-o-o--junior-it-specialist---internship-warszawa-support) |
 | **Capgemini** | Intern Application Consultant (with German) 🆕 | Warsaw, Wrocław, Opole +1 | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/capgemini-intern-application-consultant-with-german--warszawa-support) |
 | **Silky Coders** | Staż w dziale HelpDesk Local Support 🆕 | Kraków, Gdańsk | 🏢 Office | — | 1d | [Apply](https://justjoin.it/job-offer/silky-coders-staz-w-dziale-helpdesk-local-support-krakow-support) |
-| **Intel** | Linux Kernel Engineering Intern 🆕 | Gdańsk | 🏢 Office | — | 1d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698) |
-| **Accenture** | Linux Administrator Internship Program (She/He/They) 🆕 | Warsaw | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/accenture-linux-administrator-internship-program-she-he-they--warszawa-admin-96a5b4b1) |
+| **Intel** | Linux Kernel Engineering Intern 🆕 | Gdańsk | 🏢 Office | — | 2d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Kernel-Engineering-Intern_JR0289698) |
+| **Accenture** | Linux Administrator Internship Program (She/He/They) 🆕 | Warsaw | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/accenture-linux-administrator-internship-program-she-he-they--warszawa-admin-96a5b4b1) |
 | **Silky Coders** | Staż w dziale HelpDesk Stores 🆕 | Gdańsk, Kraków | 🏢 Office | — | 2d | [Apply](https://justjoin.it/job-offer/silky-coders-staz-w-dziale-helpdesk-stores-gdansk-support) |
 | **Graphcore** | Cloud Software Engineering Intern 🆕 | Gdańsk | 🔀 Hybrid | 9 500 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/graphcore-cloud-software-engineering-intern-gdansk-go) |
 | **R-Systems** | Junior Integration Engineer Internship 🆕 | Białystok, Warsaw | 🔀 Hybrid | — | 3d | [Apply](https://justjoin.it/job-offer/r-systems-junior-integration-engineer-internship-bialystok-admin) |
 | **Capgemini Polska** | Intern Low Code Consultant (Mendix, Power Platform, with German) 🆕 | Gdańsk | 🔀 Hybrid | — | 3d | [Apply](https://justjoin.it/job-offer/capgemini-polska-intern-low-code-consultant-mendix-power-platform-with-german--gdansk-admin) |
-| **EPAM Systems** | Cloud and DevOps Trainee 🆕 | Gdańsk | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/epam-systems-cloud-and-devops-trainee-gdansk-devops-fb3c60b8) |
+| **EPAM Systems** | Cloud and DevOps Trainee 🆕 | Gdańsk | 🏠 Remote | — | 4d | [Apply](https://justjoin.it/job-offer/epam-systems-cloud-and-devops-trainee-gdansk-devops-fb3c60b8) |
 | **KMD Poland** | Student Worker - AI Tools Administration & Governance Support 🆕 | Warsaw | 🔀 Hybrid | — | 4d | [Apply](https://justjoin.it/job-offer/kmd-poland-student-worker---ai-tools-administration-governance-support-warszawa-admin) |
 | **BSH Sprzęt Gospodarstwa Domowego** | Paid Internship in RPA Development (f/m) 🆕 🇺🇦 | Łódź | 🔀 Hybrid | — | 4d | [Apply](https://justjoin.it/job-offer/bsh-sprzet-gospodarstwa-domowego-paid-internship-in-rpa-development-f-m--lodz-devops) |
 | **AXA IT Solutions** | DevOps Trainee (F/M) 🆕 | Warsaw | 🏠 Remote | 35 PLN/h | 4d | [Apply](https://www.pracuj.pl/praca/devops-trainee-f-m-warszawa-chlodna-51,oferta,1005248113) |
-| **Intel** | Linux Graphics Virtualization (SR-IOV) Intern | Gdańsk | 🏢 Office | — | 8d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479) |
+| **Intel** | Linux Graphics Virtualization (SR-IOV) Intern | Gdańsk | 🏢 Office | — | 9d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Linux-Graphics-Virtualization--SR-IOV--Intern_JR0289479) |
 | **Snowflake** | Software Engineering Intern – Developer Platform (Warsaw, Summer 2027) | Warsaw | 🏢 Office | — | 23d | [Apply](https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c) |
-| **PPG** | Cybersecurity and IT Operations Intern | Wrocław | 🔀 Hybrid | — | 23d | [Apply](https://www.pracuj.pl/praca/cybersecurity-and-it-operations-intern-wroclaw-curie-sklodowskiej-12,oferta,1005213666) |
+| **PPG** | Cybersecurity and IT Operations Intern | Wrocław | 🔀 Hybrid | — | 24d | [Apply](https://www.pracuj.pl/praca/cybersecurity-and-it-operations-intern-wroclaw-curie-sklodowskiej-12,oferta,1005213666) |
 | **Procter & Gamble** | DevOps Engineer Trainee | WARSAW | 🏢 Office | — | 30d | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/WARSAW-PLANT--GO/DevOps-Engineer-Trainee_R000161777) |
 | **Nvidia** | Developer Tools DevOps Engineering Intern - 2027 | Warsaw | 🏢 Office | — | 33d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Developer-Tools-DevOps-Engineering-Intern---2027_JR2027826) |
 | **Intel** | DevOps Software Engineering Intern | Gdańsk | 🏢 Office | — | 44d | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/DevOps-Software-Engineering-Intern_JR0288210) |
@@ -185,10 +186,10 @@ This is not legal advice.
 | --- | --- | --- | --- | --- | --- | --- |
 | **EPAM Systems** | Automated Testing in Java Trainee 🆕 | Kraków | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-automated-testing-in-java-trainee-krakow-testing-5bde0784) |
 | **EPAM Systems** | Automated Testing in JavaScript Trainee 🆕 | Kraków | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-automated-testing-in-javascript-trainee-krakow-testing-8f18d0c8) |
-| **Montrose Software (Polska) Sp.z.o.o** | Software Tester - Paid Internship 🆕 | Kraków | 🏢 Office | 4 806 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/montrose-software-polska-sp-z-o-o-software-tester---paid-internship-krakow-testing-4eee2404) |
+| **Montrose Software (Polska) Sp.z.o.o** | Software Tester - Paid Internship 🆕 | Kraków | 🏢 Office | 4 806 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/montrose-software-polska-sp-z-o-o-software-tester---paid-internship-krakow-testing-4eee2404) |
 | **Hitachi Energy Services** | Internship - Testing & Automation | Kraków | 🔀 Hybrid | — | 17d | [Apply](https://www.pracuj.pl/praca/internship-testing-automation-krakow-pawia-7,oferta,1005223577) |
 | **Signal Group** | Youth Development Program - Tester/ka oprogramowania (staż/praktyki) (m/k/d) | Poznań | 🏢 Office | — | 29d | [Apply](https://www.pracuj.pl/praca/youth-development-program-tester-ka-oprogramowania-staz-praktyki-m-k-d-poznan-28-czerwca-1956-r-406,oferta,1005203064) |
-| **Intel** | Intern Software QA Test Engineer | Gdańsk | 🏢 Office | — | 31d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Intern-Software-QA-Test-Engineer_JR0288220) |
+| **Intel** | Intern Software QA Test Engineer | Gdańsk | 🏢 Office | — | 32d | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/Intern-Software-QA-Test-Engineer_JR0288220) |
 | **ING Hubs Poland** | Staż z Lwem w obszarze QA | Warsaw | 🏢 Office | — | 32d | [Apply](https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/PB_Cen_Warszawa-ul-Puawska-2/Sta-z-Lwem-w-obszarze-QA_PB_KK_0251567) |
 | **Intel** | Intern Software QA Test Engineer | Gdańsk | 🏢 Office | — | 43d | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Poland-Gdansk/Intern-Software-QA-Test-Engineer_JR0288220) |
 
@@ -203,18 +204,18 @@ This is not legal advice.
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Capgemini** | Intern UX/UI Designer (with German) 🆕 | Poznań, Wrocław | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/capgemini-intern-ux-ui-designer-with-german--poznan-ux) |
-| **Accenture** | SAP SD Internship Program (She/He/They) 🆕 | Warsaw, Kraków, Katowice +1 | 🔀 Hybrid | — | 1d | [Apply](https://justjoin.it/job-offer/accenture-sap-sd-internship-program-she-he-they--warszawa-erp) |
+| **Accenture** | SAP SD Internship Program (She/He/They) 🆕 | Warsaw, Kraków, Katowice +1 | 🔀 Hybrid | — | 2d | [Apply](https://justjoin.it/job-offer/accenture-sap-sd-internship-program-she-he-they--warszawa-erp) |
 | **Motorola** | Intern Software Developer (Salesforce) | Kraków | 🏢 Office | — | 25d | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--Salesforce-_R69887) |
 
 ## 💼 Junior & Entry-Level Jobs
 
-Finishing your studies or already done? **636 junior and entry-level tech roles** in Poland and remote-EU are
+Finishing your studies or already done? **635 junior and entry-level tech roles** in Poland and remote-EU are
 collected on a separate page: **[JUNIOR.md](./JUNIOR.md)**.
 
-💻 **[Software Engineering](./JUNIOR.md#software-engineering)** (211)  
-🤖 **[AI, ML & Data](./JUNIOR.md#ai-ml--data)** (145)  
-🛡️ **[DevOps, Cloud & Security](./JUNIOR.md#devops-cloud--security)** (179)  
-🧪 **[QA & Testing](./JUNIOR.md#qa--testing)** (53)  
+💻 **[Software Engineering](./JUNIOR.md#software-engineering)** (209)  
+🤖 **[AI, ML & Data](./JUNIOR.md#ai-ml--data)** (148)  
+🛡️ **[DevOps, Cloud & Security](./JUNIOR.md#devops-cloud--security)** (176)  
+🧪 **[QA & Testing](./JUNIOR.md#qa--testing)** (54)  
 🔧 **[Embedded & Hardware](./JUNIOR.md#embedded--hardware)** (4)  
 📋 **[IT, ERP & Product](./JUNIOR.md#it-erp--product)** (44)  
 
