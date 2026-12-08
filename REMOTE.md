@@ -4,7 +4,7 @@ Fully remote tech jobs of every level (intern to senior) that accept people livi
 remotely, plus international companies hiring across Poland, the EU/EMEA or worldwide. Collected twice a day from
 JustJoin.it, NoFluffJobs, pracuj.pl, Himalayas, Jobicy, Remotive, Remote OK, Working Nomads and company career pages.
 
-**6803 remote roles** · 6012 with a Polish entity or Polish location · 154 marked open to Ukrainians · updated 2026-12-07 16:56 UTC
+**6827 remote roles** · 6028 with a Polish entity or Polish location · 156 marked open to Ukrainians · updated 2026-12-08 05:40 UTC
 
 Each section shows the newest 250. Filter all of them by level, field and pay on the
 **[website](https://maybaah.com/Poland-Tech-Internships/)**. Internships: [README](./README.md) · Junior: [JUNIOR.md](./JUNIOR.md)
@@ -14,11 +14,11 @@ Each section shows the newest 250. Filter all of them by level, field and pay on
 ### Browse by category
 
 💻 **[Software Engineering](#software-engineering)** (2047)  
-🤖 **[AI, ML & Data](#ai-ml--data)** (2223)  
-🛡️ **[DevOps, Cloud & Security](#devops-cloud--security)** (1192)  
-🧪 **[QA & Testing](#qa--testing)** (354)  
+🤖 **[AI, ML & Data](#ai-ml--data)** (2237)  
+🛡️ **[DevOps, Cloud & Security](#devops-cloud--security)** (1197)  
+🧪 **[QA & Testing](#qa--testing)** (356)  
 🔧 **[Embedded & Hardware](#embedded--hardware)** (49)  
-📋 **[IT, ERP & Product](#it-erp--product)** (938)  
+📋 **[IT, ERP & Product](#it-erp--product)** (941)  
 
 ## Legend
 
@@ -54,8 +54,43 @@ This is not legal advice.
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| **CodeTalent** | Senior Android Developer 🆕 `Senior` | Warsaw, Gdańsk, Katowice +1 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/codetalent-senior-android-developer-warszawa-mobile) |
+| **OpenProject** | Senior Ruby on Rails Developer 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/openproject-gmbh/jobs/senior-ruby-on-rails-developer?utm_source=api) |
+| **ScholarshipOwl** | DevSecOps Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/scholarshipowl/jobs/devsecops-engineer?utm_source=api) |
+| **DocuSketch** | Mobile-First Product Engineer (KMP / iOS / Android) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/docusketch/jobs/mobile-first-product-engineer-kmp-ios-android?utm_source=api) |
+| **emagine Polska** | Fullstack Developer (Frontend focused) 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-fullstack-net-developer-warsaw-net-05b9b541) |
+| **emagine Polska** | Technical Writer 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-technical-writer-warszawa-other-af0e15ac) |
+| **Wire It** | Packet Core Technical Lead 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/wire-it/jobs/packet-core-technical-lead?utm_source=api) |
+| **Scalo** | Java Backend Developer 🆕 `Senior` | Wrocław | 🏠 Remote | 23 520–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/scalo-java-backend-developer-wroclaw-java) |
+| **Softswiss** | Ruby on Rails Developer – Middle 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/softswiss/jobs/ruby-on-rails-developer-middle?utm_source=api) |
+| **Pirxey** | Senior Angular Developer 🆕 `Senior` | Gdańsk, Warsaw, Kraków | 🏠 Remote | 10 000–22 400 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/pirxey-senior-angular-developer-gdansk-javascript-3d8162dd) |
+| **Surfe** | Senior Engineering Manager 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/surfe/jobs/senior-engineering-manager?utm_source=api) |
+| **Siegen HR Solutions** | Technology: Engineering Manager 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/siegen-hr-solutions-inc/jobs/technology-engineering-manager-9017057045?utm_source=api) |
+| **Contabo** | Technical Support Specialist (all genders) 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/contabo/jobs/technical-support-specialist-all-genders?utm_source=api) |
+| **EPAM Systems** | Senior/Lead Go Developer 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-lead-go-developer-wroclaw-go) |
+| **Peoplemore P.S.A.** | Senior IT Solution Architect 🆕 `Senior` | Kraków, Warsaw, Poznań +2 | 🏠 Remote | 25 200–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-it-solution-architect-krakow-architecture) |
+| **Flix SE** | Backend Software Engineer (m/f/d) 🆕 🇺🇦 `Mid` | Poland | 🏠 Remote | 14 952–19 992 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/backend-software-engineer-m-f-d-flix-se-remote) |
+| **Housecall Pro** | Staff Software Engineer I - Poland 🆕 `Senior` | Warsaw, Gdańsk, Katowice | 🏠 Remote | 33 439–39 556 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/housecall-pro-staff-software-engineer-i---poland-warszawa-go) |
+| **emagine Polska** | Senior OT Technical Analyst - Serialization Site Server / Line Controller 🆕 🇺🇦 `Senior` | Lisbon | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-ot-technical-analyst---serialization-site-server-line-controller-lisbon-other) |
+| **emagine Polska** | Junior OT Technical Analyst - Siemens UMC 🆕 🇺🇦 `Junior` | Lisbon | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-junior-ot-technical-analyst---siemens-umc-lisbon-other) |
+| **emagine Polska** | Fullstack .NET Developer (Angular) 🆕 🇺🇦 `Mid` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-fullstack-net-developer-angular--warszawa-net-b12fa23b) |
+| **emagine Polska** | Tech Lead 🆕 `Senior` | Lisbon | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-tech-lead-lisbon-java-fae6abc7) |
+| **Harvey Nash Technology** | Full Stack Engineer (Java/Angular/Node) 🆕 `Mid` | Kraków | 🏠 Remote | 21 840–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/harvey-nash-technology-full-stack-engineer-java-angular-node--krakow-java) |
+| **Appetiser Apps** | Junior Full-Stack Developer 🆕 🌍 `Junior` | Remote (EU / EMEA) | 🏠 Remote | 420–600 AUD/yr | 0d | [Apply](https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer?utm_source=api) |
 | **Nebius** | Senior HPC Cluster Engineer 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/nebius/jobs/senior-hpc-cluster-engineer?utm_source=api) |
+| **Tide** | Director of Engineering, KYX 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/tide/jobs/director-of-engineering-kyx?utm_source=api) |
+| **Future Processing** | Senior Android Developer 🆕 `Senior` | Poland | 🏠 Remote | 110–160 PLN/yr | 0d | [Apply](https://himalayas.app/companies/future-processing/jobs/senior-android-developer?utm_source=api) |
+| **GitLab** | Manager, Assigned Support Engineering (EMEA) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/gitlab-com/jobs/manager-assigned-support-engineering-emea?utm_source=api) |
 | **Cyclad** | C++/C Developer 🆕 `Mid` | Warsaw | 🏠 Remote | 18 816–23 520 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/cyclad-c-c-developer-warszawa-c) |
+| **Speechify** | Team Lead, Android Core Product - Warsaw, Poland 🆕 `Senior` | Poland | 🏠 Remote | 30 000–110 000 USD/yr | 0d | [Apply](https://himalayas.app/companies/speechify/jobs/team-lead-android-core-product-warsaw-poland?utm_source=api) |
+| **Speechify** | Tech Lead, Android Core Product - Katowice, Poland 🆕 `Senior` | Poland | 🏠 Remote | 30 000–110 000 USD/yr | 0d | [Apply](https://himalayas.app/companies/speechify/jobs/tech-lead-android-core-product-katowice-poland?utm_source=api) |
+| **Speechify** | Team Lead, Android Core Product - Katowice, Poland 🆕 `Senior` | Poland | 🏠 Remote | 30 000–110 000 USD/yr | 0d | [Apply](https://himalayas.app/companies/speechify/jobs/team-lead-android-core-product-katowice-poland?utm_source=api) |
+| **Speechify** | Team Lead, Android Core Product - Wrocław, Poland 🆕 `Senior` | Poland | 🏠 Remote | 30 000–110 000 USD/yr | 0d | [Apply](https://himalayas.app/companies/speechify/jobs/team-lead-android-core-product-wroclaw-poland?utm_source=api) |
+| **digetiers** | Knowledge Engineer / Ontologist (m/w/d) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/digetiers/jobs/knowledge-engineer-ontologist-m-w-d?utm_source=api) |
+| **HR Energy Recruitment Agency** | PV Design Engineer (UA) 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/hr-energy-recruitment-agency/jobs/pv-design-engineer-ua?utm_source=api) |
+| **First Advantage** | Lead Software Engineer 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/first-advantage/jobs/lead-software-engineer-3721338358?utm_source=api) |
+| **MTR Legal Rechtsanwälte** | Tech Lead / Solution Architect – Backend, Workflow Engine, SSO, Observability, Q 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/mtr-legal-rechtsanwalte/jobs/tech-lead-solution-architect-backend-workflow-engine-sso-observability-q?utm_source=api) |
+| **Hivex** | Senior Frontend developer 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/hivex/jobs/senior-frontend-developer-1838479912?utm_source=api) |
 | **BEST** | Java Software Engineer (Regular) 🆕 `Mid` | Gdynia, Warsaw, Kraków +7 | 🏠 Remote | 13 000–16 500 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/best-s-a--java-software-engineer-regular--gdynia-java-66c1439c) |
 | **Jabil** | Senior C++/Python Software Development Engineer 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/jabil/jobs/senior-c-python-software-development-engineer-4616836383?utm_source=api) |
 | **act digital** | Detection Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 11 760–20 160 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/act-digital-detection-engineer-warszawa-other) |
@@ -79,7 +114,6 @@ This is not legal advice.
 | **emagine Polska** | Senior Kotlim Multiplatform Developer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-kotlim-multiplatform-developer-warszawa-mobile) |
 | **ALGOTEQUE Innovation Hub** | PAS-X MES L2 Support Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://nofluffjobs.com/pl/job/pas-x-mes-l2-support-engineer-algoteque-innovation-hub-remote-1) |
 | **Team Connect** | Senior Frontend Developer 🆕 `Senior` | Warsaw | 🏠 Remote | 20 160–23 520 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/team-connect-senior-frontend-developer-warszawa-javascript-fbd60f79) |
-| **Edge One Solutions** | Senior Android / Kotlin Multiplatform Developer (KMP) \| Branża Logistyczna 🆕 `Senior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/edge-one-solutions-sp-z-o-o-senior-android-kotlin-multiplatform-developer-kmp-branza-logistyczna-warszawa-mobile) |
 | **TERG** | Tech Lead Scala (k/m) 🆕 `Senior` | Złotów | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/terg-s-a--tech-lead-scala-k-m--zlotow-scala) |
 | **Priority Pass Limited** | Senior Software Engineer 🆕 `Senior` | Kraków | 🏠 Remote | 26 880–30 240 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/priority-pass-limited-senior-software-engineer-krakow-java) |
 | **Sii** | Kotlin Developer (f/m/x) 🆕 `Senior` | Poznań, Warsaw, Bydgoszcz +11 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/sii-kotlin-developer-f-m-x--poznan-java-4d9b0b1f) |
@@ -156,11 +190,11 @@ This is not legal advice.
 | **Nexio Management** | Senior Fullstack Developer (.NET/React) (k/m/n) 🆕 `Senior` | Warsaw, Katowice | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/nexio-management-senior-fullstack-developer-net-react-k-m-n--warszawa-net) |
 | **Transition Technologies PSC** | Assembler Developer 🆕 `Senior` | Łódź, Kraków, Warsaw +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-assembler-developer-lodz-other-2c5d7b2f) |
 | **Ideamotive** | Senior PostgreSQL Developer / Database Engineer, ETL / NiFi (k/m) 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | 23 520–31 920 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-postgresql-developer-database-engineer-etl-nifi-k-m-ideamotive-remote) |
-| **emagine Polska** | Senior .NET Engineer - SmartGrants 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-net-engineer---smartgrants-warsaw-net) |
 | **Scalac** | Forward Deployed Engineer - North American hours 🆕 `Senior` | GDAŃSK | 🏠 Remote | 42 964–48 079 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/forward-deployed-engineer-north-american-hours-scalac-remote) |
 | **emagine Polska** | Sitecore Developer 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-sitecore-developer-warszawa-net) |
 | **TSS** | Node.js Developer 🆕 `Mid` | Warsaw | 🏠 Remote | 14 280–16 800 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tss-node-js-developer-warszawa-javascript-967c9d15) |
 | **emagine Polska** | Senior OT Technical Analyst 🆕 🇺🇦 `Senior` | Lisbon | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-ot-technical-analyst-lisbon-other) |
+| **Integral Solutions** | Senior Fullstack Mobile Engineer (KMP/Java) 🆕 `Senior` | Warsaw, Wrocław, Kraków +4 | 🏠 Remote | 31 243–33 475 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/integral-solutions-senior-fullstack-mobile-engineer-kmp-java--warszawa-java-569750bf) |
 | **TSS** | Architekt IT 🆕 `Mid` | Warsaw | 🏠 Remote | 17 640–20 160 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tss-architekt-it-warszawa-architecture-18f7bf06) |
 | **TSS** | Programista Java 🆕 `Mid` | Warsaw | 🏠 Remote | 12 600–15 120 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tss-programista-java-warszawa-java-713d65d5) |
 | **emagine Polska** | Lead Java Developer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska--java-developer-with-architecture-skills-m-f-d--warsaw-java) |
@@ -207,6 +241,7 @@ This is not legal advice.
 | **Valora Outcomes** | Senior Java Developer (Spring) 🆕 `Senior` | Warsaw, Gdańsk, Wrocław +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/valora-outcomes-sp-z-o-o--senior-java-developer-spring--warszawa-java) |
 | **Link Group** | Senior C++ Developer 🆕 `Senior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | 21 840–24 360 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/link-group-senior-c-developer-warszawa-c-899329ff) |
 | **Xebia** | Senior Go developer 🆕 `Senior` | Wrocław, Warsaw, Rzeszów +1 | 🏠 Remote | 20 160–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/xebia-senior-go-developer-wroclaw-go) |
+| **Rits Center** | Software Developer (Full-Stack / Lead Developer) 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–24 360 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/software-developer-full-stack-lead-developer-rits-center-remote-1) |
 | **Devire** | Inżynier/Architekt Microsoft BizTalk Server 2020 🆕 `Senior` | Poland | 🏠 Remote | 33 600–42 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/inzynier-architekt-microsoft-biztalk-server-2020-devire-remote) |
 | **Connectis_** | Software Engineer (Java/ ML/Python) 🆕 `Senior` | Warsaw | 🏠 Remote | 25 200–30 240 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/software-engineer-java-ml-python-connectis--remote) |
 | **Upvanta** | Senior Calypso Developer 🆕 `Senior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | 31 920–43 680 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/upvanta-sp-z-o-o--senior-calypso-developer-warszawa-other) |
@@ -261,49 +296,14 @@ This is not legal advice.
 | **Experis Manpower Group** | Java Developer 🆕 `Mid` | Warsaw | 🏠 Remote | 15 120–20 160 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/experis-manpower-group-java-developer-warszawa-java-5306fc1a) |
 | **BlueSoft** | Mid/Senior Boomi Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/bluesoft-mid-senior-boomi-engineer-warszawa-other-6a5329f6) |
 | **STX Next** | Forward Deployed Engineer 🆕 `Senior` | Poznań, Gdańsk, Warsaw +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/stx-next-forward-deployed-engineer-poznan-architecture) |
-| **Peoplemore P.S.A.** | Senior Java Developer (Spring / Gradle / Spock) 🆕 `Senior` | Warsaw, Poznań, Gdańsk +2 | 🏠 Remote | 20 160–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-java-developer-spring-gradle-spock--warszawa-java) |
-| **Peoplemore P.S.A.** | Senior Java Developer (Spring / Gradle /Kafka /Spock) 🆕 `Senior` | Warsaw, Poznań, Gdańsk +2 | 🏠 Remote | 20 160–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-java-developer-spring-gradle-kafka-spock--warszawa-java) |
-| **Pliant** | Engineering Manager - Authentication & Authorisation *remote* (m/f/d) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d) |
-| **REW Technology** | Always Hiring at REW Technology 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rew-technology/jobs/always-hiring-at-rew-technology?utm_source=api) |
-| **Supabase** | OrioleDB Deployment Engineer 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://jobicy.com/jobs/159380-orioledb-deployment-engineer) |
-| **Phantom** | Senior Software Engineer, Frontend 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 180 000–220 000 USD/yr | 0d | [Apply](https://jobicy.com/jobs/152539-senior-software-engineer-frontend) |
-| **Team Internet** | Senior System Engineer - (m/f/d) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/team-internet/jobs/senior-system-engineer-m-f-d?utm_source=api) |
-| **DocuSketch** | Principal Product Engineer 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/docusketch/jobs/principal-product-engineer?utm_source=api) |
-| **European Dynamics** | Business/Systems Analyst 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/european-dynamics/jobs/business-systems-analyst?utm_source=api) |
-| **Michael Page** | Android AOSP Developer - IT Contracting 🆕 `Senior` | Wrocław | 🏠 Remote | 20 160–23 520 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/android-aosp-developer-it-contracting-michael-page-remote) |
-| **Vistulo (for a major N. American bank)** | Senior Java Engineer (Trading Systems) 🆕 `Senior` | Kraków, Wrocław, Poznań +8 | 🏠 Remote | 45 360–50 400 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-java-engineer-trading-systems-vistulo-for-a-major-n-american-bank-remote) |
-| **CLYSO** | Software Engineer, Ceph Object Storage (C++) 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/clyso-gmbh/jobs/software-engineer-ceph-object-storage-c?utm_source=api) |
-| **Kyotu Technology** | Senior Java Fullstack Developer 🆕 `Senior` | Wrocław, Warsaw, Kraków +2 | 🏠 Remote | 19 200–24 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-java-fullstack-developer-wroclaw-java) |
-| **Coalition Technologies** | Shopify Developer 🆕 `Junior` | Los Angeles | 🏠 Remote | 11 718–24 126 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/coalition-technologies-shopify-developer-los-angeles-javascript) |
-| **Ness Solution** | Architekt Programista (Oracle) - energetyka 100% remote 🆕 `Senior` | Warsaw, Gdańsk, Kraków +2 | 🏠 Remote | 20 160–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/ness-solution-architekt-programista-oracle---energetyka-100-remote-warszawa-architecture) |
-| **Kyotu Technology** | Senior Technical Lead 🆕 `Senior` | Wrocław, Warsaw, Kraków +2 | 🏠 Remote | 26 800–35 280 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-technical-lead-wroclaw-python) |
-| **Coalition Technologies** | Front End Developer 🆕 `Junior` | Los Angeles | 🏠 Remote | 11 718–24 126 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/coalition-technologies-front-end-developer-los-angeles-javascript) |
-| **Coalition Technologies** | Laravel Developer 🆕 `Junior` | Los Angeles | 🏠 Remote | 11 718–24 126 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/coalition-technologies-laravel-developer-los-angeles-php) |
-| **Coalition Technologies** | BigCommerce Developer 🆕 `Junior` | Los Angeles | 🏠 Remote | 11 718–24 126 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/coalition-technologies-bigcommerce-developer-los-angeles-php) |
-| **Svitla Systems** | Tech Lead/Senior Front End Engineer 🆕 `Senior` | Warsaw, Kraków, Poznań +4 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/svitla-systems-tech-lead-senior-front-end-engineer-warszawa-javascript) |
-| **Fliff** | Senior Python Engineer, Integration 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/fliff/jobs/senior-python-engineer-integration-503649013?utm_source=api) |
-| **EditShare** | Senior Software Engineer - Storage Solutions 🆕 `Senior` | Poland | 🏠 Remote | 17 916–27 083 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-software-engineer-storage-solutions-editshare-remote) |
-| **The Codest** | Senior Backend Software Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 21 840–27 720 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/the-codest-senior-backend-software-engineer-warszawa-java) |
-| **EditShare** | Principal Engineer - Storage Solutions 🆕 `Senior` | Poland | 🏠 Remote | 28 333–38 333 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/principal-engineer-storage-solutions-editshare-remote) |
-| **Rublon** | Starszy Programista Python (k/m) 🆕 `Senior` | Kraków, Wrocław, Zielona Góra +2 | 🏠 Remote | 21 000–27 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/rublon-starszy-programista-python-k-m--krakow-python) |
-| **Rublon** | Programista Python (k/m) 🆕 `Mid` | Kraków, Wrocław, Zielona Góra +2 | 🏠 Remote | 14 500–20 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/rublon-programista-python-k-m--krakow-python) |
-| **EPAM Systems** | Intelligent Automation Solution Architect at EPAM 🆕 `Senior` | Łódź | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-intelligent-automation-solution-architect-at-epam-lodz-architecture) |
-| **Coalition Technologies** | WordPress Developer 🆕 `Mid` | Los Angeles | 🏠 Remote | 11 718–24 126 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/coalition-technologies-wordpress-developer-los-angeles-javascript) |
-| **Flosum** | Senior Node.js Developer (Poland) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/flosum/jobs/senior-node-js-developer-poland-9304253005?utm_source=api) |
-| **Affirm** | Senior Software Engineer, Backend (Card) 🆕 `Senior` | Poland | 🏠 Remote | 308 000–428 000 PLN/yr | 0d | [Apply](https://himalayas.app/companies/affirm/jobs/senior-software-engineer-backend-card-9702373509?utm_source=api) |
-| **Free2move** | Senior Developer Android (Onsite Paris or Remote) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/free2move/jobs/senior-developer-android-onsite-paris-or-remote-3825127803?utm_source=api) |
-| **iForce Connect** | Engineering Manager (Python) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/iforce-connect/jobs/engineering-manager-python?utm_source=api) |
-| **Kainos** | Workday Extend Developer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/kainos/jobs/workday-extend-developer-3311851533?utm_source=api) |
-| **emagine Polska** | .NET Engineer 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska--net-engineer--warszawa-net) |
-| **emagine Polska** | Senior Frontend Developer (.NET + Blazor) 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-frontend-developer-net-blazor--warszawa-javascript) |
-| **Surfe** | Senior Backend Engineer 🆕 `Senior` | Poland | 🏠 Remote | 80 000–100 000 EUR/yr | 0d | [Apply](https://himalayas.app/companies/surfe/jobs/senior-backend-engineer?utm_source=api) |
-| **Fliff** | Python Team Lead, Integration team 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/fliff/jobs/python-team-lead-integration-team?utm_source=api) |
-| **Coalition Technologies** | Magento Developer 🆕 `Mid` | Los Angeles | 🏠 Remote | 11 718–24 126 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/coalition-technologies-magento-developer-los-angeles-php) |
-| **Hivex** | Full Stack (Python & React) Developer 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/hivex/jobs/full-stack-python-react-developer-880151218?utm_source=api) |
-| **Scalo** | Android Developer with German 🆕 `Senior` | Wrocław | 🏠 Remote | 23 520–25 200 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/scalo-android-developer-with-german-wroclaw-mobile) |
-| **InPost** | Senior Technical Program Manager 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/inpost/jobs/senior-technical-program-manager?utm_source=api) |
-| **Housecall Pro** | Software Engineer II (Backend) - Poland 🆕 `Mid` | Warsaw, Kraków, Katowice | 🏠 Remote | 21 746–27 080 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/housecall-pro-software-engineer-ii-backend---poland-warszawa-go-cae9744b) |
-| **RemoDevs** | Senior Java Developer 🆕 `Senior` | Warsaw, Wrocław, Kraków +2 | 🏠 Remote | 22 316–26 780 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/remodevs-senior-java-developer-warszawa-java-36a6247b) |
+| **Pliant** | Engineering Manager - Authentication & Authorisation *remote* (m/f/d) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d) |
+| **REW Technology** | Always Hiring at REW Technology 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/rew-technology/jobs/always-hiring-at-rew-technology?utm_source=api) |
+| **Supabase** | OrioleDB Deployment Engineer 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://jobicy.com/jobs/159380-orioledb-deployment-engineer) |
+| **Phantom** | Senior Software Engineer, Frontend 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 180 000–220 000 USD/yr | 1d | [Apply](https://jobicy.com/jobs/152539-senior-software-engineer-frontend) |
+| **Team Internet** | Senior System Engineer - (m/f/d) 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/team-internet/jobs/senior-system-engineer-m-f-d?utm_source=api) |
+| **GitLab** | Professional Services Technical Architect, EMEA 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://remoteOK.com/remote-jobs/remote-professional-services-technical-architect-emea-gitlab-1138689) |
+| **DocuSketch** | Principal Product Engineer 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/docusketch/jobs/principal-product-engineer?utm_source=api) |
+| **European Dynamics** | Business/Systems Analyst 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/european-dynamics/jobs/business-systems-analyst?utm_source=api) |
 
 _Showing the newest 250 of 2047. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
 
@@ -312,8 +312,57 @@ _Showing the newest 250 of 2047. See all of them on the [website](https://maybaa
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Wintermeyer Ventures** | Senior Coding Expert, AI Trainer 🆕 `Senior` | Poland | 🏠 Remote | 100 USD/yr | 0d | [Apply](https://himalayas.app/companies/wintermeyer-ventures/jobs/senior-coding-expert-ai-trainer?utm_source=api) |
+| **TQLO** | AI Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 22 680–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--ai-engineer-warszawa-ai-b70c2d22) |
+| **TQLO** | Senior AI Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 36 960–45 360 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--senior-ai-engineer-warszawa-ai-510c504c) |
+| **Mercor** | AI Safety Specialist - Fully Remote \| Upto $62/hr 🆕 `Mid` | Poland | 🏠 Remote | 48–62 USD/yr | 0d | [Apply](https://himalayas.app/companies/mercor/jobs/ai-safety-specialist-fully-remote-upto-62-hr-1159019884?utm_source=api) |
+| **ellamind** | Research Engineer / Scientist, Agentic RL Post-Training (all genders) 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/ellamind/jobs/research-engineer-scientist-agentic-rl-post-training-all-genders?utm_source=api) |
+| **REW Technology** | Domain Architect - AI Networking 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-networking?utm_source=api) |
+| **REW Technology** | Principal Architect – HPC & AI (NVidia ecosystem) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rew-technology/jobs/principal-architect-hpc-ai-nvidia-ecosystem?utm_source=api) |
+| **EPAM Systems** | Data Software Engineer (Upskilling position for Python Developers) 🆕 `Senior` | Gdańsk | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-data-software-engineer-upskilling-position-for-python-developers--gdansk-data-457f0dc4) |
+| **DocuSketch** | AI/ML Engineer 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/docusketch/jobs/ai-ml-engineer?utm_source=api) |
+| **Mercor** | AI Safety Practitioner - Expert Evaluator 🆕 `Senior` | Poland | 🏠 Remote | 60–70 USD/yr | 0d | [Apply](https://himalayas.app/companies/mercor/jobs/ai-safety-practitioner-expert-evaluator-5119719114?utm_source=api) |
+| **REW Technology** | Senior SRE (AI Native) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rew-technology/jobs/senior-sre-ai-native?utm_source=api) |
+| **REW Technology** | Domain Architect - AI Compute (Nvidia ecosystem) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rew-technology/jobs/domain-architect-ai-compute-nvidia-ecosystem?utm_source=api) |
+| **Devire** | Senior Power Platform Developer (Power Automate & SharePoint) 🆕 `Senior` | Poland | 🏠 Remote | 21 840–26 040 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-power-platform-developer-power-automate-sharepoint-devire-remote) |
+| **Sixsentix Poland** | AI Agent Manager 🆕 `Senior` | Wrocław | 🏠 Remote | 15 000–22 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/ai-agent-manager-sixsentix-poland-remote-1) |
+| **Green Minds** | AI Engineer 🆕 `Mid` | Warsaw, Gdańsk, Poznań +2 | 🏠 Remote | 31 920–34 440 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/green-minds-sp-zo-o--ai-engineer-warszawa-ai) |
+| **Cyclad** | AWS Data Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 23 520–28 560 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/cyclad-aws-data-engineer-warszawa-data) |
+| **ALGOTEQUE Innovation Hub** | Azure Data Factory Support Specialist 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://nofluffjobs.com/pl/job/azure-data-factory-support-specialist-algoteque-innovation-hub-remote) |
+| **Kyotu Technology** | Senior AI Engineer (Multi-Agent Systems) 🆕 `Senior` | Wrocław, Warsaw, Poznań +2 | 🏠 Remote | 21 840–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-ai-engineer-multi-agent-systems--wroclaw-ai) |
+| **EER Poland** | Senior MySQL Database Administrator 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/eer-poland/jobs/senior-mysql-database-administrator?utm_source=api) |
+| **Kyotu Technology** | Senior Microsoft Fabric / Azure Data & AI Architect 🆕 `Senior` | Wrocław, Warsaw, Kraków +2 | 🏠 Remote | 28 560–35 280 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-microsoft-fabric-azure-data-ai-architect-wroclaw-ai) |
+| **EPAM Systems** | Generative AI Systems Architect 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-generative-ai-systems-architect-warsaw-architecture-29f8082e) |
+| **Kyotu Technology** | Senior AI Transformation Consultant 🆕 `Senior` | Wrocław, Warsaw, Kraków +2 | 🏠 Remote | 26 880–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-ai-transformation-consultant-wroclaw-ai) |
+| **Peoplemore P.S.A.** | Senior AI Architect / Generative AI Solution Architect (0.5 FTE) 🆕 `Senior` | Warsaw, Kraków, Poznań +2 | 🏠 Remote | 23 520–35 280 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-ai-architect-generative-ai-solution-architect-0-5-fte--warszawa-ai) |
+| **Peoplemore P.S.A.** | Senior AI Engineer / Generative AI Developer (LLM & AI Agents) 🆕 `Senior` | Warsaw, Kraków, Wrocław +2 | 🏠 Remote | 20 160–28 560 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-ai-engineer-generative-ai-developer-llm-ai-agents--warszawa-ai) |
+| **Peoplemore P.S.A.** | Senior Java Developer (Spring Boot /Hexagonal Architecture / AI-first) 🆕 `Senior` | Warsaw, Poznań, Gdańsk +2 | 🏠 Remote | 20 160–26 880 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-java-developer-spring-boot-hexagonal-architecture-ai-first--warszawa-java) |
+| **Peoplemore P.S.A.** | Senior IT Artificial Intelligence Architect 🆕 `Senior` | Kraków, Warsaw, Poznań +2 | 🏠 Remote | 25 200–36 960 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-it-artificial-intelligence-architect-krakow-ai) |
+| **EPAM Systems** | Senior Platform Engineer - Generative AI 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-platform-engineer---generative-ai-wroclaw-ai) |
+| **Peoplemore P.S.A.** | Senior IT Data Architect 🆕 `Senior` | Gdańsk, Poznań, Kraków +2 | 🏠 Remote | 25 200–35 280 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-it-data-architect-gdansk-data) |
+| **EPAM Systems** | Senior AI-Native Engineer 🆕 `Senior` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-ai-native-engineer-krakow-ai-b0e89f82) |
+| **EPAM Systems** | Lead Cloud Native Developer (Python & AI) 🆕 `Senior` | Poznań | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-cloud-native-developer-python-ai--poznan-python-9be79de2) |
+| **Kyotu Technology** | Senior Data & AI Governance Platform Engineer 🆕 `Senior` | Wrocław, Warsaw, Kraków +2 | 🏠 Remote | 25 200–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-data-ai-governance-platform-engineer-wroclaw-data) |
+| **TQLO** | Senior ML Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 25 200–26 880 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--senior-ml-engineer-warszawa-ai) |
+| **Cloudfide** | Junior Data Engineer 🆕 `Junior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-data-engineer-warszawa-data) |
+| **TQLO** | Data Quality Expert 🆕 `Senior` | Warsaw | 🏠 Remote | 33 600–42 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--data-quality-expert-warszawa-data) |
+| **emagine Polska** | Senior Data engineer 🆕 🇺🇦 `Senior` | Stockholm City | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-data-engineer-stockholm-city-data-994c1626) |
+| **emagine Polska** | Analityk Systemowy, Bankowość 🆕 🇺🇦 `Mid` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-analityk-systemowy-bankowosc-warszawa-analytics) |
+| **emagine Polska** | Business Analyst - Digital Product Development for Clinical Trials 🆕 🇺🇦 `Senior` | Madryt | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-business-analyst---digital-product-development-for-clinical-trials-madryt-analytics) |
+| **emagine Polska** | Internal Senior SME (Security Domain) 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-internal-senior-sme-security-domain--warsaw-analytics-f5af8f2f) |
+| **TQLO** | Data Architect 🆕 `Senior` | Warsaw | 🏠 Remote | 33 600–50 400 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--data-architect-warszawa-data) |
+| **Billennium** | Senior AI Data Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/billennium-senior-ai-data-engineer-warszawa-data-0d280933) |
+| **uvation** | Linux Infrastructure Engineer (Bare Metal, Storage & AI Factory Infrastructure) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/uvation/jobs/linux-infrastructure-engineer-bare-metal-storage-ai-factory-infrastructure-5316876973?utm_source=api) |
 | **act digital** | Senior System Analyst 🆕 `Senior` | Warsaw | 🏠 Remote | 24 360–32 760 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/act-digital-senior-system-analyst-warszawa-analytics) |
 | **Provectus** | Solutions Architect (AI, Python/Data) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/provectus/jobs/solutions-architect-ai-python-data-1527060130?utm_source=api) |
+| **InPost** | (Senior) Data Developer (m/f/d) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/inpost/jobs/senior-data-developer-m-f-d-677043611?utm_source=api) |
+| **Vezér Group** | AI Engineer (remote globally) 🆕 `Mid` | Poland | 🏠 Remote | 30 000–70 000 USD/yr | 0d | [Apply](https://himalayas.app/companies/vezer-group/jobs/ai-engineer-remote-globally-4117227228?utm_source=api) |
+| **Modash OÜ** | Senior Backend Engineer - Data Core (remote, Europe) 🆕 `Senior` | Poland | 🏠 Remote | 80 000–110 000 EUR/yr | 0d | [Apply](https://himalayas.app/companies/modash-ou/jobs/senior-backend-engineer-data-core-remote-europe?utm_source=api) |
+| **Modash OÜ** | Senior Software Engineer - Data Search (remote, Europe) 🆕 `Senior` | Poland | 🏠 Remote | 100 000–130 000 EUR/yr | 0d | [Apply](https://himalayas.app/companies/modash-ou/jobs/senior-software-engineer-data-search-remote-europe?utm_source=api) |
+| **EER Poland** | Senior Big Data & Time-Series Infrastructure Engineer 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/eer-poland/jobs/senior-big-data-time-series-infrastructure-engineer?utm_source=api) |
+| **MTR Legal Rechtsanwälte** | Applied AI Engineer – OCR, Dokumentenklassifikation, Extraktion, RAG/LLM, Evalua 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/mtr-legal-rechtsanwalte/jobs/applied-ai-engineer-ocr-dokumentenklassifikation-extraktion-rag-llm-evalua?utm_source=api) |
+| **Mercor** | Audiobook Reviewer - AI Trainer 🆕 `Junior` | Poland | 🏠 Remote | 15–20 USD/yr | 0d | [Apply](https://himalayas.app/companies/mercor/jobs/audiobook-reviewer-ai-trainer?utm_source=api) |
+| **Veeva Systems** | Data Scientist - Analytics Business Consulting 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/veeva-systems/jobs/data-scientist-analytics-business-consulting?utm_source=api) |
 | **Nvidia** | Senior Software Developer, AI Networking 🆕 `Senior` | Poland | 🏠 Remote | 292 500–507 000 PLN/yr | 0d | [Apply](https://himalayas.app/companies/nvidia/jobs/senior-software-developer-ai-networking-7387580878?utm_source=api) |
 | **Spyrosoft** | Senior Snowflake Engineer 🆕 `Senior` | Warsaw, Wrocław, Kraków +2 | 🏠 Remote | 25 200–30 240 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/spyrosoft-senior-snowflake-engineer-warszawa-data-11ab609c) |
 | **Aon** | Azure Data Engineer 🆕 `Mid` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/aon-azure-data-engineer-krakow-data) |
@@ -321,7 +370,6 @@ _Showing the newest 250 of 2047. See all of them on the [website](https://maybaa
 | **Aon** | ServiceNow Application Portfolio & Governance Analyst 🆕 `Mid` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/aon-servicenow-application-portfolio-governance-analyst-krakow-analytics) |
 | **eConsulting** | Data & Analytics Consultant 🆕 `Senior` | Warsaw, Gdańsk, Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/econsulting-sp-z-o-o--data-analytics-consultant-warszawa-data) |
 | **Edge One Solutions** | Senior Python Developer (AI) 🆕 `Senior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/edge-one-solutions-sp-z-o-o-senior-python-developer-ai--warszawa-python) |
-| **emagine Polska** | Senior Data Engineer 🆕 `Senior` | Warsaw, Gdańsk, Kraków +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-data-engineer-warszawa-data-9ce1584c) |
 | **Spyrosoft** | Google Cloud Data Platform Engineer 🆕 `Senior` | Warsaw, Wrocław, Kraków +2 | 🏠 Remote | 18 480–26 880 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/spyrosoft-google-cloud-data-platform-engineer-warszawa-data) |
 | **StrategicsIQ** | AI Consultant (Junior / Mid / Senior) – C++ \| Python \| PySpark 🆕 `Senior` | Poland | 🏠 Remote | 18 480–37 800 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/strategicsiq-ai-consultant-junior-mid-senior---c-python-pyspark-poland-remote-other) |
 | **Spyrosoft** | BI / Data Engineer 🆕 `Senior` | Warsaw, Wrocław, Kraków +2 | 🏠 Remote | 16 800–26 880 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/spyrosoft-bi-data-engineer-warszawa-data-87057a1d) |
@@ -514,63 +562,47 @@ _Showing the newest 250 of 2047. See all of them on the [website](https://maybaa
 | **TQLO** | Big Data Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 26 880–31 920 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--big-data-engineer-warszawa-data-444e9fa7) |
 | **TQLO** | AI Implementation Engineer (Forward Deployed Engineer) 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--ai-implementation-engineer-forward-deployed-engineer--warszawa-ai) |
 | **Upvanta** | Data Scientist / Data Analyst 🆕 `Mid` | Warsaw, Kraków, Wrocław +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/upvanta-sp-z-o-o--data-scientist-data-analyst-warszawa-data-cf554977) |
-| **in4ge** | GCP AI Solution Architect / Tech Lead 🆕 `Senior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | 23 520–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--gcp-ai-solution-architect-tech-lead-warszawa-architecture) |
-| **in4ge** | AI Engineer (GCP \| Python) 🆕 `Senior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--ai-engineer-gcp-python--warszawa-ai) |
-| **P&P Solutions** | Analityk Biznesowo-Systemowy 🆕 `Mid` | Warsaw | 🏠 Remote | 15 960–17 640 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/p-p-solutions-analityk-biznesowo-systemowy-warszawa-analytics-3a9d3fe1) |
-| **Silent Eight** | AI Solutions Consultant 🆕 `Senior` | Warsaw, Kraków, Wrocław +2 | 🏠 Remote | 25 000–35 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/silent-eight-ai-solutions-consultant-warszawa-ai) |
-| **in4ge** | Cloud AI Engineer 🆕 `Mid` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | 26 880–35 280 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--cloud-ai-engineer-warszawa-ai) |
-| **On The Spot Development** | Senior Backend & AI Engineer (Python) 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/on-the-spot-development-senior-backend-ai-engineer-python--warszawa-python) |
-| **Vistulo** | Senior Business Analyst/Product Owner - eFX trading 🆕 `Senior` | Warsaw, Kraków, Poznań +2 | 🏠 Remote | 33 600–40 320 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/vistulo-senior-business-analyst-product-owner---efx-trading-warszawa-analytics) |
-| **Vistulo** | Business Analyst/Product Owner - Payments 🆕 `Senior` | Warsaw, Kraków, Poznań +2 | 🏠 Remote | 33 600–40 320 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/vistulo-business-analyst-product-owner---payments-warszawa-analytics) |
-| **Altimi** | Data Engineer – Speech Data Sourcing 🆕 `Senior` | Wrocław, Kraków, Poznań +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/altimi-data-engineer---speech-data-sourcing-wroclaw-data) |
-| **RITS** | Data Engineer (Java) 🆕 `Mid` | Warsaw | 🏠 Remote | 23 520–27 720 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/rits-data-engineer-java--warszawa-data) |
-| **Team Connect** | SAP Hybris Business and System Analyst 🆕 `Senior` | Warsaw | 🏠 Remote | 19 000–20 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/team-connect-sap-hybris-business-and-system-analyst-warszawa-analytics) |
-| **Antal** | Data Analytics Consultant 🆕 `Mid` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/antal-sp-z-o-o--data-analytics-consultant-warszawa-analytics) |
-| **DataArt** | Data Architect 🆕 `Senior` | Wrocław, Warsaw, Lublin +2 | 🏠 Remote | 51 000–55 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/dataart-data-architect-wroclaw-data-bcfcbbb8) |
-| **B2B.Net** | Architekt Rozwiązań AI (k/m/x) 🆕 `Mid` | Poland | 🏠 Remote | 145–155 zł netto (+ VAT) / godz. | 0d | [Apply](https://www.pracuj.pl/praca/architekt-rozwiazan-ai-k-m-x-warszawa,oferta,1005261483) |
-| **Awareson** | Senior Data Engineer with Java 🆕 `Senior` | Warsaw | 🏠 Remote | 28 560–35 280 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/awareson-sp-z-o-o--senior-data-engineer-with-java-warszawa-data) |
-| **Cloudfide** | Junior Software AI Engineer 🆕 `Junior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/cloudfide-spolka-z-ograniczona-odpowiedzialnoscia-junior-software-ai-engineer-warszawa-python) |
-| **DataArt** | Data Architect with Travel Experience 🆕 `Senior` | Wrocław, Warsaw, Lublin +2 | 🏠 Remote | 40 000–51 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/dataart-data-architect-with-travel-experience-wroclaw-data-b4b8266f) |
-| **TSS** | Analityk IT – Specjalista ds. systemów EZD 🆕 `Mid` | Warsaw | 🏠 Remote | 13 440–15 960 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tss-analityk-it---specjalista-ds-systemow-ezd-warszawa-analytics) |
-| **DataRiseLab** | Senior Data & AI Engineer (ze ścieżką na Data & AI Architect) 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-data-ai-engineer-ze-sciezka-na-data-ai-architect-datariselab-remote) |
-| **ASTEK Polska** | Data Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 21 840–26 880 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/astek-polska-data-engineer-warszawa-data-08a4b895) |
-| **ITFS** | Business Analyst 🆕 `Senior` | Warsaw | 🏠 Remote | 20 160–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/itfs-business-analyst-warszawa-analytics-8ffdadd4) |
-| **B2Bnetwork** | Architekt Rozwiązań AI (k/m/x) 🆕 `Senior` | Warsaw | 🏠 Remote | 24 360–26 040 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/b2bnetwork-architekt-rozwiazan-ai-k-m-x--warszawa-ai) |
-| **apreel** | Analityk Systemowy 🆕 `Mid` | Warsaw | 🏠 Remote | 21 840–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/apreel-analityk-systemowy-warszawa-analytics) |
-| **Billennium** | Senior AI Data Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/billennium-senior-ai-data-engineer-warszawa-data-558ffdd9) |
-| **Entrada AI** | Senior Databricks Engineer 🆕 `Senior` | Bukareszt, Kluż-Napoka, Timisoara +2 | 🏠 Remote | 26 880–35 280 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/entrada-ai-senior-databricks-engineer-bukareszt-data-857ac7c9) |
-| **Onwelo** | Senior ML Engineer/AI Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 26 880–31 920 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/onwelo-senior-ml-engineer-ai-engineer-warszawa-ai) |
-| **RemoDevs** | Senior AI Native Engineer 🆕 `Senior` | Warsaw, Kraków, Gdańsk | 🏠 Remote | 26 880–36 960 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/remodevs-senior-ai-native-engineer-warszawa-ai) |
-| **Itelence** | AI/ML Architect 🆕 `Senior` | Warsaw | 🏠 Remote | 28 560–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/itelence-ai-ml-architect-warszawa-architecture) |
-| **B2Bnetwork** | Team Leasing - Oracle (k/m/x) 🆕 `Senior` | Warsaw | 🏠 Remote | 16 800–18 480 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/b2bnetwork-team-leasing---oracle-k-m-x--warszawa-data) |
-| **Upvanta** | Data Engineer (Spark) 🆕 `Senior` | Wrocław, Warsaw, Gdańsk +2 | 🏠 Remote | 25 200–27 300 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/upvanta-sp-z-o-o--data-engineer-spark--wroclaw-data-af65b071) |
-| **Billennium** | Analityk systemowy (systemy podatkowe) 🆕 `Mid` | Lublin | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/billennium-analityk-systemowy-systemy-podatkowe--lublin-analytics) |
-| **Exerizon** | AI Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 16 800–24 360 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/ai-engineer-exerizon-remote) |
-| **B2Bnetwork** | Analityk Biznesowo-Systemowy – KYC/AML (f/m/x) 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/b2bnetwork-analityk-biznesowo-systemowy---kyc-aml-f-m-x--wroclaw-analytics) |
-| **Vistulo** | Business Analyst / Product Owner - Murex Back-Office (Confirmations) 🆕 `Senior` | Warsaw, Kraków, Poznań +2 | 🏠 Remote | 33 600–40 320 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/vistulo-business-analyst-product-owner---murex-back-office-confirmations--warszawa-analytics) |
-| **Experis Manpower Group** | AI Software Delivery Consultant 🆕 `Senior` | Warsaw | 🏠 Remote | 33 600–36 960 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/experis-manpower-group-ai-software-delivery-consultant-warszawa-ai) |
-| **Experis Manpower Group** | Data Engineer with German 🆕 `Mid` | Warsaw | 🏠 Remote | 20 160–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/experis-manpower-group-data-engineer-with-german-warszawa-data-9e8e1865) |
-| **Sii** | Data Engineer with Microsoft Fabric (f/m/x) 🆕 `Senior` | Kraków, Katowice, Łódź +11 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/sii-data-engineer-with-microsoft-fabric-f-m-x--krakow-data-66e2c170) |
-| **Software Mind** | [ISO] Test Engineer (AI skilled) 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/software-mind/jobs/iso-test-engineer-ai-skilled?utm_source=api) |
-| **IN4GE** | Senior Azure DevOps Engineer (Databricks) 🆕 `Senior` | Poland | 🏠 Remote | 130–160 zł netto (+ VAT) / godz. | 0d | [Apply](https://www.pracuj.pl/praca/senior-azure-devops-engineer-databricks-warszawa-poznanska-16-4,oferta,1005261177) |
-| **Atotech Poland** | AI Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://www.pracuj.pl/praca/ai-engineer-poznan-pastelowa-8,oferta,1005261173) |
-| **RITS** | Senior Data Platform Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 27 403–41 105 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/rits-senior-data-platform-engineer-warszawa-data) |
-| **Antal** | Analityk IT 🆕 `Mid` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/antal-sp-z-o-o--analityk-it-krakow-analytics) |
-| **Antal** | Senior Business Analyst with loyalty experience 🆕 `Senior` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/antal-sp-z-o-o--senior-business-analyst-with-loyalty-experience-krakow-analytics) |
-| **Billennium** | Analityk systemowy 🆕 `Mid` | Lublin | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/billennium-analityk-systemowy-lublin-analytics-5f3c9e54) |
-| **ITLT** | Lead Database Administrator 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/itlt-lead-database-administrator-warszawa-data) |
-| **YourITeams** | Senior AI-Native Full-Stack Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 24 000–30 400 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/youriteams-senior-ai-native-full-stack-engineer-warszawa-java) |
-| **Awareson** | Power BI Developer 🆕 `Mid` | Warsaw | 🏠 Remote | 15 120–18 480 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/awareson-sp-z-o-o--power-bi-developer-warszawa-analytics-285721ba) |
-| **Billennium** | Analityk Biznesowy - IT 🆕 `Mid` | Lublin | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/billennium-analityk-biznesowy---it-lublin-analytics) |
 
-_Showing the newest 250 of 2223. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
+_Showing the newest 250 of 2237. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
 
 
 ## 🛡️ DevOps, Cloud & Security
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Billennium** | Senior DevOps / Cloud Engineer (Software Engineering and ML background) 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/billennium-senior-devops-cloud-engineer-software-engineering-and-ml-background--warszawa-devops) |
+| **Аrctic7** | ⚪️ Software Architect — Network Router OS (Unix) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rctic7/jobs/software-architect-network-router-os-unix?utm_source=api) |
+| **Scalo** | Senior Platform Engineer (AWS) 🆕 `Senior` | Poland | 🏠 Remote | 26 040–27 720 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-platform-engineer-aws-scalo-remote) |
+| **Аrctic7** | Network Software Developer 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rctic7/jobs/network-software-developer?utm_source=api) |
+| **dmTECH Polska** | Senior System Engineer z j. niemieckim - Real Estate Management (B2B) 🆕 `Senior` | Wrocław, Warsaw, Kraków +7 | 🏠 Remote | 25 200–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/dmtech-polska-senior-system-engineer-z-j-niemieckim---real-estate-management-b2b--wroclaw-devops) |
+| **Gnosis** | Senior Security Engineer (Remote from Europe) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/gnosis/jobs/senior-security-engineer-remote-from-europe?utm_source=api) |
+| **Customertimes** | JR-235314 MS Azure Integration Developer Senior 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/customertimes/jobs/jr-235314-ms-azure-integration-developer-senior?utm_source=api) |
+| **REW Technology** | Senior Cloud Architect — Azure Migration & Modernization 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rew-technology/jobs/senior-cloud-architect-azure-migration-modernization?utm_source=api) |
+| **Veeva Systems** | Senior Technical Consultant - R&D Cloud Solutions 🆕 `Senior` | Poland | 🏠 Remote | 240 000–380 000 PLN/yr | 0d | [Apply](https://himalayas.app/companies/veeva-systems/jobs/senior-technical-consultant-r-d-cloud-solutions?utm_source=api) |
+| **MARGO** | Network Reliability Engineer 🆕 `Mid` | Poland | 🏠 Remote | 200–250 PLN/yr | 0d | [Apply](https://himalayas.app/companies/margo/jobs/network-reliability-engineer?utm_source=api) |
+| **Dawid Wierciak Flow to Grow** | Solution Manager - Integrated Security Services 🆕 `Senior` | Warsaw, Poznań, Wrocław +2 | 🏠 Remote | 23 520–31 920 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/dawid-wierciak-flow-to-grow-solution-manager---integrated-security-services-warszawa-security) |
+| **Dawid Wierciak Flow to Grow** | Solution Manager Third-Party Security Solutions 🆕 `Senior` | Kraków, Warsaw, Gdańsk +2 | 🏠 Remote | 23 520–31 920 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/dawid-wierciak-flow-to-grow-solution-manager-third-party-security-solutions-krakow-security) |
+| **Dawid Wierciak Flow to Grow** | Solution Manager - Converged Security 🆕 `Senior` | Kraków, Warsaw, Poznań +2 | 🏠 Remote | 23 520–31 920 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/dawid-wierciak-flow-to-grow-solution-manager---converged-security-krakow-security) |
+| **Аrctic7** | 🟢 Linux Systems Software Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rctic7/jobs/linux-systems-software-engineer?utm_source=api) |
+| **Kyotu Technology** | Cloud Architect Microsoft Azure (German Speaking) 🆕 `Senior` | Wrocław, Warsaw, Kraków +2 | 🏠 Remote | 25 200–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-cloud-architect-microsoft-azure-german-speaking--wroclaw-other) |
+| **EPAM Systems** | Jira Administrator & Application Support Specialist 🆕 `Mid` | Gdańsk | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-jira-administrator-application-support-specialist-gdansk-admin) |
+| **EPAM Systems** | Senior DevOps Engineer - Web Infrastructure & CDN 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-cloudflare-network-security-engineer-warsaw-devops) |
+| **EPAM Systems** | Senior Application Security Engineer 🆕 `Senior` | Katowice | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-application-security-engineer-katowice-security) |
+| **EPAM Systems** | Atlassian Technical Lead 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-atlassian-technical-lead-wroclaw-admin) |
+| **Peoplemore P.S.A.** | Senior IT Infrastructure Architect 🆕 `Senior` | Kraków, Warsaw, Poznań +2 | 🏠 Remote | 25 200–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--senior-it-infrastructure-architect-krakow-architecture) |
+| **emagine Polska** | Sharepoint SME / Devops 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-sharepoint-sme-devops-warsaw-devops) |
+| **Appliscale** | Senior Cloud Database Engineer 🆕 `Senior` | Kraków | 🏠 Remote | 23 000–28 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/appliscale-senior-cloud-database-engineer-krakow-devops) |
+| **Appliscale** | Senior Incident Commander - Singapore Time Zone 🆕 `Senior` | Kraków | 🏠 Remote | 20 000–24 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/appliscale-senior-incident-commander---singapore-time-zone-krakow-security) |
+| **emagine Polska** | Security Operations Expert with German 🆕 `Senior` | Warsaw, Gdańsk, Poznań +1 | 🏠 Remote | 23 520–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-security-operations-expert-with-german-warszawa-other) |
+| **Appliscale** | Senior Incident Commander - GMT Time Zone 🆕 `Senior` | Kraków | 🏠 Remote | 20 000–24 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/appliscale-senior-incident-commander---gmt-time-zone-krakow-devops) |
+| **Unisystech Consulting** | DevOps Engineer (IVR/contact center) 🆕 `Mid` | Warsaw, Kraków, Katowice | 🏠 Remote | 24 024–27 384 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/devops-engineer-ivr-contact-center-unisystech-consulting-remote) |
+| **AVSystem** | Site Reliability Engineer 🆕 `Mid` | Kraków | 🏠 Remote | 20 000–30 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/avsystem-site-reliability-engineer-krakow-devops-bd541aba) |
+| **emagine Polska** | (Senior) Netzwerk- & Security Engineer - Fortinet / Aruba / Cisco (m/w/d) 🆕 🇺🇦 `Senior` | Berlin | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska--senior-netzwerk--security-engineer---fortinet-aruba-cisco-m-w-d--berlin-admin) |
+| **emagine Polska** | PAM Platform Engineer 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-pam-platform-engineer-warszawa-security) |
 | **act digital** | Senior DevOps Engineer – Cloud Native / Kubernetes 🆕 `Senior` | Warsaw | 🏠 Remote | 21 840–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/act-digital-senior-devops-engineer---cloud-native-kubernetes-warszawa-devops) |
+| **Auditdata** | DevOps Engineer (Azure) 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/auditdata/jobs/devops-engineer-azure?utm_source=api) |
+| **Addepto** | Senior Java Developer (Platform Modernization) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/addepto/jobs/senior-java-developer-platform-modernization?utm_source=api) |
+| **Veeva Systems** | IT Consultant - Solutions Architect - Cloud CRM 🆕 `Senior` | Poland | 🏠 Remote | 18 000 000–33 000 000 HUF/yr | 0d | [Apply](https://himalayas.app/companies/veeva-systems/jobs/it-consultant-solutions-architect-cloud-crm?utm_source=api) |
 | **N-iX** | Middle System Administrator (IST Time Zone) (#6075) 🆕 `Mid` | Kraków | 🏠 Remote | 9 591–10 961 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/n-ix-middle-system-administrator-ist-time-zone-6075--krakow-support) |
 | **Acaisoft Poland** | AI Security Engineer (Mobile Red Teaming) 🆕 `Senior` | Warsaw | 🏠 Remote | 28 560–36 960 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/ai-security-engineer-mobile-red-teaming-acaisoft-poland-remote) |
 | **Polcode** | Azure Platform Engineer (Enterprise AI & Cloud Architecture) \| Project-based \| ASAP 🆕 `Senior` | Warsaw | 🏠 Remote | 16 800–26 880 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/polcode-azure-platform-engineer-enterprise-ai-cloud-architecture-project-based-asap-warszawa-devops) |
@@ -650,7 +682,6 @@ _Showing the newest 250 of 2223. See all of them on the [website](https://maybaa
 | **emagine Polska** | DevOps Engineer (Platform Engineering) 🆕 🇺🇦 `Senior` | Kuala Lumpur | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-devops-engineer-platform-engineering--kuala-lumpur-devops) |
 | **emagine Polska** | Network & Security Engineer 🆕 🇺🇦 `Senior` | Kuala Lumpur | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-network-security-engineer-kuala-lumpur-admin) |
 | **EPAM Systems** | Lead Agent Identity Engineer 🆕 `Senior` | Łódź | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-agent-identity-engineer-lodz-security) |
-| **EPAM Systems** | Senior SecOps Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-secops-engineer-warsaw-security-fca17207) |
 | **EPAM Systems** | Lead Security / Policy Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-security-policy-engineer-warsaw-security) |
 | **emagine Polska** | Datacenter Network Architect 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-datacenter-network-architect-warsaw-admin) |
 | **emagine Polska** | IoT Support Engineer (LoRaWAN, APN & Mobile Private Networks) (h/f) 🆕 🇺🇦 `Mid` | Paris | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-iot-support-engineer-lorawan-apn-mobile-private-networks-h-f--paris-admin) |
@@ -710,6 +741,8 @@ _Showing the newest 250 of 2223. See all of them on the [website](https://maybaa
 | **Billennium** | Starszy Programista .NET z Azure 🆕 `Senior` | Lublin | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/billennium-starszy-programista-net-z-azure-lublin-net) |
 | **Spyrosoft** | IAM Technical Architect with German 🆕 `Senior` | Wrocław | 🏠 Remote | 28 560–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/spyrosoft-iam-technical-architect-with-german-wroclaw-security) |
 | **QualityMinds** | Senior DevOps Engineer with German 🆕 `Senior` | Warsaw | 🏠 Remote | 27 000–32 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/qualityminds-senior-devops-engineer-with-german-warszawa-devops) |
+| **Acaisoft** | Platform Security Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 28 560–36 960 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/platform-security-engineer-acaisoft-remote) |
+| **Acaisoft** | Platform Security Architect 🆕 `Senior` | Warsaw | 🏠 Remote | 31 920–43 680 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/platform-security-architect-acaisoft-remote) |
 | **Axabee** | Network Administrator 🆕 `Mid` | Opole, Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/axabee-network-administrator-opole-admin-c7919701) |
 | **Antal** | Azure Data Platform Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 21 840–25 200 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/antal-sp-z-o-o--azure-data-platform-engineer-warszawa-devops) |
 | **ONITO** | DevOps Engineer (k/m/x) 🆕 `Mid` | Warsaw | 🏠 Remote | 12 000–16 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/devops-engineer-k-m-x-onito-remote) |
@@ -737,27 +770,29 @@ _Showing the newest 250 of 2223. See all of them on the [website](https://maybaa
 | **Modivo Platform** | DevOps Engineer (m/f) 🆕 `Mid` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/modivo-platform-devops-engineer-m-f--wroclaw-devops) |
 | **in4ge** | Application Security Engineer (SAST / Secure Coding) 🆕 `Mid` | Warsaw, Poznań, Kraków +2 | 🏠 Remote | 21 840–28 560 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--application-security-engineer-sast-secure-coding--warszawa-security) |
 | **Andersen** | Applications Support Expert (Salesforce.com, SAP ERP) 🆕 `Senior` | Warsaw, Kraków, București +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/andersen-applications-support-expert-salesforce-com-sap-erp--warszawa-support) |
-| **Pliant** | Platform Infrastructure Engineer EU/UK remote (m/f/d) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d) |
-| **Pliant** | Security Engineer *EU/UK remote* (m/f/d) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d) |
-| **Gnosis** | Senior DevOps Engineer (Remote from Europe) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/gnosis/jobs/senior-devops-engineer-remote-from-europe?utm_source=api) |
-| **emagine Polska** | Senior Infrastructure Architect (D365) 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-infrastructure-architect-d365--warszawa-architecture-85499dee) |
-| **Kyotu Technology** | Senior DevOps Engineer 🆕 `Senior` | Wrocław, Warsaw | 🏠 Remote | 18 480–26 880 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-devops-engineer-wroclaw-devops-86a64e15) |
-| **Duna House Holding Nyrt.** | Linux rendszergazda / Üzemeltető 🆕 `Mid` | Budapest | 🏠 Remote | 12 032–14 438 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/linux-rendszergazda-uzemelteto-duna-house-holding-nyrt--remote) |
-| **Synerise** | Senior DevOps Engineer 🆕 `Senior` | Kraków, Wrocław, Gdańsk +1 | 🏠 Remote | 24 000–30 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/synerise-senior-devops-engineer-krakow-devops) |
-| **Alpaca** | Staff Software Engineer - Corporate Actions & Security Master 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/alpaca/jobs/staff-software-engineer-corporate-actions-security-master?utm_source=api) |
-| **TechBiz Global** | Senior Backend Developer (Node.js + DevOps) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/techbiz-global/jobs/senior-backend-developer-node-js-devops?utm_source=api) |
-| **Ciklum** | DevOps Engineer 🆕 `Mid` | Gdańsk, Wrocław | 🏠 Remote | 17 177–20 756 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/ciklum-devops-engineer-gdansk-devops) |
-| **EPAM Systems** | Senior AWS Connect Developer 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-aws-connect-developer-wroclaw-devops) |
-| **EPAM Systems** | Lead Cloud Native Developer 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-cloud-native-developer-wroclaw-devops-3ac3cedf) |
-| **EPAM Systems** | SAP S/4HANA Public Cloud Solution Architect 🆕 `Senior` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-sap-s-4hana-public-cloud-solution-architect-krakow-architecture-7573efeb) |
-| **EPAM Systems** | Senior Identity and Access Management Engineer (PAM) 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-identity-and-access-management-engineer-pam--wroclaw-security) |
-| **EPAM Systems** | Lead Full Stack Security Engineer 🆕 `Senior` | Katowice | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-full-stack-security-engineer-katowice-security) |
-| **REW Technology** | Senior Microsoft Support Engineer (Azure & M365) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/rew-technology/jobs/senior-microsoft-support-engineer-azure-m365?utm_source=api) |
-| **emagine Polska** | Platform Engineer / DevOps 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-platform-engineer-devops-warsaw-devops) |
-| **Akamai Technologies** | Security Architect 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/akamai-technologies/jobs/security-architect?utm_source=api) |
-| **emagine Polska** | Cloud Platform Engineer with HPC expertise 🆕 `Senior` | Bucharest | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska--cloud-platform-engineer-with-hpc-expertise-bucharest-devops) |
-| **Digital Forms** | Azure DevOps Engineer 🆕 `Senior` | Poland | 🏠 Remote | 120–180 PLN/yr | 0d | [Apply](https://himalayas.app/companies/digitalforms/jobs/azure-devops-engineer?utm_source=api) |
-| **Sporty Group** | Offensive Security Engineer 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/sporty-group/jobs/offensive-security-engineer?utm_source=api) |
+| **Pliant** | Platform Infrastructure Engineer EU/UK remote (m/f/d) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d) |
+| **Pliant** | Security Engineer *EU/UK remote* (m/f/d) 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d) |
+| **Gnosis** | Senior DevOps Engineer (Remote from Europe) 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/gnosis/jobs/senior-devops-engineer-remote-from-europe?utm_source=api) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Gemany \| Remote 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691) |
+| **Grafana Labs** | Senior Software Engineer - Databases SRE \| Sweden \| Remote 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690) |
+| **emagine Polska** | Senior Infrastructure Architect (D365) 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-infrastructure-architect-d365--warszawa-architecture-85499dee) |
+| **Kyotu Technology** | Senior DevOps Engineer 🆕 `Senior` | Wrocław, Warsaw | 🏠 Remote | 18 480–26 880 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-devops-engineer-wroclaw-devops-86a64e15) |
+| **Duna House Holding Nyrt.** | Linux rendszergazda / Üzemeltető 🆕 `Mid` | Budapest | 🏠 Remote | 12 032–14 438 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/linux-rendszergazda-uzemelteto-duna-house-holding-nyrt--remote) |
+| **Synerise** | Senior DevOps Engineer 🆕 `Senior` | Kraków, Wrocław, Gdańsk +1 | 🏠 Remote | 24 000–30 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/synerise-senior-devops-engineer-krakow-devops) |
+| **Alpaca** | Staff Software Engineer - Corporate Actions & Security Master 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/alpaca/jobs/staff-software-engineer-corporate-actions-security-master?utm_source=api) |
+| **TechBiz Global** | Senior Backend Developer (Node.js + DevOps) 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/techbiz-global/jobs/senior-backend-developer-node-js-devops?utm_source=api) |
+| **Ciklum** | DevOps Engineer 🆕 `Mid` | Gdańsk, Wrocław | 🏠 Remote | 17 177–20 756 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/ciklum-devops-engineer-gdansk-devops) |
+| **EPAM Systems** | Senior AWS Connect Developer 🆕 `Senior` | Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-aws-connect-developer-wroclaw-devops) |
+| **EPAM Systems** | Lead Cloud Native Developer 🆕 `Senior` | Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-cloud-native-developer-wroclaw-devops-3ac3cedf) |
+| **EPAM Systems** | SAP S/4HANA Public Cloud Solution Architect 🆕 `Senior` | Kraków | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-sap-s-4hana-public-cloud-solution-architect-krakow-architecture-7573efeb) |
+| **EPAM Systems** | Senior Identity and Access Management Engineer (PAM) 🆕 `Senior` | Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-identity-and-access-management-engineer-pam--wroclaw-security) |
+| **EPAM Systems** | Lead Full Stack Security Engineer 🆕 `Senior` | Katowice | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-full-stack-security-engineer-katowice-security) |
+| **REW Technology** | Senior Microsoft Support Engineer (Azure & M365) 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/rew-technology/jobs/senior-microsoft-support-engineer-azure-m365?utm_source=api) |
+| **emagine Polska** | Platform Engineer / DevOps 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-platform-engineer-devops-warsaw-devops) |
+| **Akamai Technologies** | Security Architect 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/akamai-technologies/jobs/security-architect?utm_source=api) |
+| **emagine Polska** | Cloud Platform Engineer with HPC expertise 🆕 `Senior` | Bucharest | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska--cloud-platform-engineer-with-hpc-expertise-bucharest-devops) |
+| **Digital Forms** | Azure DevOps Engineer 🆕 `Senior` | Poland | 🏠 Remote | 120–180 PLN/yr | 1d | [Apply](https://himalayas.app/companies/digitalforms/jobs/azure-devops-engineer?utm_source=api) |
+| **Sporty Group** | Offensive Security Engineer 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/sporty-group/jobs/offensive-security-engineer?utm_source=api) |
 | **N-iX** | Senior DevOps Engineer (Azure+AWS) 🆕 `Senior` | Kraków | 🏠 Remote | 24 002–27 087 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/n-ix-senior-devops-engineer-azure-aws--krakow-devops) |
 | **P&P Solutions** | Azure Cloud Architect 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–26 880 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/p-p-solutions-azure-cloud-architect-warszawa-devops) |
 | **N-iX** | Senior DevOps Engineer with AWS 🆕 `Senior` | Kraków | 🏠 Remote | 20 818–26 941 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/n-ix-senior-devops-engineer-with-aws-krakow-devops) |
@@ -785,49 +820,22 @@ _Showing the newest 250 of 2223. See all of them on the [website](https://maybaa
 | **RTB House** | Atlassian Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 21 840–26 880 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/rtb-house-atlassian-engineer-warszawa-admin) |
 | **XTB** | Senior Infrastructure Engineer 🆕 `Senior` | Warsaw, Gdańsk, Wrocław +2 | 🏠 Remote | 19 500–25 200 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/xtb-s-a--senior-infrastructure-engineer-warszawa-admin) |
 | **H2B Group** | Open application: DevOps, chmura i infrastruktura 🆕 `Senior` | Gdańsk | 🏠 Remote | 25 200–36 960 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/h2b-group-open-application-devops-chmura-i-infrastruktura-gdansk-devops) |
-| **DataArt** | Platform Engineer AWS [DevOps Architect] 🆕 `Senior` | Wrocław, Warsaw, Lublin +2 | 🏠 Remote | 28 500–32 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/dataart-platform-engineer-aws-devops-architect--wroclaw-architecture) |
-| **Sii** | Senior Validator (f/m/x) 🆕 `Senior` | Warsaw, Wrocław, Kraków +11 | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/sii-senior-validator-f-m-x--warszawa-security) |
-| **Upvanta** | Senior DevOps Engineer 🆕 `Senior` | Poland | 🏠 Remote | 23 100–27 300 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/senior-devops-engineer-upvanta-remote) |
-| **BlueSoft** | AWS Platform Engineer (Retail) 🆕 `Senior` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/bluesoft-aws-platform-engineer-retail--warszawa-devops) |
-| **ITLT** | IT Konsultant / Konsultantka ds. cyberbezpieczeństwa – wdrożenia i bezpieczeństwo infrastruktury 🆕 `Mid` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/itlt-it-konsultant-konsultantka-ds-cyberbezpieczenstwa---wdrozenia-i-bezpieczenstwo-infrastruktury-warszawa-security) |
-| **TQLO** | Senior Cybersecurity GRC Consultant (NIS2/KSC) 🆕 `Senior` | Warsaw | 🏠 Remote | 25 200–33 600 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--senior-cybersecurity-grc-consultant-nis2-ksc--warszawa-security) |
-| **Be in IT** | Mid Azure Security Engineer 🆕 `Mid` | Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/be-in-it-mid-azure-security-engineer-wroclaw-security-87097091) |
-| **1dea** | Senior Security / Software Engineer (Ping Identity \| Java \| AWS \| IAM, CIAM & DevSecOps) 🆕 `Senior` | Warsaw | 🏠 Remote | 29 400–32 760 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/1dea-senior-security-software-engineer-ping-identity-java-aws-iam-ciam-devsecops--warszawa-security) |
-| **TQLO** | DevOps Engineer AWS 🆕 `Senior` | Warsaw | 🏠 Remote | 33 600–40 320 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--devops-engineer-aws-warszawa-devops-8f48745a) |
-| **emagine Polska** | emagine Talent Community - Join Our Network of Consultants 🆕 🇺🇦 `Mid` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-emagine-talent-community---join-our-network-of-consultants-warsaw-java) |
-| **Acaisoft Poland** | Kubernetes & Security Specialist (Cilium & Service-to-Service Security) 🆕 `Senior` | Warsaw | 🏠 Remote | 30 240–42 000 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/kubernetes-security-specialist-cilium-service-to-service-security-acaisoft-poland-remote) |
-| **Jit Team** | Identity Security Architecture Consultant 🆕 `Senior` | Gdańsk | 🏠 Remote | 30 240–35 280 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/jit-team-identity-security-architecture-consultant-gdansk-security-3d1de966) |
-| **SNI** | Azure DevOps Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 21 840–23 520 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/sni-azure-devops-engineer-warszawa-devops) |
-| **Clurgo** | DevOps Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 21 000–23 520 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/clurgo-devops-engineer-warszawa-devops-d3b2c33d) |
-| **SNI** | GCP Platform Engineer 🆕 `Senior` | Warsaw | 🏠 Remote | 28 560–31 920 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/sni-gcp-platform-engineer-warszawa-devops-6024ff8f) |
-| **Devire** | Starszy Administrator SIEM / Detection Engineer 🆕 `Senior` | Poland | 🏠 Remote | 16 800–19 320 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/starszy-administrator-siem-detection-engineer-devire-remote) |
-| **ITFS** | DevOps Engineer z Bicep i Azure 🆕 `Mid` | Warsaw | 🏠 Remote | 21 840–26 880 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/itfs-devops-engineer-z-bicep-i-azure-warszawa-devops) |
-| **ITLT** | Konsultant / Konsultantka ds. IT Security, NIS2 i bezpieczeństwa informacji 🆕 `Mid` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/itlt-konsultant-konsultantka-ds-it-security-nis2-i-bezpieczenstwa-informacji-warszawa-security) |
-| **in4ge** | AWS Connect / Cloud Integration Engineer 🆕 `Mid` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | 30 240–35 280 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--aws-connect-cloud-integration-engineer-warszawa-java) |
-| **Awareson** | Senior Backend / Platform Engineer (Azure / GCP) 🆕 `Senior` | Warsaw | 🏠 Remote | 26 880–31 920 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/awareson-sp-z-o-o--senior-backend-platform-engineer-azure-gcp--warszawa-go) |
-| **emagine Polska** | Workplace Engineer 🆕 🇺🇦 `Junior` | Lisbon | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-workplace-engineer-lisbon-admin-b9a01e4b) |
-| **EPAM Systems** | JIRA Service Management (JSM) Migration Engineer 🆕 `Mid` | Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-jira-service-management-jsm-migration-engineer-wroclaw-devops) |
-| **emagine Polska** | Senior ServiceNow Developer 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-servicenow-developer--warsaw-support) |
-| **emagine Polska** | Senior Business Analyst IAM/IGA - Business Role Management (m/w/d) 🆕 🇺🇦 `Senior` | Berlin | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-business-analyst-iam-iga---business-role-management-m-w-d--berlin-security) |
-| **P&P Solutions** | Power Platform Architect 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–26 880 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/p-p-solutions-power-platform-architect-warszawa-architecture) |
-| **EPAM Systems** | Senior Security Penetration Tester 🆕 `Senior` | Poznań | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-security-penetration-tester-poznan-security) |
-| **EPAM Systems** | Senior IAM Operations Engineer 🆕 `Senior` | Kraków | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-iam-operations-engineer-krakow-security) |
-| **EPAM Systems** | Senior Endpoint Engineer (macOS / Jamf) 🆕 `Senior` | Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-mac-apple-mdm-engineer-mobile-device-management--wroclaw-admin) |
-| **EPAM Systems** | Cybersecurity Automation Engineer 🆕 `Senior` | Katowice | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-cybersecurity-automation-engineer-katowice-security) |
-| **in4ge** | AWS / Amazon Connect Administrator 🆕 `Mid` | Warsaw, Poznań, Wrocław +2 | 🏠 Remote | 33 600–38 640 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--aws-amazon-connect-administrator-warszawa-devops) |
-| **UniCredit Polska** | IT Risk and Data Protection Specialist 🆕 `Mid` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/unicredit-polska-it-risk-and-data-protection-specialist-warsaw-support) |
-| **Craftware** | Fullstack Developer (AWS, Node.js, React) 🆕 `Senior` | Warsaw | 🏠 Remote | 25 200–33 600 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/craftware-fullstack-developer-aws-node-js-react--warszawa-javascript-edb03465) |
-| **Simplicity** | Senior DevOps / System Engineer 🆕 `Senior` | Warsaw, Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/simplicity-sp-z-o-o--senior-devops-system-engineer-warszawa-devops) |
-| **AVENGA (Agencja Pracy, nr KRAZ: 8448)** | Senior Site Reliability Engineer (DevOps) 🆕 `Senior` | Warsaw | 🏠 Remote | 27 720–30 240 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/senior-site-reliability-engineer-devops-avenga-agencja-pracy-nr-kraz-8448-remote) |
-| **in4ge** | PKI Security Engineer 🆕 `Mid` | Warsaw, Poznań, Kraków +2 | 🏠 Remote | 25 200–31 920 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--pki-security-engineer-warszawa-security) |
 
-_Showing the newest 250 of 1192. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
+_Showing the newest 250 of 1197. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
 
 
 ## 🧪 QA & Testing
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Wire It** | Telecom Test Automation Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/wire-it/jobs/telecom-test-automation-engineer?utm_source=api) |
+| **Scalo** | QA Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 18 480–20 160 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/qa-engineer-scalo-remote-2) |
+| **CodiLime** | Network Test Automation 🆕 `Senior` | Warsaw | 🏠 Remote | 18 000–25 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/network-test-automation-codilime-remote) |
+| **ASTEK Polska** | IT Automation Tester [he/she] (F/M) 🆕 `Mid` | Warsaw | 🏠 Remote | 18 480–22 680 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/it-automation-tester-he-she-f-m-astek-polska-remote) |
+| **j-labs** | Java Developer in Test (Performance & Load Testing) 🆕 `Senior` | Kraków | 🏠 Remote | 3 150–3 780 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/j-labs-java-developer-in-test-performance-load-testing--krakow-testing) |
+| **Dietly.pl** | QA Engineer 🆕 `Mid` | Gdańsk | 🏠 Remote | 10 000–14 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/dietly-pl-qa-engineer-gdansk-testing) |
+| **emagine Polska** | Inżynier Automatyzacji Testów 🆕 🇺🇦 `Mid` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-inzynier-automatyzacji-testow-warszawa-testing) |
+| **uvation** | QA- Test Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/uvation/jobs/qa-test-engineer-5859239857?utm_source=api) |
 | **act digital** | Tester Automatyzujący - backend 🆕 `Mid` | Warsaw | 🏠 Remote | 21 840–24 360 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/act-digital-tester-automatyzujacy---backend-warszawa-java-f705d7a9) |
 | **act digital** | Tester Manualny AML 🆕 `Mid` | Warsaw | 🏠 Remote | 15 120–18 480 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/act-digital-tester-manualny-aml-warszawa-testing) |
 | **Edge One Solutions** | Senior QA Tester \| Branża Energetyczna 🆕 `Senior` | Warsaw, Wrocław, Poznań +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/edge-one-solutions-sp-z-o-o-senior-qa-tester-branza-energetyczna-warszawa-testing) |
@@ -886,17 +894,14 @@ _Showing the newest 250 of 1192. See all of them on the [website](https://maybaa
 | **Spyrosoft** | Salesforce QA Engineer 🆕 `Mid` | Wrocław | 🏠 Remote | 10 080–10 920 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/salesforce-qa-engineer-spyrosoft-remote) |
 | **SCALO** | Test Automation Architect 🆕 `Senior` | Warsaw | 🏠 Remote | 23 201–26 401 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/scalo-test-automation-architect-warszawa-testing) |
 | **Red Global** | Senior Test Automation Engineer 🆕 `Senior` | Warsaw, Gdańsk, Kraków +1 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/red-global-senior-test-automation-engineer-warsaw-testing) |
-| **Creatio** | QA Automation Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/creatio/jobs/qa-automation-engineer?utm_source=api) |
-| **CodiLime** | Network Test Automation 🆕 `Senior` | Warsaw | 🏠 Remote | 18 000–25 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/network-test-automation-codilime-remote) |
-| **ASTEK Polska** | IT Automation Tester [he/she] (F/M) 🆕 `Mid` | Warsaw | 🏠 Remote | 18 480–22 680 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/it-automation-tester-he-she-f-m-astek-polska-remote) |
-| **Kyotu Technology** | QA Engineer 🆕 `Mid` | Warsaw, Wrocław, Kraków +2 | 🏠 Remote | 11 760–20 160 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-qa-engineer-warszawa-testing-0a1d69ff) |
-| **Kyotu Technology** | QA Engineer - German speaking 🆕 `Mid` | Wrocław, Poznań, Szczecin +2 | 🏠 Remote | 19 200–24 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-qa-engineer---german-speaking-wroclaw-testing) |
-| **j-labs** | Java Developer in Test (Performance & Load Testing) 🆕 `Senior` | Kraków | 🏠 Remote | 3 150–3 780 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/j-labs-java-developer-in-test-performance-load-testing--krakow-testing) |
-| **Kyotu Technology** | Senior QA Automation Engineer 🆕 `Senior` | Wrocław, Warsaw, Poznań +2 | 🏠 Remote | 16 800–20 160 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-qa-automation-engineer-wroclaw-testing) |
-| **Transition Technologies PSC** | Manual Tester with API 🆕 `Mid` | Łódź, Poznań, Wrocław +2 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-manual-tester-with-api-lodz-testing-34184671) |
-| **emagine Polska** | Senior QA Engineer 🆕 🇺🇦 `Senior` | Lisbon | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-qa-engineer-lisbon-testing-2fb730fb) |
-| **Pleased Technologies** | Software Development Engineer in Test 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/pleased-technologies/jobs/software-development-engineer-in-test?utm_source=api) |
-| **Intertek** | Solar PV Field Testing Technician 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/igsrs/jobs/solar-pv-field-testing-technician?utm_source=api) |
+| **Creatio** | QA Automation Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/creatio/jobs/qa-automation-engineer?utm_source=api) |
+| **Kyotu Technology** | QA Engineer 🆕 `Mid` | Warsaw, Wrocław, Kraków +2 | 🏠 Remote | 11 760–20 160 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/kyotu-technology-qa-engineer-warszawa-testing-0a1d69ff) |
+| **Kyotu Technology** | QA Engineer - German speaking 🆕 `Mid` | Wrocław, Poznań, Szczecin +2 | 🏠 Remote | 19 200–24 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/kyotu-technology-qa-engineer---german-speaking-wroclaw-testing) |
+| **Kyotu Technology** | Senior QA Automation Engineer 🆕 `Senior` | Wrocław, Warsaw, Poznań +2 | 🏠 Remote | 16 800–20 160 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/kyotu-technology-senior-qa-automation-engineer-wroclaw-testing) |
+| **Transition Technologies PSC** | Manual Tester with API 🆕 `Mid` | Łódź, Poznań, Wrocław +2 | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/transition-technologies-psc-manual-tester-with-api-lodz-testing-34184671) |
+| **emagine Polska** | Senior QA Engineer 🆕 🇺🇦 `Senior` | Lisbon | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-qa-engineer-lisbon-testing-2fb730fb) |
+| **Pleased Technologies** | Software Development Engineer in Test 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/pleased-technologies/jobs/software-development-engineer-in-test?utm_source=api) |
+| **Intertek** | Solar PV Field Testing Technician 🆕 `Mid` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/igsrs/jobs/solar-pv-field-testing-technician?utm_source=api) |
 | **DTiQ Poland** | Manual Tester 🆕 `Mid` | Gliwice | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/dtiq-poland-manual-tester-gliwice-testing-24941b71) |
 | **Wire It** | E2E Tester 🆕 `Mid` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/wire-it/jobs/e2e-tester?utm_source=api) |
 | **TQLO** | QA Engineer (Data & ETL) 🆕 `Mid` | Warsaw | 🏠 Remote | 11 760–13 440 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--qa-engineer-data-etl--warszawa-testing) |
@@ -923,15 +928,15 @@ _Showing the newest 250 of 1192. See all of them on the [website](https://maybaa
 | **Arche Solutions** | Software Tester [M/F] 🆕 `Mid` | Poland | 🏠 Remote | 13 440–16 800 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/software-tester-m-f-arche-solutions-remote-2) |
 | **General Logistics Systems** | Tester Manualny (M/K) 🆕 `Mid` | Komorniki | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/general-logistics-systems-tester-manualny-m-k--komorniki-testing) |
 | **YourITeams** | Software Tester 🆕 `Mid` | Warsaw | 🏠 Remote | 13 440–16 800 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/youriteams-software-tester-warszawa-testing) |
-| **Fluxon** | Senior QA Engineer (Manual) 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://jobicy.com/jobs/167612-senior-qa-engineer-manual) |
-| **Testlio** | QA Tester (Future Roles) 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 1d | [Apply](https://jobicy.com/jobs/152401-qa-tester-future-roles) |
-| **intent** | QA Expert / Lead (Mobile & BLE) 🆕 `Senior` | Poland | 🏠 Remote | 20 500–28 000 PLN/yr | 1d | [Apply](https://himalayas.app/companies/intent/jobs/qa-expert-lead-mobile-ble?utm_source=api) |
-| **Massive Rocket** | Software Development Engineer in Test (SDET) 🆕 `Mid` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/massive-rocket/jobs/software-development-engineer-in-test-sdet?utm_source=api) |
-| **Link Group** | Senior QA (Manual Testing) 🆕 `Senior` | Poland | 🏠 Remote | 12 000–15 000 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/senior-qa-manual-testing-link-group-remote-2) |
-| **Xebia** | Senior QA Automation Specialist with C# 🆕 `Senior` | Wrocław | 🏠 Remote | 19 320–25 200 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/xebia-senior-qa-automation-specialist-with-c--wroclaw-testing) |
-| **EPAM Systems** | Senior Automation Tester in Python (Agentic Gateway testing) 🆕 `Senior` | Łódź | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-automation-tester-in-python-lodz-testing-ab34624f) |
-| **EPAM Systems** | Senior/Lead Automation Tester in Python (Agentic Memory Testing) 🆕 `Senior` | Wrocław | 🏠 Remote | 16 000–27 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-lead-automation-tester-in-python-wroclaw-testing) |
-| **P&P Solutions** | Tester automatyczny 🆕 `Mid` | Warsaw | 🏠 Remote | 15 120–18 480 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/p-p-solutions-tester-automatyczny-warszawa-testing-4a6b05cf) |
+| **Fluxon** | Senior QA Engineer (Manual) 🆕 `Senior` | Poland | 🏠 Remote | — | 2d | [Apply](https://jobicy.com/jobs/167612-senior-qa-engineer-manual) |
+| **Testlio** | QA Tester (Future Roles) 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 2d | [Apply](https://jobicy.com/jobs/152401-qa-tester-future-roles) |
+| **intent** | QA Expert / Lead (Mobile & BLE) 🆕 `Senior` | Poland | 🏠 Remote | 20 500–28 000 PLN/yr | 2d | [Apply](https://himalayas.app/companies/intent/jobs/qa-expert-lead-mobile-ble?utm_source=api) |
+| **Massive Rocket** | Software Development Engineer in Test (SDET) 🆕 `Mid` | Poland | 🏠 Remote | — | 2d | [Apply](https://himalayas.app/companies/massive-rocket/jobs/software-development-engineer-in-test-sdet?utm_source=api) |
+| **Link Group** | Senior QA (Manual Testing) 🆕 `Senior` | Poland | 🏠 Remote | 12 000–15 000 PLN/mo | 2d | [Apply](https://nofluffjobs.com/pl/job/senior-qa-manual-testing-link-group-remote-2) |
+| **Xebia** | Senior QA Automation Specialist with C# 🆕 `Senior` | Wrocław | 🏠 Remote | 19 320–25 200 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/xebia-senior-qa-automation-specialist-with-c--wroclaw-testing) |
+| **EPAM Systems** | Senior Automation Tester in Python (Agentic Gateway testing) 🆕 `Senior` | Łódź | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-automation-tester-in-python-lodz-testing-ab34624f) |
+| **EPAM Systems** | Senior/Lead Automation Tester in Python (Agentic Memory Testing) 🆕 `Senior` | Wrocław | 🏠 Remote | 16 000–27 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-lead-automation-tester-in-python-wroclaw-testing) |
+| **P&P Solutions** | Tester automatyczny 🆕 `Mid` | Warsaw | 🏠 Remote | 15 120–18 480 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/p-p-solutions-tester-automatyczny-warszawa-testing-4a6b05cf) |
 | **Soflab Technology** | Tester/ka oprogramowania 🆕 `Mid` | Warsaw | 🏠 Remote | 14 280–16 800 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/soflab-technology-tester-ka-oprogramowania-warszawa-testing-825602df) |
 | **emagine Polska** | Test Analyst 🆕 `Senior` | Warsaw | 🏠 Remote | 28 560–33 600 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/emagine-polska-test-analyst-warszawa-testing-b708504e) |
 | **act digital** | WCAG Manual Tester 🆕 `Senior` | Warsaw | 🏠 Remote | 10 080–20 160 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/act-digital-wcag-manual-tester-warszawa-testing) |
@@ -951,6 +956,7 @@ _Showing the newest 250 of 1192. See all of them on the [website](https://maybaa
 | **Devapo** | Manual Tester 🆕 `Mid` | Warsaw, Gdańsk, Wrocław +2 | 🏠 Remote | 10 920–14 280 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/devapo-manual-tester-warszawa-testing-db9cdf1d) |
 | **emagine Polska** | Senior Test Automation Engineer – Java (emagine’s Talent Community) 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-test-automation-engineer---java-emagine-s-talent-community--warsaw-testing) |
 | **emagine Polska** | Senior Test Automation Engineer – Python (emagine’s Talent Community) 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-test-automation-engineer---python-emagine-s-talent-community--warsaw-testing) |
+| **Pole To Win International** | LQA Game Tester (Thai) - Freelance Remote 🆕 `Junior` | Poland | 🏠 Remote | — | 2d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-thai-freelance-remote?utm_source=api) |
 | **Pirxey** | QA Engineer (Manual & Automation) — Playwright + TypeScript/Python 🆕 `Mid` | Gdańsk, Warsaw, Kraków +2 | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/pirxey-qa-engineer-manual-automation---playwright-typescript-python-gdansk-testing) |
 | **SCALO** | QA/Automation Tester (Java) 🆕 `Mid` | Poznań | 🏠 Remote | 15 200–18 480 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/scalo-qa-automation-tester-java--poznan-java) |
 | **Britenet** | Test Automation Coordinator (EU Public Sector) 🆕 `Senior` | Warsaw | 🏠 Remote | 18 500–21 900 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/britenet-test-automation-coordinator-eu-public-sector--warszawa-testing) |
@@ -968,10 +974,10 @@ _Showing the newest 250 of 1192. See all of them on the [website](https://maybaa
 | **SCALO** | Automation Tester/C# 🆕 `Mid` | Warsaw | 🏠 Remote | 19 320–21 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/scalo-automation-tester-c--warszawa-testing) |
 | **ProService Finteco** | QA AI-Driven Engineer / QA AI-Driven Automation Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/proservice-finteco-sp-z-o-o--qa-ai-driven-engineer-qa-ai-driven-automation-engineer-warszawa-testing) |
 | **Shimi** | Test Engineer - Security Validation / Resilience (m/f/n) 🆕 `Mid` | Warsaw | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/shimi-sp-z-o-o--test-engineer---security-validation-resilience-m-f-n--warszawa-testing) |
-| **Scopic** | Remote Meteorology Software QA 🆕 🌍 `Junior` | Remote (EU / EMEA) | 🏠 Remote | — | 2d | [Apply](https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa?utm_source=api) |
-| **Scalo** | QA Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 18 480–20 160 PLN/mo | 2d | [Apply](https://nofluffjobs.com/pl/job/qa-engineer-scalo-remote-2) |
-| **Primaris Services** | AML Manual Tester 🆕 `Senior` | Warsaw | 🏠 Remote | 15 960–19 320 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/primaris-services-sp-z-o-o--aml-manual-tester-warszawa-testing) |
-| **EPAM Systems** | Lead QA Automation Engineer (Python) 🆕 `Senior` | Łódź | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-qa-automation-engineer-python--lodz-testing) |
+| **Scopic** | Remote Meteorology Software QA 🆕 🌍 `Junior` | Remote (EU / EMEA) | 🏠 Remote | — | 3d | [Apply](https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa?utm_source=api) |
+| **Primaris Services** | AML Manual Tester 🆕 `Senior` | Warsaw | 🏠 Remote | 15 960–19 320 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/primaris-services-sp-z-o-o--aml-manual-tester-warszawa-testing) |
+| **Seidor** | IS tester - Far site - Brussels (Remote work allowed anywhere in EU territory) 🆕 `Mid` | Poland | 🏠 Remote | — | 3d | [Apply](https://himalayas.app/companies/seidor/jobs/is-tester-far-site-brussels-remote-work-allowed-anywhere-in-eu-territory?utm_source=api) |
+| **EPAM Systems** | Lead QA Automation Engineer (Python) 🆕 `Senior` | Łódź | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-qa-automation-engineer-python--lodz-testing) |
 | **eConsulting** | Salesforce Tester 🆕 `Mid` | Poznań, Warsaw, Kraków +1 | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/econsulting-sp-z-o-o--salesforce-tester-poznan-testing) |
 | **P&P Solutions** | Tester Automatyzujący (Java + Selenium) 🆕 `Mid` | Warsaw | 🏠 Remote | 10 080–15 120 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/p-p-solutions-tester-automatyzujacy-java-selenium--warszawa-testing) |
 | **RITS** | Manual Tester 🆕 `Mid` | Warsaw | 🏠 Remote | 10 920–12 264 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/rits-manual-tester-warszawa-testing-7c6eccec) |
@@ -1013,11 +1019,10 @@ _Showing the newest 250 of 1192. See all of them on the [website](https://maybaa
 | **Link Group** | Manual Tester 🆕 `Mid` | Warsaw, Gdańsk, Wrocław +2 | 🏠 Remote | 11 760–14 280 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/link-group-manual-tester-warszawa-testing-509cc3b3) |
 | **Link Group** | Senior Automation & Manual Tester 🆕 `Senior` | Warsaw, Gdańsk, Wrocław +2 | 🏠 Remote | 16 800–20 160 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/link-group-senior-automation-manual-tester-warszawa-testing-d7cbdf0d) |
 | **Link Group** | Senior Tosca Automation QA 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–25 200 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/link-group-senior-tosca-automation-qa-warszawa-testing-b6c48201) |
-| **Testlio** | QA Analyst (Future Roles) 🆕 `Mid` | Argentina | 🏠 Remote | — | 3d | [Apply](https://jobicy.com/jobs/152333-qa-analyst-future-roles) |
-| **Akamai Technologies** | Software Development Engineer in Test 🆕 `Mid` | Poland | 🏠 Remote | — | 3d | [Apply](https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-4646005124?utm_source=api) |
-| **Sports Betting Community Limited** | Software Tester / QA Engineer 🆕 `Mid` | Poznań | 🏠 Remote | 14 900–18 625 PLN/mo | 3d | [Apply](https://justjoin.it/job-offer/sports-betting-community-limited-software-tester-qa-engineer-poznan-testing) |
-| **EPAM Systems** | Senior QA Automation Engineer (Python) 🆕 `Senior` | Wrocław | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-qa-automation-engineer-python--wroclaw-testing-03783a6c) |
-| **emagine Polska** | QA / Test Automation Engineer 🆕 🇺🇦 `Senior` | Lisbon | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/emagine-polska-qa-test-automation-engineer-lisbon-testing) |
+| **Testlio** | QA Analyst (Future Roles) 🆕 `Mid` | Argentina | 🏠 Remote | — | 4d | [Apply](https://jobicy.com/jobs/152333-qa-analyst-future-roles) |
+| **Akamai Technologies** | Software Development Engineer in Test 🆕 `Mid` | Poland | 🏠 Remote | — | 4d | [Apply](https://himalayas.app/companies/akamai-technologies/jobs/software-development-engineer-in-test-4646005124?utm_source=api) |
+| **Sports Betting Community Limited** | Software Tester / QA Engineer 🆕 `Mid` | Poznań | 🏠 Remote | 14 900–18 625 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/sports-betting-community-limited-software-tester-qa-engineer-poznan-testing) |
+| **EPAM Systems** | Senior QA Automation Engineer (Python) 🆕 `Senior` | Wrocław | 🏠 Remote | — | 4d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-qa-automation-engineer-python--wroclaw-testing-03783a6c) |
 | **Code and Pepper** | Senior QA Engineer / Software Tester 🆕 `Senior` | Suwałki, Warsaw, Kraków +2 | 🏠 Remote | 14 000–18 000 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/code-and-pepper-senior-qa-engineer-software-tester-suwalki-testing) |
 | **Epiq** | Senior QA Automation Engineer 🆕 `Senior` | Poland | 🏠 Remote | 11 500–16 600 PLN/yr | 4d | [Apply](https://himalayas.app/companies/epiq/jobs/senior-qa-automation-engineer?utm_source=api) |
 | **B2Bnetwork** | Tester (k/m/x) 🆕 `Mid` | Warsaw | 🏠 Remote | 8 400–10 080 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/b2bnetwork-tester-k-m-x--warszawa-testing) |
@@ -1041,10 +1046,8 @@ _Showing the newest 250 of 1192. See all of them on the [website](https://maybaa
 | **TQLO** | Test Environment Engineer (DevOps & Infrastructure) 🆕 `Mid` | Poznań | 🏠 Remote | 15 120–18 480 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--test-environment-engineer-devops-infrastructure--poznan-testing-71109f00) |
 | **Billennium** | Senior Test Automation Engineer (.NET / C#) 🆕 `Senior` | Warsaw | 🏠 Remote | — | 4d | [Apply](https://justjoin.it/job-offer/billennium-senior-test-automation-engineer-net-c--warszawa-testing) |
 | **Playson** | Manual QA Engineer (Game Client) 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 4d | [Apply](https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3) |
-| **Mercor** | Penetration Tester \| Upto $2150 Part-time 🆕 `Mid` | Poland | 🏠 Remote | — | 4d | [Apply](https://himalayas.app/companies/mercor/jobs/penetration-tester-upto-2150-part-time-7713873318?utm_source=api) |
-| **OnHires** | QA Engineer (Manual, Mobile) 🆕 `Mid` | Poland | 🏠 Remote | 2 500 USD/yr | 4d | [Apply](https://himalayas.app/companies/onhires/jobs/qa-engineer-manual-mobile?utm_source=api) |
-| **Dietly.pl** | QA Engineer 🆕 `Mid` | Gdańsk | 🏠 Remote | 10 000–14 000 PLN/mo | 4d | [Apply](https://justjoin.it/job-offer/dietly-pl-qa-engineer-gdansk-testing) |
-| **emagine Polska** | Inżynier Automatyzacji Testów 🆕 🇺🇦 `Mid` | Warsaw | 🏠 Remote | — | 4d | [Apply](https://justjoin.it/job-offer/emagine-polska-inzynier-automatyzacji-testow-warszawa-testing) |
+| **Mercor** | Penetration Tester \| Upto $2150 Part-time 🆕 `Mid` | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/mercor/jobs/penetration-tester-upto-2150-part-time-7713873318?utm_source=api) |
+| **OnHires** | QA Engineer (Manual, Mobile) 🆕 `Mid` | Poland | 🏠 Remote | 2 500 USD/yr | 5d | [Apply](https://himalayas.app/companies/onhires/jobs/qa-engineer-manual-mobile?utm_source=api) |
 | **Pole To Win International** | LQA Game Tester (Russian) - Freelance Remote 🆕 `Junior` | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/pole-to-win-international/jobs/lqa-game-tester-russian-freelance-remote?utm_source=api) |
 | **Devire** | Tester Manualny Senior 🆕 `Senior` | Poland | 🏠 Remote | 11 760–20 160 PLN/mo | 5d | [Apply](https://nofluffjobs.com/pl/job/tester-manualny-senior-devire-remote) |
 | **NRB Group** | QA Automation Engineer (remote EU or Luxembourg) - financial sector 🆕 `Mid` | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/nrb-group/jobs/qa-automation-engineer-remote-eu-or-luxembourg-financial-sector?utm_source=api) |
@@ -1053,33 +1056,30 @@ _Showing the newest 250 of 1192. See all of them on the [website](https://maybaa
 | **Sii Polska** | Salesforce Test Automation Engineer (f/m/x) 🆕 `Mid` | Kraków, Poznań, Warsaw +11 | 🏠 Remote | — | 5d | [Apply](https://nofluffjobs.com/pl/job/salesforce-test-automation-engineer-f-m-x-sii-polska-remote) |
 | **Nitrado** | QA Team Lead (m/w/d) 🆕 `Senior` | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/nitrado/jobs/qa-team-lead-m-w-d?utm_source=api) |
 | **Twtspain** | EU - QA Manager (Hands-on Test Automation), Remote - EU Public Organisations 🆕 `Senior` | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/twtspain/jobs/eu-qa-manager-hands-on-test-automation-remote-eu-public-organisations?utm_source=api) |
-| **Twtspain** | IS Tester /Functional Test Analyst – European Public Organisations 🆕 `Senior` | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/twtspain/jobs/is-tester-functional-test-analyst-european-public-organisations?utm_source=api) |
-| **Creatio** | QA Automation Engineer (Mobile) 🆕 `Mid` | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/creatio/jobs/qa-automation-engineer-mobile-2074703413?utm_source=api) |
-| **Spyrosoft** | Salesforce QA Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 5d | [Apply](https://himalayas.app/companies/spyrosoft-ltd/jobs/salesforce-qa-engineer?utm_source=api) |
-| **Mercor** | Electrical Engineering QA Reviewer 🆕 `Mid` | Poland | 🏠 Remote | 90 USD/yr | 5d | [Apply](https://himalayas.app/companies/mercor/jobs/electrical-engineering-qa-reviewer?utm_source=api) |
-| **Mercor** | Italian Language Expert - CX Testing 🆕 `Senior` | Poland | 🏠 Remote | 16–18 USD/yr | 5d | [Apply](https://himalayas.app/companies/mercor/jobs/italian-language-expert-cx-testing?utm_source=api) |
-| **Mercor** | Linguistic QA Expert - Fully Remote \| Upto $18/hr 🆕 `Senior` | Poland | 🏠 Remote | 18 USD/yr | 5d | [Apply](https://himalayas.app/companies/mercor/jobs/linguistic-qa-expert-fully-remote-upto-18-hr?utm_source=api) |
-| **Volga Partners** | User Experience Study Tester - OKX Crypto Exchange (Netherlands) 🆕 `Junior` | Poland | 🏠 Remote | 20–25 USD/yr | 5d | [Apply](https://himalayas.app/companies/volga-partners/jobs/user-experience-study-tester-okx-crypto-exchange-netherlands?utm_source=api) |
+| **Twtspain** | IS Tester /Functional Test Analyst – European Public Organisations 🆕 `Senior` | Poland | 🏠 Remote | — | 6d | [Apply](https://himalayas.app/companies/twtspain/jobs/is-tester-functional-test-analyst-european-public-organisations?utm_source=api) |
+| **Creatio** | QA Automation Engineer (Mobile) 🆕 `Mid` | Poland | 🏠 Remote | — | 6d | [Apply](https://himalayas.app/companies/creatio/jobs/qa-automation-engineer-mobile-2074703413?utm_source=api) |
+| **Spyrosoft** | Salesforce QA Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 6d | [Apply](https://himalayas.app/companies/spyrosoft-ltd/jobs/salesforce-qa-engineer?utm_source=api) |
+| **Mercor** | Electrical Engineering QA Reviewer 🆕 `Mid` | Poland | 🏠 Remote | 90 USD/yr | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/electrical-engineering-qa-reviewer?utm_source=api) |
+| **Mercor** | Italian Language Expert - CX Testing 🆕 `Senior` | Poland | 🏠 Remote | 16–18 USD/yr | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/italian-language-expert-cx-testing?utm_source=api) |
+| **Mercor** | Linguistic QA Expert - Fully Remote \| Upto $18/hr 🆕 `Senior` | Poland | 🏠 Remote | 18 USD/yr | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/linguistic-qa-expert-fully-remote-upto-18-hr?utm_source=api) |
+| **Volga Partners** | User Experience Study Tester - OKX Crypto Exchange (Netherlands) 🆕 `Junior` | Poland | 🏠 Remote | 20–25 USD/yr | 6d | [Apply](https://himalayas.app/companies/volga-partners/jobs/user-experience-study-tester-okx-crypto-exchange-netherlands?utm_source=api) |
 | **Testy automatyczne** | Tester / testerka aplikacji 🆕 `Mid` | Cierzpięty | 🏠 Remote | — | 6d | [Apply](https://www.pracuj.pl/praca/tester-testerka-aplikacji-cierzpiety-pow-mragowski,oferta,1005252691) |
 | **Britenet** | QA & Release Manager with German 🆕 `Senior` | Poland | 🏠 Remote | — | 6d | [Apply](https://www.pracuj.pl/praca/qa-release-manager-with-german-warszawa,oferta,1005250630) |
 | **Fuelerate** | QA Specialist 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | 600–800 USD/yr | 6d | [Apply](https://himalayas.app/companies/fuelerate/jobs/qa-specialist?utm_source=api) |
-| **Mercor** | Electrical Test Automation Engineer 🆕 `Mid` | Poland | 🏠 Remote | 70–85 USD/yr | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/electrical-test-automation-engineer-1320544702?utm_source=api) |
-| **Mercor** | Penetration Tester \| Upto $2150 Part-time 🆕 `Mid` | Poland | 🏠 Remote | — | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/penetration-tester-upto-2150-part-time-1165131791?utm_source=api) |
-| **Mercor** | Arabic CX Agent Tester - Remote \| Upto $18/hr 🆕 `Junior` | Poland | 🏠 Remote | 16–18 USD/yr | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/arabic-cx-agent-tester-remote-upto-18-hr?utm_source=api) |
-| **YallaPlay** | Mobile Games QA 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 6d | [Apply](https://himalayas.app/companies/yallaplay/jobs/mobile-games-qa?utm_source=api) |
+| **Mercor** | Electrical Test Automation Engineer `Mid` | Poland | 🏠 Remote | 70–85 USD/yr | 7d | [Apply](https://himalayas.app/companies/mercor/jobs/electrical-test-automation-engineer-1320544702?utm_source=api) |
+| **Mercor** | Penetration Tester \| Upto $2150 Part-time `Mid` | Poland | 🏠 Remote | — | 7d | [Apply](https://himalayas.app/companies/mercor/jobs/penetration-tester-upto-2150-part-time-1165131791?utm_source=api) |
+| **Mercor** | Arabic CX Agent Tester - Remote \| Upto $18/hr `Junior` | Poland | 🏠 Remote | 16–18 USD/yr | 7d | [Apply](https://himalayas.app/companies/mercor/jobs/arabic-cx-agent-tester-remote-upto-18-hr?utm_source=api) |
+| **YallaPlay** | Mobile Games QA 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 7d | [Apply](https://himalayas.app/companies/yallaplay/jobs/mobile-games-qa?utm_source=api) |
 | **cyber_Folks** | Specjalista / Specjalistka ds. Testów Penetracyjnych `Mid` | Kraków | 🏠 Remote | — | 7d | [Apply](https://www.pracuj.pl/praca/specjalista-specjalistka-ds-testow-penetracyjnych-krakow-ul-pawia-9,oferta,1005249590) |
 | **B2B.Net** | Tester Automatyczny (k/m/x) `Mid` | Poland | 🏠 Remote | 65–75 zł netto (+ VAT) / godz. | 7d | [Apply](https://www.pracuj.pl/praca/tester-automatyczny-k-m-x-warszawa-aleje-jerozolimskie-180,oferta,1005247295) |
 | **Velixo** | QA Engineer (Manual Testing) `Mid` | Poland | 🏠 Remote | — | 7d | [Apply](https://himalayas.app/companies/velixo/jobs/qa-engineer-manual-testing?utm_source=api) |
 | **Sword** | Freelance QA Test Engineer – Manual & Automation `Mid` | Poland | 🏠 Remote | — | 8d | [Apply](https://himalayas.app/companies/sword/jobs/freelance-qa-test-engineer-manual-automation?utm_source=api) |
-| **Scopic** | Remote Meteorology Software QA 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 8d | [Apply](https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa-1644003973?utm_source=api) |
-| **Cognisys** | Penetration Tester - Poland `Mid` | Poland | 🏠 Remote | 90 000–230 000 PLN/yr | 9d | [Apply](https://himalayas.app/companies/cognisys/jobs/penetration-tester-poland?utm_source=api) |
-| **Alter Solutions** | Tester Manualny (ST) `Senior` | Poland | 🏠 Remote | 108 PLN/yr | 9d | [Apply](https://himalayas.app/companies/alter-solutions/jobs/tester-manualny-st?utm_source=api) |
-| **Future Processing** | Senior Software Developer in Test `Senior` | Poland | 🏠 Remote | 95–145 PLN/yr | 9d | [Apply](https://himalayas.app/companies/future-processing/jobs/senior-software-developer-in-test?utm_source=api) |
-| **Volga Partners** | User Experience Study Tester - OKX Crypto Exchange `Junior` | Poland | 🏠 Remote | 18–20 USD/yr | 9d | [Apply](https://himalayas.app/companies/volga-partners/jobs/user-experience-study-tester-okx-crypto-exchange?utm_source=api) |
-| **intent** | Senior QA Engineer (freelance) `Senior` | Poland | 🏠 Remote | 90–130 PLN/yr | 9d | [Apply](https://himalayas.app/companies/intent/jobs/senior-qa-engineer-freelance?utm_source=api) |
-| **payabl.** | QA Engineer (Fin DB) `Mid` | Poland | 🏠 Remote | — | 9d | [Apply](https://himalayas.app/companies/payabl/jobs/qa-engineer-fin-db?utm_source=api) |
+| **Scopic** | Remote Meteorology Software QA 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 9d | [Apply](https://himalayas.app/companies/scopic/jobs/remote-meteorology-software-qa-1644003973?utm_source=api) |
+| **Cognisys** | Penetration Tester - Poland `Mid` | Poland | 🏠 Remote | 90 000–230 000 PLN/yr | 10d | [Apply](https://himalayas.app/companies/cognisys/jobs/penetration-tester-poland?utm_source=api) |
+| **Alter Solutions** | Tester Manualny (ST) `Senior` | Poland | 🏠 Remote | 108 PLN/yr | 10d | [Apply](https://himalayas.app/companies/alter-solutions/jobs/tester-manualny-st?utm_source=api) |
+| **Future Processing** | Senior Software Developer in Test `Senior` | Poland | 🏠 Remote | 95–145 PLN/yr | 10d | [Apply](https://himalayas.app/companies/future-processing/jobs/senior-software-developer-in-test?utm_source=api) |
 
-_Showing the newest 250 of 354. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
+_Showing the newest 250 of 356. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
 
 
 ## 🔧 Embedded & Hardware
@@ -1094,40 +1094,40 @@ _Showing the newest 250 of 354. See all of them on the [website](https://maybaah
 | **CodiLime** | Software Engineer with IoS-XR 🆕 `Senior` | Warsaw | 🏠 Remote | 18 000–24 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/software-engineer-with-ios-xr-codilime-remote) |
 | **Sii Polska** | Simulation Engineer (f/m/x) 🆕 `Senior` | Kraków, Poznań, Warsaw +11 | 🏠 Remote | — | 0d | [Apply](https://nofluffjobs.com/pl/job/simulation-engineer-f-m-x-sii-polska-remote) |
 | **Sc21 Options Pte** | Senior Embedded Systems/IoT Hardware Architect (Fixed-scope for expert: 100 hours over 4 weeks, 25 h/week (fractional)) 🆕 `Senior` | Poland | 🏠 Remote | 17 000–20 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-embedded-systems-iot-hardware-architect-fixed-scope-for-expert-100-hours-over-4-weeks-25-h-week-fractional-sc21-options-pte-ltd-remote) |
-| **Medtronic** | Global Support Engineer - Hugo Robotics 🆕 `Senior` | Poland | 🏠 Remote | 111 200–166 800 PLN/yr | 0d | [Apply](https://himalayas.app/companies/medtronic/jobs/global-support-engineer-hugo-robotics?utm_source=api) |
-| **Ideamotive** | FPGA Design Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 14 000–30 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/ideamotive-fpga-design-engineer-warszawa-other-2c35aabe) |
-| **Ideamotive** | FPGA Verification Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 14 000–30 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/ideamotive-fpga-verification-engineer-warszawa-other-247917a4) |
+| **Medtronic** | Global Support Engineer - Hugo Robotics 🆕 `Senior` | Poland | 🏠 Remote | 111 200–166 800 PLN/yr | 1d | [Apply](https://himalayas.app/companies/medtronic/jobs/global-support-engineer-hugo-robotics?utm_source=api) |
+| **Ideamotive** | FPGA Design Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 14 000–30 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/ideamotive-fpga-design-engineer-warszawa-other-2c35aabe) |
+| **Ideamotive** | FPGA Verification Engineer 🆕 `Mid` | Warsaw | 🏠 Remote | 14 000–30 000 PLN/mo | 2d | [Apply](https://justjoin.it/job-offer/ideamotive-fpga-verification-engineer-warszawa-other-247917a4) |
 | **Infotree Global Solutions** | Embedded System Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 2d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/embedded-system-engineer?utm_source=api) |
 | **emagine Polska** | Systems Engineer - Requirements, Embedded & Automotive - Talent Community 🆕 🇺🇦 `Mid` | Warsaw | 🏠 Remote | — | 2d | [Apply](https://justjoin.it/job-offer/emagine-polska-systems-engineer---requirements-embedded-automotive---talent-community-warsaw-c) |
 | **Eclipse Foundation** | Embedded Software Engineer 🆕 `Mid` | Poland | 🏠 Remote | 65 000–80 000 EUR/yr | 3d | [Apply](https://himalayas.app/companies/eclipse-foundation-inc/jobs/embedded-software-engineer?utm_source=api) |
 | **Andersen** | Embedded C Engineer in Bavaria 🆕 `Mid` | Ingolstadt, Warsaw, Monachium +2 | 🏠 Remote | — | 3d | [Apply](https://justjoin.it/job-offer/andersen-embedded-c-engineer-in-bavaria-ingolstadt-c) |
 | **Sii Polska** | Senior Electronics Engineer (f/m/x) 🆕 `Senior` | Kraków, Poznań, Warsaw +11 | 🏠 Remote | — | 4d | [Apply](https://nofluffjobs.com/pl/job/senior-electronics-engineer-f-m-x-sii-polska-remote) |
-| **Scalo** | C++ Developer/ Embedded Software Engineer 🆕 `Senior` | Wrocław | 🏠 Remote | 23 520–25 200 PLN/mo | 4d | [Apply](https://nofluffjobs.com/pl/job/c-developer-embedded-software-engineer-scalo-remote-1) |
+| **Scalo** | C++ Developer/ Embedded Software Engineer 🆕 `Senior` | Wrocław | 🏠 Remote | 23 520–25 200 PLN/mo | 5d | [Apply](https://nofluffjobs.com/pl/job/c-developer-embedded-software-engineer-scalo-remote-1) |
 | **micro1** | Mechanical Design Engineer — Semiconductor & Vacuum Hardware 🆕 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | 90–155 USD/yr | 5d | [Apply](https://himalayas.app/companies/micro1/jobs/mechanical-design-engineer-semiconductor-vacuum-hardware?utm_source=api) |
-| **Mercor** | FPGA Design Expert - Quartus II 🆕 `Senior` | Poland | 🏠 Remote | 55–65 USD/yr | 5d | [Apply](https://himalayas.app/companies/mercor/jobs/fpga-design-expert-quartus-ii-4671103297?utm_source=api) |
+| **Mercor** | FPGA Design Expert - Quartus II 🆕 `Senior` | Poland | 🏠 Remote | 55–65 USD/yr | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/fpga-design-expert-quartus-ii-4671103297?utm_source=api) |
 | **Mercor** | Hardware Engineer - RF Specialist 🆕 `Senior` | Poland | 🏠 Remote | 100–120 USD/yr | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/hardware-engineer-rf-specialist?utm_source=api) |
 | **Mercor** | Embedded Systems Engineer - FPGA Expert 🆕 `Senior` | Poland | 🏠 Remote | 100–120 USD/yr | 6d | [Apply](https://himalayas.app/companies/mercor/jobs/embedded-systems-engineer-fpga-expert?utm_source=api) |
 | **Bifrost Studios** | Hardware Deployment & Maintenance Engineer 🆕 `Mid` | Poland | 🏠 Remote | — | 6d | [Apply](https://himalayas.app/companies/bifrost-studios/jobs/hardware-deployment-maintenance-engineer?utm_source=api) |
-| **Arista Networks** | FPGA Design Engineer - Poland 🆕 `Senior` | Poland | 🏠 Remote | — | 6d | [Apply](https://himalayas.app/companies/arista-networks/jobs/fpga-design-engineer-poland?utm_source=api) |
-| **Sigma Software** | Senior/Principal Full Stack Engineer (Automotive) 🆕 `Senior` | Poland | 🏠 Remote | — | 6d | [Apply](https://himalayas.app/companies/sigma-software-e561c036-16e4-4b2c-aa28-a33af9f3750b/jobs/senior-principal-full-stack-engineer-automotive?utm_source=api) |
+| **Arista Networks** | FPGA Design Engineer - Poland `Senior` | Poland | 🏠 Remote | — | 7d | [Apply](https://himalayas.app/companies/arista-networks/jobs/fpga-design-engineer-poland?utm_source=api) |
+| **Sigma Software** | Senior/Principal Full Stack Engineer (Automotive) `Senior` | Poland | 🏠 Remote | — | 7d | [Apply](https://himalayas.app/companies/sigma-software-e561c036-16e4-4b2c-aa28-a33af9f3750b/jobs/senior-principal-full-stack-engineer-automotive?utm_source=api) |
 | **Sii Polska** | Mechanical Engineer - MedTech (f/m/x) `Senior` | Kraków, Poznań, Warsaw +11 | 🏠 Remote | — | 7d | [Apply](https://nofluffjobs.com/pl/job/mechanical-engineer-medtech-f-m-x-sii-polska-remote) |
-| **intent** | Senior Embedded/Firmware Engineer (freelance) `Senior` | Poland | 🏠 Remote | 135–180 PLN/yr | 9d | [Apply](https://himalayas.app/companies/intent/jobs/senior-embedded-firmware-engineer-freelance?utm_source=api) |
-| **Xperteez Technology** | 🌎 Hardware Expert (MSc. or PhD), Remote- Contract 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 60–120 USD/yr | 9d | [Apply](https://himalayas.app/companies/xperteez-technology/jobs/hardware-expert-msc-or-phd-remote-contract?utm_source=api) |
-| **Xperteez Technology** | 🌍 Hardware Expert, Remote- Contract 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 60–120 USD/yr | 9d | [Apply](https://himalayas.app/companies/xperteez-technology/jobs/hardware-expert-remote-contract?utm_source=api) |
+| **intent** | Senior Embedded/Firmware Engineer (freelance) `Senior` | Poland | 🏠 Remote | 135–180 PLN/yr | 10d | [Apply](https://himalayas.app/companies/intent/jobs/senior-embedded-firmware-engineer-freelance?utm_source=api) |
+| **Xperteez Technology** | 🌎 Hardware Expert (MSc. or PhD), Remote- Contract 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 60–120 USD/yr | 10d | [Apply](https://himalayas.app/companies/xperteez-technology/jobs/hardware-expert-msc-or-phd-remote-contract?utm_source=api) |
+| **Xperteez Technology** | 🌍 Hardware Expert, Remote- Contract 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 60–120 USD/yr | 10d | [Apply](https://himalayas.app/companies/xperteez-technology/jobs/hardware-expert-remote-contract?utm_source=api) |
 | **Xperteez Technology** | Mechanical Design Engineer — Semiconductor & Vacuum Hardware, Remote - Contract 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 90–155 USD/yr | 10d | [Apply](https://himalayas.app/companies/xperteez-technology/jobs/mechanical-design-engineer-semiconductor-vacuum-hardware-remote-contract?utm_source=api) |
 | **Ethernovia** | Principal Robotics Systems Architect `Senior` | Poland | 🏠 Remote | 140 000–190 000 EUR/yr | 11d | [Apply](https://himalayas.app/companies/ethernovia-inc/jobs/principal-robotics-systems-architect-2246890312?utm_source=api) |
 | **micro1** | Mechanical Design Engineer — Robotics CNC Parts 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | 90–155 USD/yr | 12d | [Apply](https://himalayas.app/companies/micro1/jobs/mechanical-design-engineer-robotics-cnc-parts?utm_source=api) |
-| **Talentwelove** | Embedded Developer `Mid` | Poland | 🏠 Remote | — | 17d | [Apply](https://himalayas.app/companies/talentwelove/jobs/embedded-developer?utm_source=api) |
-| **Infotree Global Solutions** | Embedded C microcontrollers Engineer Automotive `Senior` | Poland | 🏠 Remote | — | 17d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/embedded-c-microcontrollers-engineer-automotive?utm_source=api) |
-| **Infotree Global Solutions** | Senior C++/C Android Infotainment Automotive `Senior` | Poland | 🏠 Remote | — | 17d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/senior-c-c-android-infotainment-automotive?utm_source=api) |
-| **Infotree Global Solutions** | Rust/C++ Resimulation Engineer Automotive `Mid` | Poland | 🏠 Remote | — | 17d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/rust-c-resimulation-engineer-automotive?utm_source=api) |
-| **Infotree Global Solutions** | System Engineer ADAS Automotive `Senior` | Poland | 🏠 Remote | — | 17d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/system-engineer-adas-automotive?utm_source=api) |
-| **Red Sky** | CTO & Co-founder (Robotics automation) `Senior` | Poland | 🏠 Remote | 17 000 PLN/yr | 17d | [Apply](https://himalayas.app/companies/red-sky/jobs/cto-co-founder-robotics-automation?utm_source=api) |
-| **Spyrosoft** | Senior/Lead Robotics Software Engineer with ROS `Senior` | Poland | 🏠 Remote | — | 17d | [Apply](https://himalayas.app/companies/spyrosoft-ltd/jobs/senior-lead-robotics-software-engineer-with-ros?utm_source=api) |
-| **micro1** | Hardware Expert 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 20d | [Apply](https://himalayas.app/companies/micro1/jobs/hardware-expert?utm_source=api) |
+| **Talentwelove** | Embedded Developer `Mid` | Poland | 🏠 Remote | — | 18d | [Apply](https://himalayas.app/companies/talentwelove/jobs/embedded-developer?utm_source=api) |
+| **Infotree Global Solutions** | Embedded C microcontrollers Engineer Automotive `Senior` | Poland | 🏠 Remote | — | 18d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/embedded-c-microcontrollers-engineer-automotive?utm_source=api) |
+| **Infotree Global Solutions** | Senior C++/C Android Infotainment Automotive `Senior` | Poland | 🏠 Remote | — | 18d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/senior-c-c-android-infotainment-automotive?utm_source=api) |
+| **Infotree Global Solutions** | Rust/C++ Resimulation Engineer Automotive `Mid` | Poland | 🏠 Remote | — | 18d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/rust-c-resimulation-engineer-automotive?utm_source=api) |
+| **Infotree Global Solutions** | System Engineer ADAS Automotive `Senior` | Poland | 🏠 Remote | — | 18d | [Apply](https://himalayas.app/companies/infotree-global-solutions/jobs/system-engineer-adas-automotive?utm_source=api) |
+| **Red Sky** | CTO & Co-founder (Robotics automation) `Senior` | Poland | 🏠 Remote | 17 000 PLN/yr | 18d | [Apply](https://himalayas.app/companies/red-sky/jobs/cto-co-founder-robotics-automation?utm_source=api) |
+| **Spyrosoft** | Senior/Lead Robotics Software Engineer with ROS `Senior` | Poland | 🏠 Remote | — | 18d | [Apply](https://himalayas.app/companies/spyrosoft-ltd/jobs/senior-lead-robotics-software-engineer-with-ros?utm_source=api) |
+| **micro1** | Hardware Expert 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 21d | [Apply](https://himalayas.app/companies/micro1/jobs/hardware-expert?utm_source=api) |
 | **Itp It Performance** | Senior Bluetooth Engineer (Automotive / Infotainment) `Senior` | Poland | 🏠 Remote | 150–195 zł netto (+ VAT) / godz. | 27d | [Apply](https://www.pracuj.pl/praca/senior-bluetooth-engineer-automotive-infotainment-krakow,oferta,1005212728) |
-| **micro1** | Electronics Assembly Quality Engineer 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 28d | [Apply](https://himalayas.app/companies/micro1/jobs/electronics-assembly-quality-engineer?utm_source=api) |
-| **Xeratech Robotics** | ROBOTICS ENGINEER 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 38d | [Apply](https://himalayas.app/companies/xeratech-robotics/jobs/robotics-engineer?utm_source=api) |
+| **micro1** | Electronics Assembly Quality Engineer 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 29d | [Apply](https://himalayas.app/companies/micro1/jobs/electronics-assembly-quality-engineer?utm_source=api) |
+| **Xeratech Robotics** | ROBOTICS ENGINEER 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 39d | [Apply](https://himalayas.app/companies/xeratech-robotics/jobs/robotics-engineer?utm_source=api) |
 | **Canonical** | Embedded Devices Software Solution Sales Account Manager 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | — | 7mo | [Apply](https://job-boards.greenhouse.io/canonical/jobs/7911753) |
 | **Canonical** | Software Engineer, Automotive and Industrial Architecture 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 7mo | [Apply](https://job-boards.greenhouse.io/canonical/jobs/7785136) |
 | **Canonical** | Embedded Devices Software Solution Sales - All Roles 🌍 `Mid` | Remote (EU / EMEA) | 🏠 Remote | — | 32mo | [Apply](https://job-boards.greenhouse.io/canonical/jobs/5823852) |
@@ -1140,6 +1140,38 @@ _Showing the newest 250 of 354. See all of them on the [website](https://maybaah
 
 | Company | Role | Location | Mode | Pay | Age | Link |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Spacelift** | Senior Product Designer (Remote, European Union) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/spacelift/jobs/senior-product-designer-remote-european-union?utm_source=api) |
+| **EPAM Systems** | Senior Salesforce Business Analyst 🆕 `Senior` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-salesforce-business-analyst-wroclaw-erp-3438521f) |
+| **Elogic** | Salesforce Developer Pool 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/elogic/jobs/salesforce-developer-pool?utm_source=api) |
+| **Devire** | Senior Business Analyst 🆕 `Senior` | Poland | 🏠 Remote | 16 800–21 840 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-business-analyst-devire-remote-3) |
+| **Bluebinary** | Senior UX/UI Designer 🆕 `Senior` | Wrocław, Warsaw, Gdańsk +1 | 🏠 Remote | 16 000–21 000 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-ux-ui-designer-bluebinary-remote-1) |
+| **emagine Polska** | SAP Portal Specialist 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-sap-portal-specialist-warsaw-erp-8deef5e4) |
+| **Adept Games** | Game Designer/Producer 🆕 `Senior` | Warsaw | 🏠 Remote | 8 000–20 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/adept-games-game-designer-producer-warszawa-game) |
+| **Kyotu Technology** | Product Designer (UX/UI) 🆕 `Senior` | Wrocław, Warsaw, Kraków +2 | 🏠 Remote | 16 800–21 840 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/kyotu-technology-product-designer-ux-ui--wroclaw-ux) |
+| **Be in IT to butikowa firma rekrutacyjna IT.** | ServiceNow LSD Developer 🆕 `Mid` | Warsaw | 🏠 Remote | 21 840–26 880 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/be-in-it-to-butikowa-firma-rekrutacyjna-it--servicenow-lsd-developer-warszawa-erp) |
+| **Exerizon** | Engineering Manager 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–31 920 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/engineering-manager-exerizon-remote-1) |
+| **EPAM Systems** | Senior Microsoft Dynamics 365 ERP/AX Consultant 🆕 `Senior` | Poznań | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-microsoft-dynamics-365-erp-ax-consultant-poznan-erp) |
+| **EPAM Systems** | Senior ITAM and ServiceNow Engineer 🆕 `Senior` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-itam-and-servicenow-engineer-krakow-erp) |
+| **EPAM Systems** | Senior SAP ABAP Developer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-sap-abap-developer-warsaw-erp-360cad7a) |
+| **EPAM Systems** | Senior Dynamics 365 Engineer 🆕 `Senior` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-dynamics-365-engineer-krakow-erp) |
+| **EPAM Systems** | Applied AI Product Manager (Forward Deployed) 🆕 `Senior` | Katowice | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-applied-ai-product-manager-forward-deployed--katowice-pm-c2dfd693) |
+| **EPAM Systems** | Lead SAP S/4HANA FI Consultant 🆕 `Senior` | Gdańsk | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-sap-s-4hana-fi-consultant-gdansk-erp) |
+| **EPAM Systems** | Senior SAP BW/HANA Developer 🆕 `Senior` | Łódź | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-sap-bw-hana-developer-lodz-erp-ad0771b4) |
+| **EPAM Systems** | Senior SAP HANA Developer 🆕 `Senior` | Łódź | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-sap-hana-developer-lodz-erp-d203cd94) |
+| **EPAM Systems** | Senior SAP MM Consultant 🆕 `Senior` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-sap-mm-consultant-krakow-erp-b6d6e11e) |
+| **emagine Polska** | Workplace Architect 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-workplace-architect-warsaw-erp) |
+| **EPAM Systems** | SAP Business Solution Architect 🆕 `Senior` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/epam-systems-sap-business-solution-architect-krakow-architecture-beb3025a) |
+| **Peoplemore P.S.A.** | IT Project Manager 🆕 `Senior` | Kraków, Warsaw, Poznań +2 | 🏠 Remote | 2 520–3 150 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--it-project-manager-krakow-pm) |
+| **Peoplemore P.S.A.** | IT Programme Manager 🆕 `Senior` | Kraków, Warsaw, Wrocław +2 | 🏠 Remote | 120–160 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/peoplemore-p-s-a--it-programme-manager-krakow-pm) |
+| **TQLO** | Master Data Migration Specialist 🆕 `Senior` | Warsaw | 🏠 Remote | 26 880–33 600 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/tqlo-sp-z-o-o--master-data-migration-specialist-warszawa-erp) |
+| **emagine Polska** | Blue Yonder Dispatcher 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-blue-yonder-dispatcher-warszawa-erp) |
+| **emagine Polska** | Administrator Microsoft Exchange (with German) - replacement 🆕 🇺🇦 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-administrator-microsoft-exchange-with-german---replacement-warszawa-pm) |
+| **eConsulting** | SAP lead 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/econsulting-sp-z-o-o--sap-lead-warszawa-java) |
+| **Be in IT to butikowa firma rekrutacyjna IT.** | Senior iOS Product Designer–Consumer Apps 🆕 `Senior` | Warsaw | 🏠 Remote | 44 221–57 827 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/be-in-it-to-butikowa-firma-rekrutacyjna-it--senior-ios-product-designer-consumer-apps-warszawa-ux) |
+| **Cycloid** | Lead Product Designer - Remote 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/cycloid/jobs/lead-product-designer-remote?utm_source=api) |
+| **Intense Ag** | SAP Developer Forms and Output Management (m/w/d) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/intense-ag/jobs/sap-developer-forms-and-output-management-m-w-d?utm_source=api) |
+| **Intense Ag** | Technical Consultant Integration (m/w/d) 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/intense-ag/jobs/technical-consultant-integration-m-w-d?utm_source=api) |
+| **Univention** | IT Consultant (m/w/d) 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/univention-gmbh/jobs/it-consultant-m-w-d?utm_source=api) |
 | **P&P Solutions** | SAP ABAP Developer 🆕 `Mid` | Warsaw | 🏠 Remote | 18 480–23 520 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/p-p-solutions-sap-abap-developer-warszawa-erp) |
 | **Aon** | Software Asset Analyst 🆕 `Senior` | Kraków | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/aon-software-asset-analyst-krakow-pm) |
 | **Exerizon** | Consultant (Technology Strategy & Architecture) 🆕 `Mid` | Warsaw | 🏠 Remote | 18 480–31 920 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/exerizon-consultant-technology-strategy-architecture--warszawa-architecture) |
@@ -1197,6 +1229,7 @@ _Showing the newest 250 of 354. See all of them on the [website](https://maybaah
 | **Warsaw Hub @ Helvetia Baloise Group** | AI Product Owner 🆕 `Senior` | Warsaw | 🏠 Remote | 30 000–32 500 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/warsaw-hub-helvetia-baloise-group-ai-product-owner-warszawa-pm) |
 | **Miquido** | Senior Product Manager 🆕 `Senior` | Kraków, Katowice, Wrocław +2 | 🏠 Remote | 17 640–21 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/miquido-senior-product-manager-krakow-pm) |
 | **ITDS Polska** | Core Banking System Analyst 🆕 `Mid` | Poland | 🏠 Remote | 16 800–22 050 zł / mies. (zal. od umowy) | 0d | [Apply](https://www.pracuj.pl/praca/core-banking-system-analyst-warszawa,oferta,1005262067) |
+| **Knowit Group** | Business Analyst 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/knowit-group/jobs/business-analyst?utm_source=api) |
 | **Enxoo** | (Vlocity) Salesforce Developer 🆕 `Senior` | Warsaw | 🏠 Remote | 20 000–25 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/enxoo--vlocity-salesforce-developer-warsaw-java-344a438b) |
 | **Axabee** | IT Project Manager ( Travel Tech) 🆕 `Senior` | Wrocław, Opole | 🏠 Remote | — | 0d | [Apply](https://nofluffjobs.com/pl/job/it-project-manager-travel-tech-axabee-remote) |
 | **JellyLabs Tech** | Product Owner 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–28 560 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/jellylabs-tech-product-owner-warszawa-pm) |
@@ -1224,6 +1257,7 @@ _Showing the newest 250 of 354. See all of them on the [website](https://maybaah
 | **Itelence** | Azure Integration Designer 🆕 `Mid` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/itelence-azure-integration-designer-warszawa-erp) |
 | **Antal** | Web Platform Product Owner 🆕 `Senior` | Warsaw | 🏠 Remote | 160–220 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/antal-sp-z-o-o--web-platform-product-owner-warszawa-pm) |
 | **Connectis** | Senior UX Researcher 🆕 `Senior` | Warsaw | 🏠 Remote | 18 000–21 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/connectis-senior-ux-researcher-warszawa-ux) |
+| **Boldare** | Business Analyst transitioning to Project Manager 🆕 `Senior` | Gliwice | 🏠 Remote | 11 200–17 900 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/business-analyst-transitioning-to-project-manager-boldare-remote-1) |
 | **Antal** | Technical Privacy Consultant 🆕 `Mid` | Wrocław | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/antal-sp-z-o-o--technical-privacy-consultant-wroclaw-other) |
 | **Sii Polska** | Senior PLM Engineer - Aras PLM (f/m/x) 🆕 `Senior` | Kraków, Poznań, Warsaw +11 | 🏠 Remote | — | 0d | [Apply](https://nofluffjobs.com/pl/job/senior-plm-engineer-aras-plm-f-m-x-sii-polska-remote) |
 | **YourITeams** | SAP Commerce Cloud Developer 🆕 `Mid` | Warsaw | 🏠 Remote | 21 840–31 920 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/youriteams-sap-commerce-cloud-developer-warszawa-erp) |
@@ -1262,25 +1296,21 @@ _Showing the newest 250 of 354. See all of them on the [website](https://maybaah
 | **Experis Manpower Group** | SAP MM / Material Master Senior Consultant (SAP MDG) 🆕 `Senior` | Warsaw, Wrocław, Bydgoszcz +1 | 🏠 Remote | 26 880–31 920 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/experis-manpower-group-sap-mm-material-master-senior-consultant-sap-mdg--warszawa-erp-5d7838d3) |
 | **Accenture** | SAP IAM Analyst / Consultant (She/He/They) 🆕 `Junior` | Kraków, Wrocław, Łódź | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/accenture-sap-iam-analyst-consultant-she-he-they--krakow-erp-0188b2a3) |
 | **Sii** | ServiceNow Developer with IRM (f/m/x) 🆕 `Senior` | Lublin, Białystok, Bydgoszcz +11 | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/sii-servicenow-developer-with-irm-f-m-x--lublin-erp) |
-| **CodePath** | Senior Product Designer 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 148 000–190 000 USD/yr | 0d | [Apply](https://jobicy.com/jobs/159345-senior-product-designer-18) |
-| **T-Mobile** | T Hub - SAP HCM Consultant with German 🆕 `Mid` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://www.pracuj.pl/praca/t-hub-sap-hcm-consultant-with-german-warszawa-marynarska-12,oferta,1005260810) |
-| **B2Bnetwork** | System Analyst – Integrations / API (m/f) 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/b2bnetwork-system-analyst---integrations-api-m-f--polska-erp) |
-| **Coalition Technologies** | Web Development Project Manager 🆕 `Senior` | Los Angeles | 🏠 Remote | 12 408–24 126 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/coalition-technologies-web-development-project-manager-los-angeles-pm) |
-| **Pontoonglobal** | ServiceNow NowAssist Developer 🆕 `Mid` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/pontoonglobal/jobs/servicenow-nowassist-developer?utm_source=api) |
-| **Exerizon** | Engineering Manager 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–31 920 PLN/mo | 0d | [Apply](https://nofluffjobs.com/pl/job/engineering-manager-exerizon-remote-1) |
-| **emagine Polska** | Fiori- Entwickler mit HCM/FI-TV, Fiori und ABAP (m/w/d) 🆕 🇺🇦 `Mid` | Berlin | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/emagine-polska-fiori--entwickler-mit-hcm-fi-tv-fiori-und-abap-m-w-d--berlin-erp-9590b854) |
-| **eConsulting** | SAP lead 🆕 `Senior` | Warsaw | 🏠 Remote | — | 0d | [Apply](https://justjoin.it/job-offer/econsulting-sp-z-o-o--sap-lead-warszawa-java) |
-| **Talan** | ERP Consultant 🆕 `Senior` | Poland | 🏠 Remote | — | 0d | [Apply](https://himalayas.app/companies/talan/jobs/erp-consultant?utm_source=api) |
-| **Coalition Technologies** | Web Designer 🆕 `Mid` | Los Angeles | 🏠 Remote | 11 718–24 126 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/coalition-technologies-web-designer-los-angeles-ux) |
-| **Vaillant Group Business Services** | SAP Order-To-Cash Consultant 🆕 `Mid` | Katowice | 🏠 Remote | 19 000–22 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/vaillant-group-business-services-sap-order-to-cash-consultant-katowice-erp-598c7feb) |
-| **Vaillant Group Business Services** | SAP O2C Project Manager 🆕 `Senior` | Katowice | 🏠 Remote | 19 000–22 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/vaillant-group-business-services-sap-o2c-project-manager-katowice-erp-2f34aeda) |
-| **Vaillant Group Business Services** | SAP Order-To-Cash Credit Management Consultant 🆕 `Mid` | Katowice | 🏠 Remote | 19 000–22 000 PLN/mo | 0d | [Apply](https://justjoin.it/job-offer/vaillant-group-business-services-sap-order-to-cash-credit-management-consultant-katowice-erp-e983f3fb) |
+| **CodePath** | Senior Product Designer 🆕 🌍 `Senior` | Remote (EU / EMEA) | 🏠 Remote | 148 000–190 000 USD/yr | 1d | [Apply](https://jobicy.com/jobs/159345-senior-product-designer-18) |
+| **T-Mobile** | T Hub - SAP HCM Consultant with German 🆕 `Mid` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://www.pracuj.pl/praca/t-hub-sap-hcm-consultant-with-german-warszawa-marynarska-12,oferta,1005260810) |
+| **B2Bnetwork** | System Analyst – Integrations / API (m/f) 🆕 `Mid` | Poland | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/b2bnetwork-system-analyst---integrations-api-m-f--polska-erp) |
+| **Coalition Technologies** | Web Development Project Manager 🆕 `Senior` | Los Angeles | 🏠 Remote | 12 408–24 126 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/coalition-technologies-web-development-project-manager-los-angeles-pm) |
+| **Pontoonglobal** | ServiceNow NowAssist Developer 🆕 `Mid` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/pontoonglobal/jobs/servicenow-nowassist-developer?utm_source=api) |
+| **emagine Polska** | Fiori- Entwickler mit HCM/FI-TV, Fiori und ABAP (m/w/d) 🆕 🇺🇦 `Mid` | Berlin | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-fiori--entwickler-mit-hcm-fi-tv-fiori-und-abap-m-w-d--berlin-erp-9590b854) |
+| **Talan** | ERP Consultant 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/talan/jobs/erp-consultant?utm_source=api) |
+| **Coalition Technologies** | Web Designer 🆕 `Mid` | Los Angeles | 🏠 Remote | 11 718–24 126 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/coalition-technologies-web-designer-los-angeles-ux) |
+| **Vaillant Group Business Services** | SAP Order-To-Cash Consultant 🆕 `Mid` | Katowice | 🏠 Remote | 19 000–22 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/vaillant-group-business-services-sap-order-to-cash-consultant-katowice-erp-598c7feb) |
+| **Vaillant Group Business Services** | SAP O2C Project Manager 🆕 `Senior` | Katowice | 🏠 Remote | 19 000–22 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/vaillant-group-business-services-sap-o2c-project-manager-katowice-erp-2f34aeda) |
+| **Vaillant Group Business Services** | SAP Order-To-Cash Credit Management Consultant 🆕 `Mid` | Katowice | 🏠 Remote | 19 000–22 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/vaillant-group-business-services-sap-order-to-cash-credit-management-consultant-katowice-erp-e983f3fb) |
 | **N-iX** | Senior SAP SD S/4HANA Consultant 🆕 `Senior` | Kraków | 🏠 Remote | 20 410–23 675 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/n-ix-senior-sap-sd-s-4hana-consultant-krakow-erp) |
 | **SNI** | ServiceNow Developer – Integrated Risk Management (IRM) 🆕 `Senior` | Warsaw | 🏠 Remote | 30 240–33 600 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/sni-servicenow-developer---integrated-risk-management-irm--warszawa-other) |
-| **in4ge** | Integration Architect (CPQ / CRM / ERP) 🆕 `Senior` | Warsaw, Poznań, Wrocław +1 | 🏠 Remote | 31 920–39 480 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--integration-architect-cpq-crm-erp--warszawa-architecture) |
 | **Fundacja Szkoła w Chmurze** | Project Manager/ka- Technologia i AI 🆕 `Senior` | Warsaw | 🏠 Remote | 8 000–9 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/fundacja-szkola-w-chmurze-project-manager-ka--technologia-i-ai-warszawa-pm) |
 | **Awareson** | SAP MM Consultant 🆕 `Mid` | Warsaw | 🏠 Remote | 30 240–36 960 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/awareson-sp-z-o-o--sap-mm-consultant-warszawa-erp) |
-| **in4ge** | Pricing Optimisation Specialist 🆕 `Mid` | Warsaw, Wrocław, Kraków +2 | 🏠 Remote | 150–200 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/in4ge-sp-z-o-o--pricing-optimisation-specialist-warszawa-erp) |
 | **Itelence** | Senior Integration Developer 🆕 `Senior` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/itelence-senior-integration-developer-warszawa-erp) |
 | **Deviniti** | Senior IT Project Manager (Atlassian Services) 🆕 `Senior` | Wrocław | 🏠 Remote | 18 500–23 000 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/senior-it-project-manager-atlassian-services-deviniti-remote) |
 | **Apilia** | Calypso Business Analyst F/M/D 🆕 `Mid` | Warsaw | 🏠 Remote | 21 840 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/calypso-business-analyst-f-m-d-apilia-remote) |
@@ -1360,38 +1390,8 @@ _Showing the newest 250 of 354. See all of them on the [website](https://maybaah
 | **BCD Travel** | Senior Business Analyst 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/bcd-travel/jobs/senior-business-analyst?utm_source=api) |
 | **Itelence** | Salesforce Consultant Customer Goods Cloud 🆕 `Senior` | Warsaw | 🏠 Remote | 31 920–38 640 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/itelence-salesforce-consultant-customer-goods-cloud-warszawa-erp) |
 | **Red Global** | SAP FSCM Solutions Architect 🆕 `Senior` | Warsaw, Gdańsk, Kraków +1 | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/red-global-sap-fscm-solutions-architect-warszawa-erp) |
-| **Spyrosoft** | Salesforce Developer 🆕 `Mid` | Łódź | 🏠 Remote | 16 800–23 520 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/spyrosoft-salesforce-developer-lodz-erp) |
-| **Spyrosoft** | Salesforce Data Cloud & Marketing Cloud Developer 🆕 `Senior` | Szczecin | 🏠 Remote | 21 944–24 002 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/spyrosoft-salesforce-data-cloud-marketing-cloud-developer-szczecin-erp) |
-| **thyssenkrupp Group Services Gdańsk** | SAP Datasphere Developer 🆕 `Senior` | Gdańsk | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/thyssenkrupp-group-services-gdansk-sap-datasphere-developer-gdansk-erp) |
-| **Square One Resources** | Oracle HCM Consultant 🆕 `Senior` | Warsaw | 🏠 Remote | 25 200–28 560 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/oracle-hcm-consultant-square-one-resources-remote) |
-| **JellyLabs Tech** | Senior AI Transformation Consultant 🆕 `Senior` | Warsaw | 🏠 Remote | 30 240–35 280 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/jellylabs-tech-senior-ai-transformation-consultant-warszawa-erp) |
-| **Be in IT to butikowa firma rekrutacyjna IT.** | ServiceNow HRSD Consultant 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–28 560 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/be-in-it-to-butikowa-firma-rekrutacyjna-it--servicenow-hrsd-consultant-warszawa-other) |
-| **Andersen** | SAP Solution Architect (BTP) 🆕 `Senior` | Almaty, Bishkek, Dushanbe +2 | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/andersen-sap-solution-architect-btp--almaty-architecture) |
-| **act digital** | Salesforce Developer – Sales Cloud 🆕 `Mid` | Warsaw | 🏠 Remote | 17 233–20 680 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/act-digital-salesforce-developer---sales-cloud-warszawa-erp) |
-| **Accenture** | ERP Consultant, CG&S (ICH Europe) 🆕 `Mid` | Warsaw, Kraków, Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/accenture-erp-consultant-cg-s-ich-europe--warszawa-erp-f1be38e0) |
-| **Antal** | Scrum Master 🆕 `Senior` | Warsaw | 🏠 Remote | 23 520–26 880 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/antal-sp-z-o-o--scrum-master-warszawa-pm-deda3e97) |
-| **.intent** | Senior UI Designer 🆕 `Senior` | Warsaw | 🏠 Remote | 15 000–22 000 PLN/mo | 1d | [Apply](https://justjoin.it/job-offer/intent-senior-ui-designer-warsaw-ux) |
-| **Fluxon** | Senior Technical Project Manager 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://jobicy.com/jobs/167622-senior-technical-project-manager-2) |
-| **Natuvion** | Senior SAP IS-U Consultant (m/w/d) Energiedatenmanagement – Aufbau eines neuen E 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/natuvion/jobs/senior-sap-is-u-consultant-m-w-d-energiedatenmanagement-aufbau-eines-neuen-e?utm_source=api) |
-| **EPAM Systems** | Senior SAP Master Data Consultant 🆕 `Senior` | Gdańsk | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-sap-master-data-consultant-gdansk-erp-c3d24174) |
-| **Bluebinary** | Senior UX/UI Designer 🆕 `Senior` | Wrocław, Warsaw, Gdańsk +1 | 🏠 Remote | 16 000–21 000 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/senior-ux-ui-designer-bluebinary-remote-1) |
-| **Link Group** | Business Analyst 🆕 `Senior` | Poland | 🏠 Remote | 14 000–17 000 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/business-analyst-link-group-remote-15) |
-| **Link Group** | Scrum Master 🆕 `Senior` | Poland | 🏠 Remote | 20 000–27 000 PLN/mo | 1d | [Apply](https://nofluffjobs.com/pl/job/scrum-master-link-group-remote-9) |
-| **emagine Polska** | Senior Product Manager (USA-based) 🆕 🇺🇦 `Senior` | Washington | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-senior-product-manager-usa-based--washington-pm) |
-| **emagine Polska** | MS D365 Technical Developer (CRM Sales) \| Remote \| International Project 🆕 🇺🇦 `Senior` | Lisbon | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/emagine-polska-ms-d365-technical-developer-crm-sales-remote-international-project-lisbon-erp-5fe8e2a6) |
-| **Look4IT** | SAP Application/IT Architect 🆕 `Senior` | Poland | 🏠 Remote | — | 1d | [Apply](https://himalayas.app/companies/look4it/jobs/sap-application-it-architect?utm_source=api) |
-| **EPAM Systems** | Senior SAP CAP Java Developer 🆕 `Senior` | Katowice | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-sap-cap-java-developer-katowice-erp-2493b61b) |
-| **EPAM Systems** | SAP MDG Functional Lead 🆕 `Senior` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-sap-mdg-functional-lead-warszawa-erp) |
-| **EPAM Systems** | Senior Treasury Consultant 🆕 `Senior` | Katowice | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-treasury-consultant-katowice-erp-9692f9ff) |
-| **EPAM Systems** | Senior Salesforce Developer (Agentforce) 🆕 `Senior` | Katowice | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-salesforce-developer-agentforce--katowice-erp-5f6754f2) |
-| **EPAM Systems** | Senior SAP FICO Consultant 🆕 `Senior` | Gdańsk | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-sap-fico-consultant-gdansk-erp-f1d8a0b9) |
-| **EPAM Systems** | Lead SAP FICO Consultant 🆕 `Senior` | Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-lead-sap-fico-consultant-wroclaw-erp-33a8b0ac) |
-| **EPAM Systems** | Senior SAP MDG Consultant 🆕 `Senior` | Łódź | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-senior-sap-mdg-consultant-lodz-erp-1156d965) |
-| **EPAM Systems** | Salesforce Solution Architect with Agentforce 🆕 `Senior` | Łódź | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-salesforce-solution-architect-with-agentforce-lodz-architecture-70dd9b78) |
-| **EPAM Systems** | SAP CAP Java Team Leader 🆕 `Senior` | Wrocław | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-sap-cap-java-team-leader-wroclaw-erp-d84c1319) |
-| **EPAM Systems** | SAP FICO Engineering Manager 🆕 `Senior` | Warsaw | 🏠 Remote | — | 1d | [Apply](https://justjoin.it/job-offer/epam-systems-sap-fico-engineering-manager-warszawa-pm) |
 
-_Showing the newest 250 of 938. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
+_Showing the newest 250 of 941. See all of them on the [website](https://maybaah.com/Poland-Tech-Internships/)._
 
 
 ---
